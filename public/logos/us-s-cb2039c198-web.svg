@@ -1,0 +1,13 @@
+<svg focusable="false" fill="rgb(255, 255, 255)" fill-opacity="1" fill-rule="nonzero" stroke="rgb(255, 255, 255)" stroke-width="0px" stroke-opacity="1" stroke-linecap="butt" stroke-linejoin="miter" opacity="1" font-family="Arial, sans-serif" font-size="40px" font-weight="400" letter-spacing="normal" stop-color="rgb(0, 0, 0)" stop-opacity="1" clip-rule="nonzero" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 236.015625 40" width="236" height="40"><defs><symbol id="brei-icon-wordmark" viewBox="0 0 189 32">
+			<title>wordmark</title>
+			<path d="M0 18.153v-16.894h8.414v16.696c0 4.306 2.186 6.427 5.565 6.427s5.565-1.988 5.565-6.162v-16.961h8.414v16.629c0 9.673-5.565 13.979-14.112 13.979s-13.847-4.306-13.847-13.714z"></path>
+			<path d="M31.536 16.431v0c0-8.878 6.692-15.702 15.834-15.702s10.070 2.584 12.721 6.228l-6.294 4.836c-1.723-2.12-3.71-3.511-6.559-3.511-4.24 0-7.155 3.578-7.155 8.017v0c0 4.571 2.981 8.149 7.155 8.149s4.969-1.458 6.758-3.644l6.294 4.439c-2.849 3.909-6.625 6.758-13.251 6.758s-15.503-6.559-15.503-15.569z"></path>
+			<path d="M69.035 1.259h8.348v30.079h-8.348v-30.079z"></path>
+			<path d="M82.219 8.083h8.149v4.704c1.325-3.18 3.511-5.234 7.354-5.035v8.613h-0.663c-4.24 0-6.625 2.451-6.625 7.752v7.288h-8.149v-23.321z"></path>
+			<path d="M98.915 8.083h8.613l4.439 13.582 4.505-13.582h8.414l-9.275 23.387h-7.42l-9.275-23.387z"></path>
+			<path d="M126.741 0h8.48v6.029h-8.48v-6.029zM126.874 8.083h8.149v23.255h-8.149v-23.255z"></path>
+			<path d="M139.329 8.083h8.149v3.246c1.524-1.921 3.644-3.776 6.957-3.776 4.969 0 7.884 3.246 7.884 8.547v15.172h-8.149v-12.588c0-2.584-1.325-3.975-3.313-3.975s-3.445 1.391-3.445 3.975v12.588h-8.149v-23.188h0.066z"></path>
+			<path d="M165.433 19.81v0c0-6.89 4.836-12.257 11.727-12.257s11.66 5.896 11.66 12.72 0 1.126 0 1.656h-15.569c0.663 2.518 2.518 3.843 5.035 3.843s3.511-0.729 5.168-2.385l4.505 3.71c-2.253 2.849-5.433 4.704-10.070 4.704-7.288 0-12.456-4.903-12.456-12.058v0zM181.201 17.822c-0.331-2.584-1.855-4.24-4.108-4.24s-3.578 1.656-4.041 4.24h8.149z"></path>
+		</symbol></defs>
+        <use xlink:href="#brei-icon-wordmark" fill="rgb(255, 255, 255)" fill-opacity="1" fill-rule="nonzero" stroke="rgb(255, 255, 255)" stroke-width="0px" stroke-opacity="1" stroke-linecap="butt" stroke-linejoin="miter" opacity="1" font-family="Arial, sans-serif" font-size="40px" font-weight="400" letter-spacing="normal" stop-color="rgb(0, 0, 0)" stop-opacity="1" clip-rule="nonzero"> </use>
+    </svg>

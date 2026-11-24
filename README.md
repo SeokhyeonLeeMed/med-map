@@ -311,6 +311,7 @@ python scripts/jp_build.py       # → public/data/jp.json
 - **MD 165** — LCME 공식 명부(정식·잠정·예비 인증 포함). **DO 75개 캠퍼스** — AACOM College Directory. **치과대학 77** — 위키백과 목록(CODA 원본 미대조, `일부확인`).
 - **병원 500곳** — CMS Provider of Services 2026 Q3 에서 운영 중이고 의과대학 **주요 제휴(Major)** 를 신고한 단기 급성기·어린이·필수접근 병원. 미국의 모든 수련병원을 뜻하지 않는다.
 - **지역** — 50개 주 + DC + 푸에르토리코를 대권역, 카운티를 세부 지역으로 쓴다.
+- **경계** — 미국 인구조사국 Cartographic Boundary Files 2024 (1:500,000, 해안선에 맞춰 자른 지도용). 카운티를 약 200 m 로 함께 단순화하고, 주 경계는 그 카운티를 합쳐 만들어 두 선이 정확히 겹친다. 카운티 이름은 전체 이름(`Fairfax County`, `Fairfax City`)을 쓴다. 처음에는 TIGER 원본(geoBoundaries)을 2 km 로 줄여 썼는데, 오대호·연안 수역까지 주 영역에 들어가 육지보다 부풀어 보였다(2026-11-25 교체).
 
 ### 한계
 
@@ -325,12 +326,26 @@ python -I scripts/build_geo_world.py      # 세계 국경 + 중국 경계 자르
 python -I scripts/us_build.py             # → public/data/us.json
 python -I scripts/cn_fetch_schools.py     # 중국 대학별 전공 수집
 python -I scripts/cn_build.py             # → public/data/cn.json
-python -I scripts/intl_logos.py           # 대학 로고 (--sheet 로 확인 시트)
+python -I scripts/intl_logos.py           # 위키데이터 대학 로고
+python -I scripts/intl_logos.py --hospitals   # 위키데이터 병원 로고
+python -I -u scripts/us_homepages.py      # 미국 누리집 주소 (WDQS 가 막히면 SKIP_WDQS=1)
+python -I -u scripts/cn_youlai.py         # 중국 누리집 주소·有来医生 병원 문장
+python -I scripts/intl_web_logos.py targets
+node scripts/intl_harvest_logos.mjs .cache/intl_harvest/targets.json 8      # 누리집 첫 화면 로고(SVG 우선)
+python -I scripts/intl_web_logos.py wayback                                  # 못 받은 곳 → 보관본
+HARVEST_RETRY=1 node scripts/intl_harvest_logos.mjs .cache/intl_harvest/targets_wb.json 4
+python -I scripts/intl_web_logos.py roots                                    # 그래도 없으면 도메인 첫 화면
+HARVEST_RETRY=1 node scripts/intl_harvest_logos.mjs .cache/intl_harvest/targets_root.json 5
+python -I scripts/intl_web_logos.py apply
+node scripts/intl_logo_sheet.mjs          # 아직 안 본 로고 확인 시트(.cache/intl_sheet/p*.png) → 맞지 않는 것을 reject 목록에
+python -I scripts/intl_web_logos.py apply # 목록 반영
+python -I scripts/intl_logos.py --cleanup && python -I scripts/list_bitmap_logos.py
 python -I scripts/build_region_labels.py  # 지도 지역명
 python -I scripts/build_icons.py          # 웹앱 아이콘
 ```
 
-원자료는 `.cache/us`, `.cache/cn`, `.cache/geo_us_cn` 에 두며 저장소에 넣지 않는다.
+원자료는 `.cache/us`, `.cache/cn`, `.cache/geo_us_cn` 에 두며 저장소에 넣지 않는다. 미국 경계 원본은 `.cache/geo_us_cn/cb/cb_2024_us_{state,county}_500k.zip`(인구조사국에서 받는다).
+`us_build.py`·`cn_build.py` 를 다시 돌리면 로고가 비워지므로 `intl_logos.py`(대학·병원) → `intl_web_logos.py apply` 를 다시 돌린다. 누리집·보관본 결과는 `.cache/intl_harvest/` 에 남아 있어 다시 열지 않는다.
 
 ## 데이터 출처와 기준일
 
@@ -409,16 +424,27 @@ python -I scripts/build_icons.py          # 웹앱 아이콘
 
 **수록 범위: 한국 303곳, 일본 289곳 — 전 기관(로고 없는 기관 0곳).** 상세 패널 맨 위에 높이 64px 로 크게 보인다.
 
-**중국·미국**(`scripts/intl_logos.py`, 2026-11-24 기준):
+**중국·미국**(2026-11-25 기준, 모두 자체 로고 — 소속 대학 로고를 병원 로고 대신 쓰지 않는다):
 
 | | 대학 | 병원 |
 |---|---|---|
-| 중국 | 363/363 (SVG 6, 나머지는 掌上高考 비트맵) | 자체 0 · 소속 대학 로고 221 · 머리글자 표식 610 / 831 |
-| 미국 | 211/317 (SVG 25) | 자체 19 · 소속 대학 로고 32 · 머리글자 표식 449 / 500 |
+| 미국 | 301/317 (SVG 178 · 누리집 187 · 위키데이터 114) | 419/500 (SVG 236 · 누리집 412 · 위키데이터 7) |
+| 중국 | 363/363 (SVG 6, 나머지는 掌上高考 비트맵) | 779/831 (누리집 270 · 有来医生 병원 문장 509 · SVG 1) |
 
-- 위키데이터 로고(P154)·문장(P158) → 위키백과 정보 상자 순으로 찾고, 원본이 SVG 면 SVG 로 받는다(스크립트·이벤트 속성 제거). 비트맵을 SVG 로 따라 그리지 않는다.
-- 병원 자체 로고는 위키데이터 문서 좌표가 병원과 30 km 안일 때만 쓴다. 없으면 소속 대학 로고를 쓰고 상세 패널에 「소속 대학 로고」라고 적는다(`logoNote`).
-- 모든 로고는 확인 시트(`--sheet`)로 눈으로 봤고, 맞지 않는 41곳(주 문장, 상위 체계·모체 대학, 다른 단과대학, 옛 이름, 사진)은 `data/curation/intl-logo-reject.json` 에 적어 뺐다.
+로고를 고르는 차례(**SVG 우선**은 바꾸지 않는다):
+
+1. 위키데이터 로고(P154)·문장(P158)의 **SVG 원본** (`scripts/intl_logos.py`, 파일 `logos/<ID>.svg`)
+2. 기관 **누리집 첫 화면의 SVG** — 인라인 `<svg>` 는 계산된 색을 박아 독립 파일로, `.svg` 그림·CSS 배경은 원본 그대로 (`scripts/intl_harvest_logos.mjs`, 파일 `logos/<ID>-web.svg`)
+3. 확인한 위키데이터 비트맵 / 누리집 비트맵(`-web.png`)
+4. (중국 병원) 有来医生 병원 소개의 병원 문장 (`-yl.png`, 240px)
+5. 없으면 머리글자 표식
+
+- **누리집 주소** — 미국: OpenStreetMap `website` 태그(주별 Overpass, 좌표 1 km·이름 대조), 위키데이터 P856(위키백과 문서 제목 → 좌표 30 km), AACOM 명부, 위키백과 검색(병원은 제목에 병원 낱말·도시 문서 제외). 중국: 有来医生 병원 소개의 '医院官网'(`scripts/cn_youlai.py`), OpenStreetMap, 중국어 위키백과. 검색엔진(DuckDuckGo·Bing·搜狗·百度)은 자동 요청을 막거나 엉뚱한 결과를 줘 쓰지 않는다.
+- **해외 접속 차단** — 미국 병원 누리집 다수가 한국에서 접속하면 Cloudflare 확인 화면·403·'Not available in your region' 을 낸다. 이런 곳은 Internet Archive 보관본(`https://web.archive.org/web/2026if_/<주소>`)의 첫 화면에서 받는다. 지점 페이지 보관본이 없으면 도메인 첫 화면(계열 로고)을 연다.
+- **중국 누리집** — Chrome 의 https 자동 전환이 http 전용 사이트를 `ERR_BLOCKED_BY_CLIENT` 로 막으므로 그 기능을 끄고 연다. 해외 접속을 막는 곳이 많아 有来医生 병원 문장으로 대신한다.
+- **확인** — 받은 로고는 모두 `node scripts/intl_logo_sheet.mjs` 확인 시트로 **눈으로 봤다**. 기관과 맞지 않는 그림은 `data/curation/intl-web-logo-reject.json`(누리집 그림, 114곳: 다른 기관·리뷰 사이트·차단 화면·배너·단추·아이콘 띠·빈 그림)과 `data/curation/intl-logo-reject.json`(위키데이터 그림, 41곳)에 적어 뺐다. 흰 글자 로고는 시트가 자동 판정하고(`.cache/intl_harvest/light.json`), 두 색이 섞인 것은 목록에 `"dark"`(34곳)로 적어 어두운 판 위에 놓는다(`logoOnDark`).
+- **차단 화면 그림** — 중국 누리집이 보안 서비스 '云防护'·중국전신 차단 화면을, 보관본이 Internet Archive 자체 로고를 내는 일이 반복돼 그 그림의 MD5 를 `_badHashes` 에 두고 같은 그림은 자동으로 버린다.
+- **용량** — 누리집 비트맵은 폭 640px, 有来医生 문장은 240px 로 줄이고 60 KB 가 넘으면 256색 PNG 로 저장한다.
 
 | 출처 | 방법 |
 |---|---|
@@ -622,7 +648,16 @@ med-map/
 | 디자인 개선 | 색·모서리·그림자 토큰을 다시 잡고(`tailwind.config.js`), 헤더·통계줄·필터·상세 패널·데이터 정보 창을 다듬었다. 범례 견본은 지도 마커와 같은 그리기 함수로 만든다. | `tailwind.config.js`, `src/index.css`, 각 컴포넌트 |
 | (추가) 중국=아시아, 미국=세계 지도 | `scopeFor()` 가 범위와 행정구역을 그릴 나라를 정한다. 나머지 나라는 Natural Earth 국경선만. 미국은 태평양 중심이라 경도를 180 넘게 잡는다. 라벨은 화면 중심에 가까운 세계 사본에 놓는다. | `mapStyle.ts`, `MapView.tsx`, `public/geo/world.json` |
 | (추가) 확대하면 지역명 | 시도·성·주 → 시군구·카운티 이름을 연한 글씨로. 기관 라벨·마커가 먼저 자리를 잡는다. 크게 확대하면 화면 곳곳의 지역 이름을 투명 면 레이어로 찾아 놓는다. | `scripts/build_region_labels.py`, `public/geo/labels_*.json`, `MapView.tsx` |
-| (추가) 로고는 SVG 우선, 병원도 | 미국·중국 대학과 병원 로고를 위키데이터·위키미디어에서 **SVG 원본 우선**으로 받는다. SVG 가 없으면 비트맵, 병원 자체 로고가 없으면 소속 대학 로고(`logoNote`), 그래도 없으면 머리글자 표식. | `scripts/intl_logos.py`, `data/curation/intl-logo-reject.json`, `LOGOS_BITMAP.md` |
+| (추가) 로고는 SVG 우선, 병원도 | 미국·중국 대학과 병원 로고를 위키데이터·위키미디어에서 **SVG 원본 우선**으로 받는다. SVG 가 없으면 비트맵. (처음엔 병원 자체 로고가 없으면 소속 대학 로고를 썼으나 2026-11-25 사용자 요청으로 없앴다 — 아래 2026-11-25 절) | `scripts/intl_logos.py`, `data/curation/intl-logo-reject.json`, `LOGOS_BITMAP.md` |
+
+### 2026-11-25 — 빈 로고 채우기(SVG 우선), 병원에 대학 로고 쓰지 않기, 미국 경계 교체
+
+| 요청 | 한 일 | 주요 파일 |
+|---|---|---|
+| 빈 대학·병원 로고를 비트맵이라도 채우기(SVG 우선은 그대로) | 누리집 주소를 모으고(미국 OSM·위키데이터·위키백과 검색, 중국 有来医生·OSM·중국어 위키백과) 첫 화면에서 로고 하나를 SVG 우선으로 고른다. 해외 차단은 Internet Archive 보관본, 중국 병원은 有来医生 병원 문장으로 보탰다. 1,600여 개를 확인 시트로 보고 114곳을 뺐다. 미국 대학 211→301, 미국 병원 19→419, 중국 병원 0→779(SVG 미국 25→414). | `scripts/us_homepages.py`, `scripts/cn_youlai.py`, `scripts/intl_harvest_logos.mjs`, `scripts/intl_web_logos.py`, `scripts/intl_logo_sheet.mjs`, `data/curation/intl-web-logo-reject.json`, `data/cn/youlai-alias.json` |
+| 병원에 대학 로고를 그대로 쓴 곳 바로잡기 | 소속 대학 로고 대신 쓰기(`logoNote`)를 없앴다. 병원 누리집이 실제로 대학 로고를 쓰는 곳(UToledo, UTMB, 협화 등)만 그 로고가 남는다. 확인 시트에서 병원에 대학 로고가 들어온 곳(KU Medical Center, UNMC)은 뺐다. | `scripts/intl_logos.py`, `scripts/intl_web_logos.py` |
+| 미국 주·카운티 경계 개선 | TIGER 원본(오대호·연안 수역 포함)을 2 km 로 줄이던 것을 인구조사국 지도용 경계(1:500,000, 해안선으로 자른 것)로 바꾸고 200 m 로 함께 단순화. 주 경계는 카운티를 합쳐 만들어 선이 어긋나지 않는다. 카운티 이름은 전체 이름(Fairfax County / Fairfax City). | `scripts/build_geo_us_cn.py`, `public/geo/us_state.json`, `us_county.json` |
+| (함께 고침) 미국 DO 명부·대학 이름 | DO 75곳(3곳 빠졌던 것), 대학 이름 뽑기(MUSC·텍사스 대학 체계·기부자 이름) — 위 '판단과 함정' 참고. | `scripts/us_build.py` |
 
 ### 판단과 함정 (다시 당하지 않도록)
 
@@ -635,6 +670,12 @@ med-map/
 - **PNG→SVG 변환은 하지 않는다** — 비트맵을 따라 그려 SVG 를 만들지 않는다. 원본이 SVG 인 것만 SVG 다.
 - **미국 DO 명부 PDF** — 표 선이 고르지 않아 낱말을 **고정 칸 경계**(`AACOM_COLS`: 이름 | 약칭 222 | 누리집 295 | 주소 460 | 도시 562 | 주 635 | 우편번호 670)로 나눈다. 주·우편번호 칸이 찬 줄이 학교의 첫 줄이고(칸은 위쪽 맞춤) 그다음 줄들은 이어진 글이다. 처음에 누리집 주소 모양으로 첫 줄을 찾았더니 주소가 두 줄로 꺾인 3곳(UIW·D'Youville·Orlando)이 빠지고 그 글이 앞 학교 이름에 붙었다. 원본 PDF 의 주·우편번호는 75쌍이다.
 - **대학 이름 뽑기** — `university_of()` 는 'Western University of Health Sciences' 처럼 'University of' 앞에 고유 이름이 붙는 대학과 'University of California, Davis' 처럼 쉼표 뒤 캠퍼스를 따로 다룬다. 이걸 놓치면 다른 대학이 한 대학으로 묶인다.
+- **로고 파일 이름** — 위키데이터 단계는 `logos/<ID>.*`, 누리집은 `logos/<ID>-web.*`, 有来医生은 `logos/<ID>-yl.*`. 같은 이름에 쓰면 확인한 위키데이터 로고를 덮어쓴다(한 번 당했다).
+- **有来医生 로고 위치** — 병원 페이지 머리말의 `logo--` 칸은 有来医生 자체 로고다. 병원 로고는 페이지에 실린 `hospital_info.logo_url` 에 있다.
+- **이름 맞추기** — 글자 유사도로 맞추면 도시만 다른 병원(淮安/瑞安)·번호만 다른 군 병원(962/967)이 붙는다. 정확히 같거나 한쪽이 다른 쪽을 품을 때만(남는 글자에 集团·分院 등이 없을 때) 잇고, 개명·군 개편·자치주 이름은 `data/cn/youlai-alias.json` 에 사람이 짝지었다.
+- **검색엔진 금지** — DuckDuckGo·Bing·搜狗·百度는 자동 요청을 차단하거나(보안 확인) 엉뚱한 결과(Bing 이 병원 검색에 베트남 음식)를 준다. 정리된 자료(OSM·위키데이터·有来医生)만 쓴다.
+- **WDQS** — 위키데이터 질의 서비스가 장애 대응으로 분당 1건까지 막힌 때가 있었다. `SKIP_WDQS=1` 로 건너뛰고, 위키백과 문서 제목 → `wbgetentities` 경로를 쓴다.
+- **누리집 그림의 함정** — 차단 화면(云防护·中国电信), Trustpilot·Care.com·KidsHealth 같은 외부 위젯, '返回主页'·'加入我们' 단추, 기념 배너, 같은 이름의 다른 기관(New England College, California College San Diego, The Iowa Clinic), 인수 전 옛 로고가 섞여 나온다. 확인 시트를 반드시 본다.
 - **수치의 시점** — 의료 체계 탭의 수치는 2026-11-24 에 확인한 값(OECD Health at a Glance 2025, 국가위건위 2024 공보, 미국 인구조사국 2025, NRMP 2026)이다. 해마다 갱신이 필요하다.
 
 ### 다시 만드는 순서 (미국·중국)
@@ -656,7 +697,8 @@ npm run typecheck && npm test && npm run validate && npm run e2e
 
 ### 남은 일
 
-- 미국·중국 **병원 자체 로고**는 위키데이터에 등록된 곳만 있다. 나머지는 소속 대학 로고나 머리글자 표식이다. 병원 누리집에서 받으려면 한국 때처럼 `harvest_logos.mjs` 방식이 필요하다(미국 CMS 자료에는 누리집 주소가 없다).
+- 로고가 아직 없는 곳: 미국 병원 81 · 미국 대학 16 · 중국 병원 52. 대부분 누리집이 해외 접속을 막고 보관본도 없거나, 누리집 주소를 찾지 못한 곳이다(중국은 有来医生에도 없는 곳). 목록은 `LOGOS_BITMAP.md` 끝의 '로고가 없는 기관' 절. 미국 안에서 접속하면 `intl_harvest_logos.mjs` 로 바로 받을 수 있다.
+- 중국 병원 로고 대부분(有来医生 문장·누리집)이 비트맵이다. 중국 병원 누리집에는 SVG 로고가 거의 없다.
 - 중국 병원 좌표 중 건물을 못 찾아 **성·도시 대표점**을 쓴 곳이 있다(상세 패널에 '근사 위치'). 바이두·가오더 지도는 키가 필요해 쓰지 않았다.
 - 미국 치과대학은 위키백과 목록이라 CODA 공식 명부와 대조가 필요하다. 미국·중국 의대 정원은 싣지 않았다(AAMC 표, 중국 각 성 모집 계획).
 - 허브 사이트(`unified_map`)의 메디컬 맵 소개문이 아직 "한국·일본"이다.

@@ -7,6 +7,12 @@ async function openFilters(page: Page) {
     if ((await toggle.getAttribute('aria-expanded')) !== 'true') await toggle.click()
   }
   await expect(page.getByRole('checkbox', { name: '서울서북' })).toBeVisible()
+  // 좁은 화면의 필터 패널은 화면 밖으로 밀려나 숨는다(toBeVisible 은 화면 밖이어도 참). 실제로 들어올 때까지 본다.
+  const country = page.getByRole('group', { name: '나라' })
+  if (!(await country.evaluate((el) => el.getBoundingClientRect().right > 0))) {
+    await toggle.click()
+  }
+  await expect(country).toBeInViewport()
 }
 
 async function waitForMap(page: Page) {

@@ -337,7 +337,7 @@ def km(a, b):
 
 
 def hospitals(doc, reject, host):
-    """병원 로고: 위키데이터(문서 좌표가 30 km 안일 때만) → 소속 대학 로고 → 없음(머리글자 표식)."""
+    """병원 로고: 위키데이터(문서 좌표가 30 km 안일 때만). 나머지는 intl_web_logos.py 가 누리집에서 받는다."""
     def titles_of(h):
         names = [h["officialName"], *h.get("aliases", [])]
         if host == "en":
@@ -373,11 +373,8 @@ def hospitals(doc, reject, host):
             own += 1
             svg += ext == ".svg"
             continue
-        uni = next((school_logo.get(r["schoolId"]) for r in h.get("universityRelations", []) if school_logo.get(r["schoolId"])), None)
-        h["logo"] = uni
-        if uni:
-            h["logoNote"] = "병원 자체 로고를 찾지 못해 소속 대학 로고를 쓴다."
-            fallback += 1
+        # 소속 대학 로고를 병원 로고 대신 쓰지 않는다(사용자 지시 2026-11-25). 누리집 로고는 intl_web_logos.py 가 잇는다.
+        h["logo"] = None
     print(f"{host} 병원 로고: 자체 {own} (SVG {svg}) · 소속 대학 {fallback} · 없음 {len(doc['hospitals']) - own - fallback} / {len(doc['hospitals'])}")
 
 

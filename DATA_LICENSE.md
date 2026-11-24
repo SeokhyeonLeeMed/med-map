@@ -35,7 +35,7 @@
 - 병원: CMS Provider of Services File 2026 Q3 (미국 공공 영역)
 - MD 과정: LCME 공식 명부 / DO 과정: AACOM College Directory / 치과대학: Wikipedia 목록 (CC BY-SA, 2차 자료)
 - 좌표: U.S. Census Geocoder(공공 영역), 위키백과 문서 좌표(CC BY-SA), OpenStreetMap(ODbL)
-- 경계: geoBoundaries USA (U.S. Census MAF/TIGER, 공공 영역)
+- 경계: U.S. Census Bureau Cartographic Boundary Files 2024, 1:500,000 (`cb_2024_us_state_500k`, `cb_2024_us_county_500k`, 공공 영역). 해안선에 맞춰 자른 지도용 경계다.
 
 ## 중국 — `public/data/cn.json`, `public/geo/cn_*.json`
 
@@ -80,6 +80,14 @@ OECD Health at a Glance 2025, 각국 정부·인증기관 자료를 바탕으로
 - 기관의 요청이 있으면 해당 로고를 뺍니다.
 
 로고가 없는 기관은 화면에서 기관명 머리글자를 쓴 공통 기본 표식으로 그려집니다.
+
+미국·중국 기관 로고를 받은 곳(모두 사람이 확인 시트로 보고 맞지 않는 것을 뺐다):
+
+- 위키데이터 로고(P154)·문장(P158) — 위키미디어 공용의 원본 파일(SVG 우선)
+- 각 기관 공식 누리집 첫 화면의 로고(기관마다 첫 화면 한 번). 누리집 주소는 OpenStreetMap `website` 태그(ODbL), 위키데이터 공식 누리집(P856), AACOM 명부, 有来医生 병원 소개에서 얻었다.
+- 해외 접속을 막는 누리집은 Internet Archive(Wayback Machine)에 보관된 첫 화면
+- 중국 병원 중 누리집에 접속하지 못한 곳은 有来医生(m.youlai.cn) 병원 소개의 병원 문장(`logos/<ID>-yl.png`)
+- 중국 대학은 掌上高考 대학 로고
 
 ## 서체
 

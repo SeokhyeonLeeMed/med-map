@@ -31,9 +31,12 @@ def main() -> int:
             insts.append((x, country))
     jp = load("public", "data", "jp.json")
     insts += [(x, "일본") for x in jp["hospitals"] + jp["schools"]]
-    # 미국·중국은 대학 로고만 싣는다(병원은 머리글자 표식).
+    # 미국·중국은 대학과 병원 모두.
     for f, country in (("us.json", "미국"), ("cn.json", "중국")):
-        insts += [(x, country) for x in load("public", "data", f)["schools"]]
+        doc = load("public", "data", f)
+        insts += [(x, country) for x in doc["schools"] + doc["hospitals"]]
+    src_path = os.path.join(ROOT, ".cache", "intl_harvest", "sources.json")
+    web_src = json.load(open(src_path, encoding="utf-8")) if os.path.exists(src_path) else {}
 
     rows, no_logo = [], []
     for x, country in insts:
@@ -51,7 +54,12 @@ def main() -> int:
         except OSError:
             size = "?"
         e = manifest.get(x["id"], {})
-        if country == "중국":
+        if "-web." in (x.get("logo") or ""):
+            w = web_src.get(x["id"], {})
+            origin = f"누리집 첫 화면 ({w.get('page') or '주소 미상'}; SVG 없음)"
+        elif "-yl." in (x.get("logo") or ""):
+            origin = "有来医生 병원 문장 (누리집에 접속하지 못함)"
+        elif country == "중국":
             origin = "掌上高考 대학 로고 (위키데이터에 SVG 없음)"
         elif country == "미국":
             origin = "위키미디어 공용 (SVG 원본 없음)"
