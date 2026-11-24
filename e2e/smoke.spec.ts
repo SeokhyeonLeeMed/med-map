@@ -273,3 +273,58 @@ test('의과·치과대학이 함께 있는 대학은 하나로 보이고 단과
     await expect(panel.getByRole('button', { name: new RegExp(name) }).first()).toBeVisible()
   }
 })
+
+test('웹앱 설치 정보에 사이트 로고가 있다', async ({ page, request }) => {
+  await page.goto('/')
+  const href = await page.locator('link[rel="manifest"]').getAttribute('href')
+  const res = await request.get(href!)
+  expect(res.ok()).toBe(true)
+  const manifest = await res.json()
+  expect(manifest.display).toBe('standalone')
+  expect(manifest.icons.some((i: { purpose?: string }) => i.purpose === 'maskable')).toBe(true)
+  for (const icon of manifest.icons) expect((await request.get(`/${icon.src}`)).ok()).toBe(true)
+  expect((await request.get((await page.locator('link[rel="apple-touch-icon"]').getAttribute('href'))!)).ok()).toBe(true)
+})
+
+test('범례 단추와 지도 출처 단추가 겹치지 않는다', async ({ page }) => {
+  await waitForMap(page)
+  const legend = await page.getByRole('button', { name: /범례 펼치기/ }).boundingBox()
+  const attrib = await page.locator('.maplibregl-ctrl-attrib').boundingBox()
+  expect(legend && attrib).toBeTruthy()
+  const apart = legend!.x + legend!.width <= attrib!.x || attrib!.x + attrib!.width <= legend!.x ||
+    legend!.y + legend!.height <= attrib!.y || attrib!.y + attrib!.height <= legend!.y
+  expect(apart).toBe(true)
+})
+
+test('중국과 미국을 켜면 그 나라 기관이 나오고 상세 정보가 보인다', async ({ page }) => {
+  await page.goto('/?country=cn')
+  await expect(page.getByRole('button', { name: /^중국 \d/ })).toBeVisible({ timeout: 20_000 })
+  await page.getByLabel('기관 검색').fill('四川大学华西医院')
+  await page.getByRole('option').first().click()
+  const panel = page.getByRole('complementary', { name: '기관 상세 정보' })
+  await expect(panel.getByRole('heading').first()).toContainText('四川大学华西医院')
+  await expect(panel.getByText(/住培基地/).first()).toBeVisible()
+
+  await page.goto('/?country=us')
+  await expect(page.getByRole('button', { name: /^미국 \d/ })).toBeVisible({ timeout: 20_000 })
+  await page.getByLabel('기관 검색').fill('Massachusetts General')
+  await page.getByRole('option').first().click()
+  await expect(panel.getByRole('heading').first()).toContainText('Massachusetts General')
+  await expect(panel.getByText('주요 제휴 (Major)')).toBeVisible()
+})
+
+test('의료 체계 탭에서 나라별 도식과 설명을 본다', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: '의료 체계' }).click()
+  await expect(page).toHaveURL(/view=systems/)
+  const view = page.getByTestId('systems-view')
+  await expect(view.getByRole('heading', { name: '제도 비교표' })).toBeVisible()
+  for (const name of ['한국', '일본', '중국', '미국']) {
+    await view.getByRole('tab', { name }).click()
+    await expect(view.getByRole('heading', { name: '돈의 흐름' })).toBeVisible()
+    await expect(view.getByRole('heading', { name: '의사가 되는 경로' })).toBeVisible()
+  }
+  await view.getByRole('button', { name: '지도에서 미국 보기' }).click()
+  await expect(page).toHaveURL(/country=us/)
+  await expect(page.getByTestId('map')).toBeVisible()
+})

@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import type { Country, Dataset, Discipline, Filters, HospitalTrait, Institution, MacroRegion } from '../types'
 import {
   applyFilters,
+  COUNTRIES,
   COUNTRY_LABEL,
   countryOf,
   DISCIPLINE_LABEL,
@@ -10,14 +11,20 @@ import {
   isHospital,
   macroState,
   normalizeQuery,
+  regionCountry,
   TRAIT_DEFINITION,
   TRAIT_LABEL,
   TRAITS_BY_COUNTRY,
 } from '../lib/domain'
 import { useStore } from '../store'
 
-const COUNTRIES: Country[] = ['KR', 'JP']
 const DISCIPLINES: Discipline[] = ['medical', 'dental']
+const REGION_UNIT: Record<Country, string> = {
+  KR: '광역 → 응급의료권역',
+  JP: '都道府県 → 市区町村',
+  CN: '省级 → 地级',
+  US: 'State → County',
+}
 
 /**
  * 필터 패널.
@@ -30,7 +37,7 @@ export function FilterPanel() {
   const filters = useStore((s) => s.filters)
   const trainedIds = useStore((s) => s.trainedIds)
   const searchIndex = useStore((s) => s.searchIndex)
-  const japanState = useStore((s) => s.japanState)
+  const countryState = useStore((s) => s.countryState)
   const setCountries = useStore((s) => s.setCountries)
   const setKinds = useStore((s) => s.setKinds)
   const setDisciplines = useStore((s) => s.setDisciplines)
@@ -80,10 +87,10 @@ export function FilterPanel() {
   return (
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between border-b border-line px-4 py-2.5">
-        <h2 className="text-xs font-semibold uppercase tracking-wider text-ink-mute">
+        <h2 className="text-sm font-semibold text-ink">
           필터
           {activeCount > 0 && (
-            <span className="ml-1.5 rounded-full bg-brand px-1.5 py-px font-num text-[10px] text-white">{activeCount}</span>
+            <span className="ml-1.5 rounded-full bg-brand px-1.5 py-0.5 text-[10px] font-semibold text-white">{activeCount}</span>
           )}
         </h2>
         <button
@@ -96,7 +103,7 @@ export function FilterPanel() {
       </div>
 
       <div className="flex-1 overflow-y-auto px-4 py-3 text-sm">
-        <Section title="나라" hint="둘 다 켜면 한 지도에서 함께 봅니다.">
+        <Section title="나라" hint="중국을 켜면 아시아, 미국을 켜면 세계 지도로 넓어집니다. 여러 나라를 함께 볼 수 있습니다.">
           <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="나라">
             {COUNTRIES.map((c) => {
               const on = filters.countries.includes(c)
@@ -111,18 +118,20 @@ export function FilterPanel() {
                     setCountries(on ? filters.countries.filter((x) => x !== c) : [...filters.countries, c])
                   }
                   label={COUNTRY_LABEL[c]}
-                  count={c === 'JP' && japanState !== 'ready' ? null : counts.byCountry.get(c) ?? 0}
-                  loading={c === 'JP' && japanState === 'loading'}
+                  count={c !== 'KR' && countryState[c] !== 'ready' ? null : counts.byCountry.get(c) ?? 0}
+                  loading={c !== 'KR' && countryState[c] === 'loading'}
                 />
               )
             })}
           </div>
-          {japanState === 'error' && (
-            <p className="mt-1.5 text-2xs text-alert">일본 자료를 불러오지 못했습니다. 일본을 껐다 다시 켜 보세요.</p>
+          {COUNTRIES.some((c) => c !== 'KR' && countryState[c] === 'error') && (
+            <p className="mt-1.5 text-2xs text-alert">
+              {COUNTRIES.filter((c) => c !== 'KR' && countryState[c] === 'error').map((c) => COUNTRY_LABEL[c]).join('·')} 자료를 불러오지 못했습니다. 껐다 다시 켜 보세요.
+            </p>
           )}
         </Section>
 
-        <Section title="분야" hint="일본의 医歯 통합 대학병원은 두 분야 모두에 듭니다.">
+        <Section title="분야" hint="의과·치과가 한 병원인 일본 대학병원은 두 분야 모두에 듭니다.">
           <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="분야">
             {DISCIPLINES.map((d) => {
               const on = filters.disciplines.includes(d)
@@ -227,7 +236,7 @@ function Regions({
   const q = normalizeQuery(query)
 
   const groups = countries.map((c) => {
-    const macros = data.regions.macroRegions.filter((m) => (m.id.startsWith('jp-') ? 'JP' : 'KR') === c)
+    const macros = data.regions.macroRegions.filter((m) => regionCountry(m.id) === c)
     const rows = macros
       .map((m) => {
         const subs = m.subRegions.map((id) => subById.get(id)!).filter(Boolean)
@@ -254,15 +263,15 @@ function Regions({
         type="search"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder="지역 이름으로 찾기 (예: 경기, 東京, 横浜)"
+        placeholder="지역 이름으로 찾기 (예: 경기, 東京, 北京, Texas)"
         aria-label="지역 이름으로 찾기"
-        className="mb-2 w-full rounded border border-line bg-white px-2 py-1 text-xs placeholder:text-ink-faint focus:border-brand focus:outline-none"
+        className="mb-2 w-full rounded-lg border border-transparent bg-paper-sunk px-2.5 py-1.5 text-xs transition-colors placeholder:text-ink-faint focus:border-brand focus:bg-white focus:outline-none"
       />
       {groups.map(({ c, rows }) => (
         <div key={c} className="mb-2">
           {countries.length > 1 && (
             <p className="mb-1 text-2xs font-medium text-ink-mute">
-              {COUNTRY_LABEL[c]} <span className="text-ink-faint">· {c === 'KR' ? '광역 → 응급의료권역' : '都道府県 → 市区町村'}</span>
+              {COUNTRY_LABEL[c]} <span className="text-ink-faint">· {REGION_UNIT[c]}</span>
             </p>
           )}
           {rows.length === 0 && <p className="px-1.5 text-2xs text-ink-faint">맞는 지역이 없습니다.</p>}
@@ -273,7 +282,7 @@ function Regions({
                 macro={m}
                 subs={subs}
                 total={total}
-                // 한국은 권역이 적어 처음부터 펼쳐 두고, 시구정촌이 많은 일본은 접어 둔다. ▶ 로 반대로 바꾼다.
+                // 한국은 권역이 적어 처음부터 펼쳐 두고, 하위 지역이 많은 나라는 접어 둔다. ▶ 로 반대로 바꾼다.
                 expanded={(c === 'KR') !== open.has(m.id) || !!q || macroState(m, selected) === 'partial'}
                 onExpand={() => toggleOpen(m.id)}
                 selected={selected}
@@ -331,11 +340,11 @@ function MacroRow({
           <TriBox state={st} />
           <span className="truncate font-medium">{macro.name}</span>
           {picked > 0 && st !== 'all' && (
-            <span className="shrink-0 font-num text-[10px] text-brand">
+            <span className="shrink-0 text-[10px] text-brand">
               {picked}/{macro.subRegions.length}
             </span>
           )}
-          <span className="ml-auto font-num text-2xs tabular-nums text-ink-faint">{total}</span>
+          <span className="ml-auto text-2xs tabular-nums text-ink-faint">{total}</span>
         </button>
       </div>
       {expanded && (
@@ -358,7 +367,7 @@ function MacroRow({
                     공유
                   </span>
                 )}
-                <span className="ml-auto font-num text-2xs tabular-nums text-ink-faint">{bySub.get(sr.id) ?? 0}</span>
+                <span className="ml-auto text-2xs tabular-nums text-ink-faint">{bySub.get(sr.id) ?? 0}</span>
               </label>
             </li>
           ))}
@@ -395,7 +404,7 @@ function TriBox({ state }: { state: 'all' | 'partial' | 'none' }) {
 function Section({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
     <section className="mb-5">
-      <h3 className="mb-1.5 text-2xs font-semibold uppercase tracking-wider text-ink-faint">{title}</h3>
+      <h3 className="mb-2 text-xs font-semibold text-ink-mute">{title}</h3>
       {children}
       {hint && <p className="mt-1.5 text-2xs leading-snug text-ink-faint">{hint}</p>}
     </section>
@@ -429,8 +438,8 @@ function Toggle({
       aria-disabled={disabled}
       title={title}
       className={
-        'flex items-center gap-1.5 rounded border px-2 py-1.5 text-left text-xs transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand ' +
-        (on ? 'border-brand bg-brand-soft text-ink' : 'border-line bg-white text-ink-mute hover:border-line-strong') +
+        'flex items-center gap-1.5 rounded-lg border px-2.5 py-2 text-left text-xs transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand ' +
+        (on ? 'border-brand/50 bg-brand-soft text-ink' : 'border-line bg-white text-ink-mute hover:border-line-strong') +
         (disabled ? ' cursor-default' : '')
       }
     >
@@ -448,7 +457,7 @@ function Toggle({
         )}
       </span>
       <span className="font-medium">{label}</span>
-      <span className="ml-auto font-num text-2xs tabular-nums text-ink-faint">
+      <span className="ml-auto text-2xs tabular-nums text-ink-faint">
         {loading ? '…' : count == null ? '' : count}
       </span>
     </button>
@@ -467,11 +476,11 @@ function Chip({ on, onClick, label, count }: { on: boolean; onClick: () => void;
           ? 'border-brand bg-brand text-white'
           : count === 0
             ? 'border-line bg-white text-ink-faint'
-            : 'border-line-strong bg-white text-ink-soft hover:border-brand/60')
+            : 'border-line bg-white text-ink-soft hover:border-brand/60 hover:bg-brand-tint')
       }
     >
       {label}
-      <span className={'font-num text-[10px] tabular-nums ' + (on ? 'text-white/80' : 'text-ink-faint')}>{count}</span>
+      <span className={'text-[10px] tabular-nums ' + (on ? 'text-white/80' : 'text-ink-faint')}>{count}</span>
     </button>
   )
 }

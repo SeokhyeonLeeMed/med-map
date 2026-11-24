@@ -31,6 +31,9 @@ def main() -> int:
             insts.append((x, country))
     jp = load("public", "data", "jp.json")
     insts += [(x, "일본") for x in jp["hospitals"] + jp["schools"]]
+    # 미국·중국은 대학 로고만 싣는다(병원은 머리글자 표식).
+    for f, country in (("us.json", "미국"), ("cn.json", "중국")):
+        insts += [(x, country) for x in load("public", "data", f)["schools"]]
 
     rows, no_logo = [], []
     for x, country in insts:
@@ -48,7 +51,11 @@ def main() -> int:
         except OSError:
             size = "?"
         e = manifest.get(x["id"], {})
-        if e.get("sourceDir") == "web":
+        if country == "중국":
+            origin = "掌上高考 대학 로고 (위키데이터에 SVG 없음)"
+        elif country == "미국":
+            origin = "위키미디어 공용 (SVG 원본 없음)"
+        elif e.get("sourceDir") == "web":
             origin = e.get("sourceUrl") or e.get("pageUrl") or "누리집"
         elif e.get("fileName"):
             origin = f"로고 폴더 {e.get('sourceDir')}: {e['fileName']}"
@@ -59,7 +66,8 @@ def main() -> int:
             kind = "치과" + kind
         rows.append((country, kind, x["officialName"], logo, size, origin, x["id"]))
 
-    rows.sort(key=lambda r: (r[0] != "한국", r[1], r[2]))
+    order = {"한국": 0, "일본": 1, "중국": 2, "미국": 3}
+    rows.sort(key=lambda r: (order.get(r[0], 9), r[1], r[2]))
     total = sum(1 for x, _ in insts if x.get("logo"))
     lines = [
         "# 비트맵 로고 목록",

@@ -1,8 +1,8 @@
-import type { Hospital, HospitalNetwork, MedicalSchool, Regions, Relation, SourceRef } from '../types'
+import type { Country, Hospital, HospitalNetwork, MedicalSchool, Regions, Relation, SourceRef } from '../types'
 
-/** public/data/jp.json 의 모양(scripts/jp_build.py 가 만든다) */
-export interface JapanFile {
-  meta: { country: 'JP'; asOf: string; note: string; counts: Record<string, number> }
+/** public/data/{jp,cn,us}.json 의 모양(scripts/jp_build.py · cn_build.py · us_build.py 가 만든다) */
+export interface CountryFile {
+  meta: { country: Country; asOf: string; note: string; counts: Record<string, number> }
   hospitals: Hospital[]
   schools: MedicalSchool[]
   relations: Relation[]
@@ -10,6 +10,8 @@ export interface JapanFile {
   regions: Regions
   sources: SourceRef[]
 }
+
+export type JapanFile = CountryFile
 
 /** 일본 의료인 수 항목. 원자료 열 이름 앞부분(…Full = 상근, …Part = 비상근 상근 환산) */
 export const JP_STAFF_ROWS: Array<{ key: string; label: string }> = [

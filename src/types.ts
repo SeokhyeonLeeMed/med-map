@@ -107,7 +107,21 @@ export interface BedDetail {
   note?: string
 }
 
-export type Country = 'KR' | 'JP'
+export type Country = 'KR' | 'JP' | 'CN' | 'US'
+
+/** 따로 받아 오는 나라. 한국은 첫 화면에 함께 받는다. */
+export type ForeignCountry = Exclude<Country, 'KR'>
+
+/**
+ * 미국·중국 기관의 표시 정보.
+ * 나라마다 제도가 달라 한국 필드에 억지로 맞추지 않고, 빌드 때 정한 항목을 그대로 보여 준다.
+ */
+export interface IntlInfo {
+  badges: string[]
+  rows: Array<{ label: string; value: string; note?: string | null }>
+  traits: HospitalTrait[]
+  sourceIds?: string[]
+}
 
 /** 분야. 의과(기본)와 치과. */
 export type Discipline = 'medical' | 'dental'
@@ -153,6 +167,7 @@ export interface Hospital {
   country?: Country
   discipline?: DisciplineMark
   jp?: JapanHospitalInfo
+  intl?: IntlInfo
   officialName: string
   commonName: string
   preferredName?: string
@@ -184,6 +199,8 @@ export interface Hospital {
   logo: string | null
   /** 흰 글자 로고라 어두운 판 위에 놓아야 보인다 */
   logoOnDark?: boolean
+  /** 자체 로고가 아니라 상위 기관(소속 대학 등) 로고를 쓰는 경우 그 사유 */
+  logoNote?: string
   /** 출처가 여럿이면 sourceIds 에 모두 적는다. */
   history: Sourced<string> & { sourceIds?: string[] }
   centers: { status: VerificationStatus; items: unknown[]; note?: string }
@@ -209,6 +226,7 @@ export interface MedicalSchool {
   /** 'dental' 이면 치과대학·치의학(전문)대학원·歯学部 */
   discipline?: DisciplineMark
   jp?: { establishmentType: string | null }
+  intl?: IntlInfo
   officialName: string
   universityName: string
   schoolKind: string
@@ -395,6 +413,18 @@ export type HospitalTrait =
   | 'jpUnivMain'
   /** 일본: 大学病院 分院(研究所附属·指定管理 포함) */
   | 'jpUnivBranch'
+  /** 중국: 三甲(제3자 명단과 대조한 일부확인 값) */
+  | 'cn3A'
+  /** 중국: 대학 부속·소속 병원 */
+  | 'cnUniv'
+  /** 중국: 전문병원(명칭 기준) */
+  | 'cnSpecialty'
+  /** 미국: MD·DO 레지던시 프로그램 신고 */
+  | 'usResidency'
+  /** 미국: 어린이병원 */
+  | 'usChildren'
+  /** 미국: 공공 병원(연방·주·지방·병원구·부족) */
+  | 'usPublic'
 
 export interface Filters {
   /** 보여 줄 나라. 하나 이상. */

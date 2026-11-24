@@ -323,11 +323,63 @@ def main() -> int:
         jp_counts = (f" · 일본 기관 {len(jp_insts)} (병원 {len(jp['hospitals'])} · 의학부·歯学部 {len(jp['schools'])}), "
                      f"관계 {len(jp['relations'])}, 계열 {len(jp['networks'])}, 시구정촌 {len(jp_subs)}")
 
+    # ------------------------------------------------------------ 미국 · 중국
+    intl_counts = ""
+    seen_ids = hosp_ids | {s["id"] for s in schools}
+    if os.path.exists(jp_path):
+        seen_ids |= jp_ids
+    for file, label, prefix, region_prefix, lat_box, lon_box in (
+        ("us.json", "미국", "us", "us-", (17, 72), (-180, -64)),
+        ("cn.json", "중국", "cn", "chn-", (17, 54), (73, 136)),
+    ):
+        path = os.path.join(ROOT, "public", "data", file)
+        if not os.path.exists(path):
+            r.error("수록 범위", f"{file} 이 없다")
+            continue
+        doc = json.load(io.open(path, encoding="utf-8"))
+        insts = doc["hospitals"] + doc["schools"]
+        ids = {i["id"] for i in insts}
+        src = {x["id"] for x in doc["sources"]}
+        subs = {s["id"] for s in doc["regions"]["subRegions"]}
+        if len(ids) != len(insts):
+            r.error("중복 ID", f"{label} 기관 ID 가 겹친다")
+        if ids & seen_ids:
+            r.error("중복 ID", f"{label} 기관 ID 가 다른 나라 기관과 겹친다")
+        seen_ids |= ids
+        if any(not s.startswith(region_prefix) for s in subs):
+            r.error("권역 ID", f"{label} 지역 ID 는 {region_prefix} 로 시작해야 한다(한국 권역과 겹치지 않게)")
+        for i in insts:
+            name = i["officialName"]
+            c = i.get("coord") or {}
+            if c.get("lat") is None:
+                r.error("좌표", f"[{label}] {name}: 좌표 없음")
+            elif not (lat_box[0] <= c["lat"] <= lat_box[1] and lon_box[0] <= c["lon"] <= lon_box[1]):
+                r.error("좌표 범위", f"[{label}] {name}: 범위 밖 좌표 {c['lat']}, {c['lon']}")
+            if c.get("sourceId") not in src:
+                r.error("출처", f"[{label}] {name}: 좌표 출처 불명")
+            if i.get("subRegionId") not in subs:
+                r.error("권역 ID", f"[{label}] {name}: 알 수 없는 지역 {i.get('subRegionId')}")
+            if not str(i.get("sgg") or "").startswith(prefix):
+                r.error("권역 ID", f"[{label}] {name}: 지역 코드에 {prefix} 접두어가 없다")
+            logo = i.get("logo")
+            if logo and not os.path.exists(os.path.join(ROOT, "public", logo)):
+                r.error("로고", f"[{label}] {name}: 로고 파일 없음 {logo}")
+            for sid_ in (i.get("intl") or {}).get("sourceIds", []):
+                if sid_ not in src:
+                    r.error("출처", f"[{label}] {name}: 출처 불명 {sid_}")
+        for rel in doc["relations"]:
+            if rel["fromId"] not in ids or rel["toId"] not in ids:
+                r.error("참조 무결성", f"[{label}] 관계가 없는 기관을 가리킴: {rel['fromId']} → {rel['toId']}")
+        for n in doc["networks"]:
+            if any(m not in ids for m in n["memberIds"]) or n.get("sourceId") not in src:
+                r.error("병원 계열", f"[{label}] {n['name']}: 구성 병원이나 출처가 맞지 않는다")
+        intl_counts += f" · {label} 기관 {len(insts)} (병원 {len(doc['hospitals'])} · 대학 {len(doc['schools'])}), 관계 {len(doc['relations'])}"
+
     print(r.render())
     print(f"\n  기관 {len(hospitals) + len(schools)} (병원 {len(hospitals)} · 의과·치과대학 {len(schools)})")
     print(f"  관계 {len(relations)} · 모집 단위 {len(units)} · 모집 기록 {len(recruitment)}")
     print(f"  세부권역 {len(regions['subRegions'])} · 대권역 {len(regions['macroRegions'])} · 출처 {len(sources)}")
-    print(f"  병원 계열 {len(networks)}{jp_counts}")
+    print(f"  병원 계열 {len(networks)}{jp_counts}{intl_counts}")
     return 1 if r.errors else 0
 
 

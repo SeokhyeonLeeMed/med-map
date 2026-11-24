@@ -26,6 +26,12 @@ export const TRAIT_LABEL: Record<HospitalTrait, string> = {
   jpTokutei: '特定機能病院',
   jpUnivMain: '大学病院 本院',
   jpUnivBranch: '大学病院 分院',
+  cn3A: '三甲 (3급 갑등)',
+  cnUniv: '대학 부속 병원',
+  cnSpecialty: '전문병원',
+  usResidency: '레지던시 운영',
+  usChildren: '어린이병원',
+  usPublic: '공공 병원',
 }
 
 /** 필터 칩에 쓰는 짧은 이름 */
@@ -37,14 +43,43 @@ export const TRAIT_SHORT: Record<HospitalTrait, string> = {
   jpTokutei: '特定機能病院',
   jpUnivMain: '大学病院 本院',
   jpUnivBranch: '大学病院 分院',
+  cn3A: '三甲',
+  cnUniv: '대학 부속',
+  cnSpecialty: '전문병원',
+  usResidency: '레지던시',
+  usChildren: '어린이병원',
+  usPublic: '공공 병원',
 }
 
 export const TRAITS_BY_COUNTRY: Record<Country, HospitalTrait[]> = {
   KR: ['tertiary', 'secondary', 'university', 'emergency'],
   JP: ['jpTokutei', 'jpUnivMain', 'jpUnivBranch'],
+  CN: ['cn3A', 'cnUniv', 'cnSpecialty'],
+  US: ['usResidency', 'usChildren', 'usPublic'],
 }
 
-export const COUNTRY_LABEL: Record<Country, string> = { KR: '한국', JP: '일본' }
+export const COUNTRIES: Country[] = ['KR', 'JP', 'CN', 'US']
+
+export const COUNTRY_LABEL: Record<Country, string> = { KR: '한국', JP: '일본', CN: '중국', US: '미국' }
+
+/**
+ * 지역 ID 의 앞부분으로 나라를 가른다. 한국 권역 ID 에는 접두어가 없다.
+ * 한국 권역에 'cn-cheonan'(충남 천안)이 있어 중국 지역은 'chn-' 을 쓴다.
+ */
+export function regionCountry(id: string): Country {
+  if (id.startsWith('jp-')) return 'JP'
+  if (id.startsWith('chn-')) return 'CN'
+  if (id.startsWith('us-')) return 'US'
+  return 'KR'
+}
+
+/** 기관 ID 의 앞부분으로 나라를 가른다. 링크로 들어왔을 때 그 나라를 켜는 데 쓴다. */
+export function institutionCountry(id: string): Country {
+  if (id.startsWith('jp-')) return 'JP'
+  if (/^cn-[hsd]-/.test(id)) return 'CN'
+  if (id.startsWith('us-')) return 'US'
+  return 'KR'
+}
 
 export function countryOf(x: Institution): Country {
   return x.country ?? 'KR'
@@ -70,7 +105,10 @@ export function kindLabel(x: Institution): string {
 }
 
 export function traitCountry(t: HospitalTrait): Country {
-  return t.startsWith('jp') ? 'JP' : 'KR'
+  if (t.startsWith('jp')) return 'JP'
+  if (t.startsWith('cn')) return 'CN'
+  if (t.startsWith('us')) return 'US'
+  return 'KR'
 }
 
 /** 각 특성이 무엇을 근거로 한 분류인지. 화면에도 그대로 보여 준다. */
@@ -87,6 +125,13 @@ export const TRAIT_DEFINITION: Record<HospitalTrait, string> = {
     '후생노동성이 승인한 특정기능병원(2026-10-01 기준 88곳). 한국의 상급종합병원과 비슷한 제도이지만 기준이 달라 같은 것으로 묶지 않는다.',
   jpUnivMain: '의학부를 둔 대학의 본원. 특정기능병원 A 로 승인된 대학병원을 본원으로 보고, 승인이 없는 대학은 근거를 적어 지정했다.',
   jpUnivBranch: '대학병원의 분원. 대학 연구소 부속병원과 대학이 지정관리자로 운영하는 병원도 포함한다.',
+  cn3A:
+    '중국 병원 등급의 최상위인 3급 갑등. 전국 공식 명부가 공개되어 있지 않아 제3자 명단과 이름을 대조한 일부확인 값이다. 표시가 없다고 해서 三甲이 아닌 것은 아니다.',
+  cnUniv: '병원 공식 명칭이 대학·의학원 이름을 포함하는 부속·소속 병원.',
+  cnSpecialty: '종양·아동·부인·구강·정신·안과 등 병원 이름에 전문 분야가 드러나는 병원. 이 사이트가 탐색 편의를 위해 묶은 분류다.',
+  usResidency: 'CMS Provider of Services 파일에 MD 또는 DO 계열 레지던시 프로그램을 신고한 병원.',
+  usChildren: 'CMS 분류상 어린이병원(Children’s Hospital).',
+  usPublic: '연방·주·지방 정부, 병원구, 부족 정부가 운영한다고 CMS 에 신고한 병원.',
 }
 
 export function isHospital(x: Institution): x is Hospital {
@@ -124,6 +169,7 @@ const SECONDARY_KINDS = new Set(['종합병원', '병원', '정신병원', '요�
 
 export function hospitalTraits(h: Hospital, trainedIds: Set<string>, asOf = AS_OF): HospitalTrait[] {
   const out: HospitalTrait[] = []
+  if (h.intl) return h.intl.traits
   if (h.country === 'JP') {
     if (h.jp?.tokutei) out.push('jpTokutei')
     if (h.jp?.role === '本院') out.push('jpUnivMain')
@@ -311,11 +357,10 @@ export function applyFilters(data: Dataset, filters: Filters, ctx: FilterContext
   const countries = new Set(filters.countries)
   const disciplines = new Set(filters.disciplines)
   // 분류 필터는 나라별로 따로 건다. 한국 분류만 골랐다면 일본 기관은 그대로 둔다.
-  const traitsOf: Record<Country, HospitalTrait[]> = { KR: [], JP: [] }
+  const traitsOf: Record<Country, HospitalTrait[]> = { KR: [], JP: [], CN: [], US: [] }
   for (const t of filters.traits) traitsOf[traitCountry(t)].push(t)
-  // 지역도 나라별이다. 한국 권역만 골랐다면 일본 기관은 지역으로 거르지 않는다.
-  const regionCountry = (id: string): Country => (id.startsWith('jp-') ? 'JP' : 'KR')
-  const regionsOf: Record<Country, number> = { KR: 0, JP: 0 }
+  // 지역도 나라별이다. 한국 권역만 골랐다면 다른 나라 기관은 지역으로 거르지 않는다.
+  const regionsOf: Record<Country, number> = { KR: 0, JP: 0, CN: 0, US: 0 }
   for (const id of selected) regionsOf[regionCountry(id)] += 1
 
   const out: Institution[] = []
@@ -342,6 +387,10 @@ export function applyFilters(data: Dataset, filters: Filters, ctx: FilterContext
 export interface Stats {
   korea: number
   japan: number
+  china: number
+  usa: number
+  /** 미국·중국 병원 분류별 수 */
+  intlTraits: Partial<Record<HospitalTrait, number>>
   jpTokutei: number
   jpUnivMain: number
   jpUnivBranch: number
@@ -371,7 +420,7 @@ export function computeStats(
   // 기관 ID 로 세므로 한 기관이 두 대권역에 걸쳐도 중복 집계되지 않는다.
   const seen = new Set<string>()
   const s: Stats = {
-    korea: 0, japan: 0, jpTokutei: 0, jpUnivMain: 0, jpUnivBranch: 0,
+    korea: 0, japan: 0, china: 0, usa: 0, intlTraits: {}, jpTokutei: 0, jpUnivMain: 0, jpUnivBranch: 0,
     total: 0, hospitals: 0, schools: 0, dentalHospitals: 0, dentalSchools: 0, emergency: 0, tertiary: 0,
     universityHospitals: 0, withIntern: 0, withResident: 0, coordUnverified: 0,
   }
@@ -379,7 +428,10 @@ export function computeStats(
     if (seen.has(inst.id)) continue
     seen.add(inst.id)
     s.total += 1
-    if (countryOf(inst) === 'JP') s.japan += 1
+    const c = countryOf(inst)
+    if (c === 'JP') s.japan += 1
+    else if (c === 'CN') s.china += 1
+    else if (c === 'US') s.usa += 1
     else s.korea += 1
     if (inst.coord.status === '미확인') s.coordUnverified += 1
     if (isSchool(inst)) {
@@ -390,6 +442,7 @@ export function computeStats(
     s.hospitals += 1
     if (isDental(inst)) s.dentalHospitals += 1
     const traits = hospitalTraits(inst, trainedIds)
+    if (inst.intl) for (const t of traits) s.intlTraits[t] = (s.intlTraits[t] ?? 0) + 1
     if (traits.includes('jpTokutei')) s.jpTokutei += 1
     if (traits.includes('jpUnivMain')) s.jpUnivMain += 1
     if (traits.includes('jpUnivBranch')) s.jpUnivBranch += 1

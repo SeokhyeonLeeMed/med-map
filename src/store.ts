@@ -1,9 +1,24 @@
 import { create } from 'zustand'
-import type { Country, Coverage, Dataset, Discipline, Filters, HospitalTrait, Institution } from './types'
-import { buildSearchIndex, hospitalsWithTraining, toggleMacro, toggleSub, type SearchIndexEntry } from './lib/domain'
-import type { JapanFile } from './lib/japan'
+import type { Country, Coverage, Dataset, Discipline, Filters, ForeignCountry, HospitalTrait, Institution } from './types'
+import {
+  buildSearchIndex,
+  COUNTRIES,
+  hospitalsWithTraining,
+  institutionCountry,
+  regionCountry,
+  toggleMacro,
+  toggleSub,
+  traitCountry,
+  type SearchIndexEntry,
+} from './lib/domain'
+import type { CountryFile } from './lib/japan'
 
 const BASE = import.meta.env.BASE_URL
+
+const COUNTRY_FILE: Record<ForeignCountry, string> = { JP: 'jp.json', CN: 'cn.json', US: 'us.json' }
+
+export type AppView = 'map' | 'systems'
+export type LoadState = 'idle' | 'loading' | 'ready' | 'error'
 
 const EMPTY_FILTERS: Filters = {
   countries: ['KR'],
@@ -33,11 +48,14 @@ export interface AppState {
   /** 전체 모집 기록(큰 파일)을 받아 왔는지 */
   recruitmentState: 'idle' | 'loading' | 'ready' | 'error'
   filterPanelOpen: boolean
-  /** 일본 데이터(약 800 KB)는 일본을 처음 켤 때 받는다 */
-  japanState: 'idle' | 'loading' | 'ready' | 'error'
+  /** 다른 나라 데이터는 그 나라를 처음 켤 때 받는다 */
+  countryState: Record<ForeignCountry, LoadState>
+  /** 지도 / 의료 체계 화면 */
+  view: AppView
 
   load: () => Promise<void>
-  loadJapan: () => Promise<void>
+  loadCountry: (c: ForeignCountry) => Promise<void>
+  setView: (v: AppView) => void
   setCountries: (c: Country[]) => void
   loadRecruitment: () => Promise<void>
   setQuery: (q: string) => void
@@ -59,8 +77,9 @@ async function fetchJson<T>(name: string): Promise<T> {
   return (await res.json()) as T
 }
 
-export function serializeUrl(filters: Filters, selectedId: string | null): string {
+export function serializeUrl(filters: Filters, selectedId: string | null, view: AppView = 'map'): string {
   const p = new URLSearchParams()
+  if (view === 'systems') p.set('view', 'systems')
   const countries = [...filters.countries].sort()
   if (!(countries.length === 1 && countries[0] === 'KR')) p.set('country', countries.join(',').toLowerCase())
   if (filters.subRegions.length) p.set('region', [...filters.subRegions].sort().join(','))
@@ -73,7 +92,7 @@ export function serializeUrl(filters: Filters, selectedId: string | null): strin
   return s ? `?${s}` : ''
 }
 
-export function parseUrl(search: string): { filters: Filters; selectedId: string | null } {
+export function parseUrl(search: string): { filters: Filters; selectedId: string | null; view: AppView } {
   const p = new URLSearchParams(search)
   const kind = p.get('kind')
   const field = p.get('field')
@@ -81,10 +100,14 @@ export function parseUrl(search: string): { filters: Filters; selectedId: string
   const countries = (p.get('country') ?? 'kr')
     .split(',')
     .map((c) => c.trim().toUpperCase())
-    .filter((c): c is Country => c === 'KR' || c === 'JP')
-  // 일본 기관을 가리키는 링크로 들어오면 일본을 켠다.
-  if (sel?.startsWith('jp-') && !countries.includes('JP')) countries.push('JP')
+    .filter((c): c is Country => (COUNTRIES as string[]).includes(c))
+  // 다른 나라 기관을 가리키는 링크로 들어오면 그 나라를 켠다.
+  if (sel) {
+    const owner = institutionCountry(sel)
+    if (owner !== 'KR' && !countries.includes(owner)) countries.push(owner)
+  }
   return {
+    view: p.get('view') === 'systems' ? 'systems' : 'map',
     filters: {
       countries: countries.length ? [...new Set(countries)] : ['KR'],
       disciplines: field === 'medical' || field === 'dental' ? [field] : ['medical', 'dental'],
@@ -104,7 +127,7 @@ export function parseUrl(search: string): { filters: Filters; selectedId: string
  * 기관 선택과 필터는 뒤로 가기로 되돌아갈 수 있어야 하므로 항목을 새로 쌓는다(push).
  */
 function syncUrl(filters: Filters, selectedId: string | null, mode: 'push' | 'replace' = 'push') {
-  const next = `${window.location.pathname}${serializeUrl(filters, selectedId)}`
+  const next = `${window.location.pathname}${serializeUrl(filters, selectedId, useStore.getState().view)}`
   if (next === `${window.location.pathname}${window.location.search}`) return
   if (mode === 'replace') window.history.replaceState(null, '', next)
   else window.history.pushState(null, '', next)
@@ -123,7 +146,8 @@ export const useStore = create<AppState>((set, get) => ({
   flyCenter: false,
   recruitmentState: 'idle',
   filterPanelOpen: WIDE_SCREEN,
-  japanState: 'idle',
+  countryState: { JP: 'idle', CN: 'idle', US: 'idle' },
+  view: 'map',
 
   load: async () => {
     try {
@@ -156,9 +180,10 @@ export const useStore = create<AppState>((set, get) => ({
         filters: fromUrl.filters,
         selectedId: fromUrl.selectedId,
         flyToken: fromUrl.selectedId ? 1 : 0,
+        view: fromUrl.view,
       })
       if (fromUrl.selectedId) void get().loadRecruitment()
-      if (fromUrl.filters.countries.includes('JP')) void get().loadJapan()
+      for (const c of fromUrl.filters.countries) if (c !== 'KR') void get().loadCountry(c)
     } catch (e) {
       set({ status: 'error', error: e instanceof Error ? e.message : String(e) })
     }
@@ -176,38 +201,43 @@ export const useStore = create<AppState>((set, get) => ({
     }
   },
 
-  loadJapan: async () => {
-    const { japanState, data } = get()
-    if (!data || japanState === 'loading' || japanState === 'ready') return
-    set({ japanState: 'loading' })
+  loadCountry: async (c) => {
+    const { countryState, data } = get()
+    if (!data || countryState[c] === 'loading' || countryState[c] === 'ready') return
+    set({ countryState: { ...get().countryState, [c]: 'loading' } })
     try {
-      const jp = await fetchJson<JapanFile>('jp.json')
+      const file = await fetchJson<CountryFile>(COUNTRY_FILE[c])
       const cur = get().data!
       const known = new Set(cur.sources.map((x) => x.id))
       const merged: Dataset = {
         ...cur,
-        hospitals: [...cur.hospitals, ...jp.hospitals],
-        schools: [...cur.schools, ...jp.schools],
-        relations: [...cur.relations, ...jp.relations],
-        networks: [...cur.networks, ...jp.networks],
+        hospitals: [...cur.hospitals, ...file.hospitals],
+        schools: [...cur.schools, ...file.schools],
+        relations: [...cur.relations, ...file.relations],
+        networks: [...cur.networks, ...file.networks],
         regions: {
           meta: cur.regions.meta,
-          macroRegions: [...cur.regions.macroRegions, ...jp.regions.macroRegions],
-          subRegions: [...cur.regions.subRegions, ...jp.regions.subRegions],
+          macroRegions: [...cur.regions.macroRegions, ...file.regions.macroRegions],
+          subRegions: [...cur.regions.subRegions, ...file.regions.subRegions],
         },
-        sources: [...cur.sources, ...jp.sources.filter((x) => !known.has(x.id))],
+        sources: [...cur.sources, ...file.sources.filter((x) => !known.has(x.id))],
       }
-      set({ data: merged, searchIndex: buildSearchIndex(merged), japanState: 'ready' })
+      set({ data: merged, searchIndex: buildSearchIndex(merged), countryState: { ...get().countryState, [c]: 'ready' } })
     } catch {
-      set({ japanState: 'error' })
+      set({ countryState: { ...get().countryState, [c]: 'error' } })
     }
+  },
+  setView: (view) => {
+    if (view === get().view) return
+    set({ view })
+    syncUrl(get().filters, get().selectedId)
   },
   setCountries: (countries) => {
     if (countries.length === 0) return
-    if (countries.includes('JP')) void get().loadJapan()
+    for (const c of countries) if (c !== 'KR') void get().loadCountry(c)
     // 끈 나라의 지역·분류 선택은 함께 지운다. 화면에 안 보이는 조건이 남아 있으면 헷갈린다.
-    const keepRegion = (id: string) => countries.includes(id.startsWith('jp-') ? 'JP' : 'KR')
-    const keepTrait = (t: HospitalTrait) => countries.includes(t.startsWith('jp') ? 'JP' : 'KR')
+    const keepRegion = (id: string) => countries.includes(regionCountry(id))
+    const keepTrait = (t: HospitalTrait) => countries.includes(traitCountry(t))
     const cur = get().filters
     const filters = {
       ...cur,
@@ -280,11 +310,11 @@ export const useStore = create<AppState>((set, get) => ({
   setFilterPanelOpen: (v) => set({ filterPanelOpen: v }),
 
   applyUrl: (search) => {
-    const { filters, selectedId } = parseUrl(search)
-    set((s) => ({ filters, selectedId, flyToken: s.flyToken + 1, flyCenter: false }))
+    const { filters, selectedId, view } = parseUrl(search)
+    set((s) => ({ filters, selectedId, view, flyToken: s.flyToken + 1, flyCenter: false }))
     // 뒤로·앞으로 가기로 선택 상태에 돌아왔을 때도 수련 탭이 비지 않게 한다.
     if (selectedId) void get().loadRecruitment()
-    if (filters.countries.includes('JP')) void get().loadJapan()
+    for (const c of filters.countries) if (c !== 'KR') void get().loadCountry(c)
   },
 }))
 

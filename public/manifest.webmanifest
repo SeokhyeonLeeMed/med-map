@@ -1,0 +1,20 @@
+{
+  "name": "메디컬 맵",
+  "short_name": "메디컬 맵",
+  "description": "한국·일본·중국·미국의 의과·치과대학과 수련병원 지도, 각국 의료 체계와 의사 양성 경로",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7f5",
+  "theme_color": "#1f5f4f",
+  "lang": "ko",
+  "categories": ["medical", "education"],
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

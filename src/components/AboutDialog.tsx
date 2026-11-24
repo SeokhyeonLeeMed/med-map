@@ -21,7 +21,7 @@ export function AboutDialog({ onClose }: { onClose: () => void }) {
   const extraRegions = data.regions.subRegions.filter((s) => s.addedBeyondPrompt)
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/30 p-0 sm:items-center sm:p-6">
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/35 p-0 backdrop-blur-sm sm:items-center sm:p-6">
       <button className="absolute inset-0 -z-10" aria-label="닫기" onClick={onClose} />
       <div
         ref={ref}
@@ -29,10 +29,10 @@ export function AboutDialog({ onClose }: { onClose: () => void }) {
         role="dialog"
         aria-modal="true"
         aria-labelledby="about-title"
-        className="max-h-[88dvh] w-full max-w-2xl overflow-y-auto rounded-t-xl border border-line bg-paper-raised shadow-2xl focus:outline-none sm:rounded-xl"
+        className="max-h-[88dvh] w-full max-w-2xl overflow-y-auto rounded-t-xl border border-line bg-paper-raised shadow-panel focus:outline-none sm:rounded-xl"
       >
         <header className="sticky top-0 flex items-center justify-between border-b border-line bg-paper-raised px-5 py-3">
-          <h2 id="about-title" className="text-sm font-semibold">데이터 정보</h2>
+          <h2 id="about-title" className="text-base font-bold">데이터 정보</h2>
           <button
             onClick={onClose}
             aria-label="닫기"
@@ -83,6 +83,35 @@ export function AboutDialog({ onClose }: { onClose: () => void }) {
             </ul>
           </Section>
 
+          <Section title="중국">
+            <ul className="list-disc space-y-1 pl-4 text-xs leading-relaxed text-ink-soft">
+              <li>
+                중국 본토 31개 성급 행정구역을 싣습니다. 홍콩·마카오·대만은 의사 양성과 면허 제도가 따로 운영되어 범위에서 뺐습니다.
+              </li>
+              <li>
+                병원은 국가위생건강위원회가 지정한 전공의 수련기지(住培基地) 1~3차 명단의 서의 병원입니다. 2014·2017·2020년 명단이라
+                지금 이름과 다를 수 있고, 군 병원은 개편 뒤 명칭을 함께 적었습니다.
+              </li>
+              <li>
+                대학은 掌上高考 자료에서 临床医学·口腔医学 본과를 둔 곳입니다. 지도 위치는 대학 대표 지점이라 의학부 캠퍼스와 다를 수 있습니다.
+              </li>
+              <li>三甲은 전국 공식 명부가 없어 제3자 명단과 대조한 일부확인 값입니다. 표시가 없다고 三甲이 아닌 것은 아닙니다.</li>
+              <li>정원과 병상, 전공의 수는 공개된 전국 자료를 찾지 못해 싣지 않았습니다.</li>
+            </ul>
+          </Section>
+
+          <Section title="미국">
+            <ul className="list-disc space-y-1 pl-4 text-xs leading-relaxed text-ink-soft">
+              <li>MD는 LCME 공식 명부, DO는 AACOM 명부, 치과대학은 위키백과 목록(2차 자료)입니다.</li>
+              <li>
+                병원은 CMS Provider of Services 2026년 3분기 파일에서 운영 중이고 의과대학 주요 제휴(Major)를 신고한 단기 급성기·어린이·필수접근 병원입니다.
+                미국의 모든 수련병원을 뜻하지는 않습니다.
+              </li>
+              <li>병상·운영 주체·전공의 수는 병원이 CMS에 신고한 값입니다. 대학과 병원의 연결은 병원 명칭에 대학 이름이 있는 경우만 표시합니다.</li>
+              <li>좌표는 미국 인구조사국 지오코더와 OpenStreetMap입니다. 경계는 geoBoundaries(US Census)입니다.</li>
+            </ul>
+          </Section>
+
           {coverage && (
             <Section title="전공의 모집 전국 총계">
               <table className="w-full border-collapse text-xs">
@@ -99,7 +128,7 @@ export function AboutDialog({ onClose }: { onClose: () => void }) {
                     <tr key={i} className="border-b border-line/60">
                       <td className="py-1">{t.year} {t.term}</td>
                       <td className="py-1">{t.track} {t.metric}</td>
-                      <td className="py-1 text-right font-num tabular-nums">
+                      <td className="py-1 text-right tabular-nums">
                         {t.value.toLocaleString('ko-KR')}
                         {t.institutionCount && (
                           <span className="ml-1 text-2xs text-ink-faint">({t.institutionCount}개 기관)</span>
@@ -175,7 +204,8 @@ export function AboutDialog({ onClose }: { onClose: () => void }) {
                 admdongkor
               </a>{' '}
               (통계청 SGIS, CC BY 4.0), 기관 주소·좌표는 건강보험심사평가원 공시(공공누리 제1유형)이며 심평원 명부에 없는 일부 기관만 © OpenStreetMap contributors (ODbL) 좌표를 씁니다. 배경 타일 서비스를 쓰지 않으므로
-              API 키나 사용량 제한이 없습니다.
+              API 키나 사용량 제한이 없습니다. 일본은 国土数値情報, 미국·중국은 geoBoundaries, 세계 국경은 Natural Earth를 씁니다.
+              경계는 위치를 찾기 위한 참고용이며 어떤 영유권 주장에 대한 입장도 뜻하지 않습니다.
             </p>
           </Section>
         </div>
@@ -187,7 +217,7 @@ export function AboutDialog({ onClose }: { onClose: () => void }) {
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section>
-      <h3 className="mb-1.5 text-2xs font-semibold uppercase tracking-wider text-ink-faint">{title}</h3>
+      <h3 className="mb-2 text-[13px] font-semibold text-ink">{title}</h3>
       {children}
     </section>
   )
@@ -197,7 +227,7 @@ function Num({ label, value }: { label: string; value: number }) {
   return (
     <div className="flex items-baseline gap-1.5">
       <dt className="text-2xs text-ink-mute">{label}</dt>
-      <dd className="font-num text-sm font-semibold tabular-nums">{value.toLocaleString('ko-KR')}</dd>
+      <dd className="text-sm font-semibold tabular-nums">{value.toLocaleString('ko-KR')}</dd>
     </div>
   )
 }

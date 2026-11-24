@@ -30,6 +30,31 @@
 - 라이선스: ODbL 1.0, © OpenStreetMap contributors
 - 조건: 출처 표시, 동일 조건 변경 허락. 지도 하단 어트리뷰션에 표기되어 있습니다.
 
+## 미국 — `public/data/us.json`, `public/geo/us_*.json`
+
+- 병원: CMS Provider of Services File 2026 Q3 (미국 공공 영역)
+- MD 과정: LCME 공식 명부 / DO 과정: AACOM College Directory / 치과대학: Wikipedia 목록 (CC BY-SA, 2차 자료)
+- 좌표: U.S. Census Geocoder(공공 영역), 위키백과 문서 좌표(CC BY-SA), OpenStreetMap(ODbL)
+- 경계: geoBoundaries USA (U.S. Census MAF/TIGER, 공공 영역)
+
+## 중국 — `public/data/cn.json`, `public/geo/cn_*.json`
+
+- 병원: 국가위생건강위원회 住院医师规范化培训基地 1·2·3차 명단(공식 문서에서 옮긴 사실 자료)
+- 三甲 표시: A+医学百科 「全国三甲医院名单」과 이름을 대조한 2차 자료
+- 대학·전공: 掌上高考(中国教育在线) 공개 자료
+- 좌표: OpenStreetMap(ODbL), 중국어 위키백과 문서 좌표(CC BY-SA)
+- 경계: geoBoundaries China (OCHA·HDX, CC BY 3.0 IGO)를 Natural Earth 국경으로 잘라 썼습니다.
+
+## 세계 국경 — `public/geo/world.json`
+
+- 출처: Natural Earth 1:50m Admin 0 Countries (공공 영역)
+- 경계는 위치를 찾기 위한 참고용이며 어떤 영유권 주장에 대한 입장도 뜻하지 않습니다.
+
+## 의료 체계 설명 — `src/lib/healthSystems.ts`
+
+OECD Health at a Glance 2025, 각국 정부·인증기관 자료를 바탕으로 이 프로젝트가 요약한 글입니다.
+항목마다 출처를 화면에 함께 적었습니다.
+
 ## 공공기관 발표 자료에서 옮긴 수치
 
 보건복지부 상급종합병원 지정 명단, 권역응급의료센터 선정 명단, 전공의 모집인원,
