@@ -17,7 +17,7 @@ const BASE = import.meta.env.BASE_URL
 
 const COUNTRY_FILE: Record<ForeignCountry, string> = { JP: 'jp.json', CN: 'cn.json', US: 'us.json' }
 
-export type AppView = 'map' | 'systems'
+export type AppView = 'map' | 'systems' | 'univ'
 export type LoadState = 'idle' | 'loading' | 'ready' | 'error'
 
 const EMPTY_FILTERS: Filters = {
@@ -77,9 +77,20 @@ async function fetchJson<T>(name: string): Promise<T> {
   return (await res.json()) as T
 }
 
+/** 대학 학과 화면이 URL 에 두는 값 */
+export const UNIV_URL_KEYS = ['ut', 'uu', 'uc', 'uq'] as const
+
 export function serializeUrl(filters: Filters, selectedId: string | null, view: AppView = 'map'): string {
   const p = new URLSearchParams()
-  if (view === 'systems') p.set('view', 'systems')
+  if (view !== 'map') p.set('view', view)
+  // 대학 학과 화면은 자기 상태(ut·uu 등)를 URL 에 따로 둔다. 다른 화면의 URL 을 쓸 때 지우지 않도록 넘긴다.
+  if (view === 'univ') {
+    const cur = new URLSearchParams(typeof window === 'undefined' ? '' : window.location.search)
+    for (const k of UNIV_URL_KEYS) {
+      const v = cur.get(k)
+      if (v) p.set(k, v)
+    }
+  }
   const countries = [...filters.countries].sort()
   if (!(countries.length === 1 && countries[0] === 'KR')) p.set('country', countries.join(',').toLowerCase())
   if (filters.subRegions.length) p.set('region', [...filters.subRegions].sort().join(','))
@@ -107,7 +118,7 @@ export function parseUrl(search: string): { filters: Filters; selectedId: string
     if (owner !== 'KR' && !countries.includes(owner)) countries.push(owner)
   }
   return {
-    view: p.get('view') === 'systems' ? 'systems' : 'map',
+    view: p.get('view') === 'systems' ? 'systems' : p.get('view') === 'univ' ? 'univ' : 'map',
     filters: {
       countries: countries.length ? [...new Set(countries)] : ['KR'],
       disciplines: field === 'medical' || field === 'dental' ? [field] : ['medical', 'dental'],

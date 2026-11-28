@@ -9,6 +9,7 @@ const BASE = import.meta.env.BASE_URL
 const VIEWS: Array<{ id: AppView; label: string }> = [
   { id: 'map', label: '지도' },
   { id: 'systems', label: '의료 체계' },
+  { id: 'univ', label: '대학 학과' },
 ]
 
 export function Header({
@@ -170,7 +171,9 @@ export function Header({
           )}
         </div>
       ) : (
-        <p className="hidden min-w-0 flex-1 truncate text-xs text-ink-mute md:block">한국 · 일본 · 중국 · 미국의 의료 체계와 의사 양성 경로</p>
+        <p className="hidden min-w-0 flex-1 truncate text-xs text-ink-mute md:block">
+          {view === 'univ' ? '주요 21개 대학의 학부 · 대학원 학과 (대학알리미 2025)' : '한국 · 일본 · 중국 · 미국의 의료 체계와 의사 양성 경로'}
+        </p>
       )}
 
       {onMap && (

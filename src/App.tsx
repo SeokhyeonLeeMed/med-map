@@ -7,6 +7,7 @@ import { Legend } from './components/Legend'
 import { MapView } from './components/MapView'
 import { StatsBar } from './components/StatsBar'
 import { SystemsView } from './components/SystemsView'
+import { UnivView } from './components/UnivView'
 import { applyFilters } from './lib/domain'
 import { selectedInstitution, useStore } from './store'
 
@@ -44,7 +45,7 @@ export default function App() {
         {/* 지도는 다시 만들지 않도록 의료 체계 화면 아래에 그대로 둔다 */}
         {!onMap && (
           <div className="absolute inset-0 z-30">
-            <SystemsView />
+            {view === 'univ' ? <UnivView /> : <SystemsView />}
           </div>
         )}
 

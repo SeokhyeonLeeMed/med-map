@@ -334,3 +334,30 @@ test('의료 체계 탭에서 나라별 도식과 설명을 본다', async ({ pa
   await expect(page).toHaveURL(/country=us/)
   await expect(page.getByTestId('map')).toBeVisible()
 })
+
+test('대학 학과 탭: 분야 찾기 · 조직도 · 히트맵', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: '대학 학과' }).click()
+  await expect(page).toHaveURL(/view=univ/)
+  const view = page.getByTestId('univ-view')
+
+  // 1. 학과 이름으로 찾으면 대학별 목록이 나온다
+  await view.getByLabel('학과 이름으로 찾기').fill('의예')
+  await expect(view.getByRole('heading', { name: '고려대학교' })).toBeVisible()
+  await expect(view.getByText('의예과').first()).toBeVisible()
+
+  // 2. 조직도에서 대학을 고르면 단과대학이 펼쳐진다
+  await view.getByRole('tab', { name: '대학별 조직도' }).click()
+  await view.getByRole('tab', { name: '고려대' }).click()
+  await expect(view.getByRole('heading', { name: '고려대학교' })).toBeVisible()
+  await expect(view.getByText('간호대학')).toBeVisible()
+  await expect(page).toHaveURL(/uu=korea/)
+
+  // 3. 히트맵 칸을 누르면 그 대학의 분야 목록으로 간다
+  await view.getByRole('tab', { name: '대학 × 계열 히트맵' }).click()
+  const heat = view.getByTestId('heatmap')
+  await expect(heat.getByRole('rowheader', { name: 'KAIST' })).toBeVisible()
+  await heat.getByRole('button', { name: /^고려대 · 의약/ }).click()
+  await expect(view.getByRole('tab', { name: '분야에서 대학 찾기' })).toHaveAttribute('aria-selected', 'true')
+  await expect(view.getByRole('heading', { name: '의약' })).toBeVisible()
+})
