@@ -53,7 +53,6 @@ export function UnivView() {
   const [code, setCode] = useState(init.code)
   const [query, setQuery] = useState(init.query)
   const [levels, setLevels] = useState<Level[]>(['U', 'G', 'P'])
-  const [branch, setBranch] = useState(true)
   const [focusUniv, setFocusUniv] = useState<string | null>(null)
   const scrollRef = useRef<HTMLDivElement>(null)
 
@@ -80,8 +79,8 @@ export function UnivView() {
   }, [tab])
 
   const depts = useMemo(
-    () => (data ? data.depts.filter((d) => levels.includes(d.level) && (branch || !d.campus)) : []),
-    [data, levels, branch],
+    () => (data ? data.depts.filter((d) => levels.includes(d.level)) : []),
+    [data, levels],
   )
 
   const openField = (c: string, u?: string) => {
@@ -115,7 +114,7 @@ export function UnivView() {
               </button>
             ))}
           </div>
-          <Scope levels={levels} setLevels={setLevels} branch={branch} setBranch={setBranch} />
+          <Scope levels={levels} setLevels={setLevels} />
         </div>
       </div>
 
@@ -154,13 +153,9 @@ export function UnivView() {
 function Scope({
   levels,
   setLevels,
-  branch,
-  setBranch,
 }: {
   levels: Level[]
   setLevels: (l: Level[]) => void
-  branch: boolean
-  setBranch: (b: boolean) => void
 }) {
   return (
     <fieldset className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2 text-xs text-ink-soft">
@@ -176,11 +171,6 @@ function Scope({
           {LEVEL_LABEL[l]}
         </label>
       ))}
-      <span className="h-3 w-px bg-line-strong" aria-hidden="true" />
-      <label className="inline-flex cursor-pointer items-center gap-1.5" title="고려대 세종 · 연세대 미래 · 한양대 ERICA · 건국대 글로컬 · 동국대 WISE">
-        <input type="checkbox" className="accent-brand" checked={branch} onChange={(e) => setBranch(e.target.checked)} />
-        분교 포함
-      </label>
     </fieldset>
   )
 }
@@ -200,11 +190,16 @@ function Badges({ d }: { d: UDept }) {
 }
 
 function placeOf(d: UDept) {
-  const parts = [d.campus, d.level === 'U' ? null : d.unit, d.college || (d.level === 'G' && d.own ? `${d.own} 계열` : null)]
+  const parts = [d.level === 'U' ? null : d.unit, d.college || (d.level === 'G' && d.own ? `${d.own} 계열` : null)]
   return parts.filter(Boolean).join(' · ') || (d.level === 'U' ? '단과대학 구분 없음' : '')
 }
 
 const num = (n: number) => n.toLocaleString('ko-KR')
+
+/** 대학 로고(SVG). 이름이 바로 옆에 있으므로 대체 문구는 비운다. */
+function Logo({ src, size }: { src: string; size: number }) {
+  return <img src={`${BASE}${src}`} alt="" width={size} height={size} loading="lazy" className="shrink-0 object-contain" style={{ width: size, height: size }} />
+}
 
 /** '석사+박사+석박사통합' → '석·박·통합' */
 function shortDegree(s: string) {
@@ -414,7 +409,8 @@ function FieldTab({
                 const quota = rows.reduce((s, d) => s + (d.level === 'U' ? d.quota : 0), 0)
                 return (
                   <div key={u.id} id={`field-u-${u.id}`} className="scroll-mt-14 border-b border-line py-3">
-                    <div className="flex flex-wrap items-baseline gap-x-2">
+                    <div className="flex flex-wrap items-center gap-x-2">
+                      <Logo src={u.logo} size={22} />
                       <h3 className="text-[15px] font-semibold text-ink">{u.name}</h3>
                       <span className="text-xs text-ink-mute">
                         {rows.length}개 학과{quota > 0 && ` · 학부 입학정원 ${num(quota)}명`}
@@ -533,14 +529,10 @@ function OrgTab({
   openField: (code: string, u?: string) => void
 }) {
   const u = data.universities.find((x) => x.id === univ) ?? data.universities[0]
-  const mine = depts.filter((d) => d.u === u.id)
-  const campuses = [...new Set(mine.map((d) => d.campus))]
-  const [campus, setCampus] = useState('')
+  const rows = depts.filter((d) => d.u === u.id)
   const [allOpen, setAllOpen] = useState<boolean | null>(null)
-  const cur = campuses.includes(campus) ? campus : ''
-  const rows = mine.filter((d) => d.campus === cur)
 
-  useEffect(() => setAllOpen(null), [univ, cur])
+  useEffect(() => setAllOpen(null), [univ])
 
   const sections: Array<{ level: Level; nodes: OrgNode[] }> = []
   for (const level of LEVELS) {
@@ -567,31 +559,21 @@ function OrgTab({
             aria-selected={x.id === u.id}
             onClick={() => setUniv(x.id)}
             className={
-              'px-2 py-1.5 text-xs transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand ' +
-              (x.id === u.id ? 'bg-ink font-medium text-white' : 'bg-paper-raised text-ink-soft hover:bg-paper-sunk hover:text-ink')
+              'flex items-center justify-center gap-1.5 px-2 py-1.5 text-xs transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand ' +
+              (x.id === u.id
+                ? 'bg-brand-soft font-semibold text-ink shadow-[inset_0_-2px_0_#1f5f4f]'
+                : 'bg-paper-raised text-ink-soft hover:bg-paper-sunk hover:text-ink')
             }
           >
+            <Logo src={x.logo} size={18} />
             {x.short}
           </button>
         ))}
       </div>
 
-      <header className="mt-5 flex flex-wrap items-baseline gap-x-3 gap-y-2 border-b border-line-strong pb-2">
+      <header className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line-strong pb-2">
+        <Logo src={u.logo} size={44} />
         <h2 className="text-xl font-bold tracking-tight text-ink">{u.name}</h2>
-        {campuses.length > 1 && (
-          <div className="flex gap-3 text-sm" role="group" aria-label="캠퍼스">
-            {campuses.map((c) => (
-              <button
-                key={c || 'main'}
-                aria-pressed={c === cur}
-                onClick={() => setCampus(c)}
-                className={c === cur ? 'font-semibold text-ink underline decoration-2 underline-offset-4' : 'text-ink-mute hover:text-ink'}
-              >
-                {c || '본교'}
-              </button>
-            ))}
-          </div>
-        )}
         <span className="text-sm text-ink-mute">{num(rows.length)}개 학과</span>
         <span className="ml-auto flex gap-3 text-xs">
           <button className="text-ink-mute hover:text-ink" onClick={() => setAllOpen(true)}>
@@ -746,7 +728,7 @@ function HeatTab({
         {measure === 'quota'
           ? '학부 입학정원은 원자료에 학부 학과만 있어서 과정 선택과 관계없이 학부만 셉니다.'
           : `고른 과정(${levels.map((l) => LEVEL_LABEL[l]).join('·')})의 학과 수입니다.`}{' '}
-        분교를 포함하면 본교와 합산합니다. 칸을 누르면 그 대학의 해당 분야 학과 목록으로 갑니다.
+        칸을 누르면 그 대학의 해당 분야 학과 목록으로 갑니다.
       </p>
 
       {quotaOff ? (
@@ -788,7 +770,10 @@ function HeatTab({
               {data.universities.map((u) => (
                 <tr key={u.id}>
                   <th scope="row" className="sticky left-0 z-[1] whitespace-nowrap border-r border-line bg-paper-raised px-2 py-0 text-left font-medium text-ink">
-                    {u.short}
+                    <span className="flex items-center gap-1.5">
+                      <Logo src={u.logo} size={18} />
+                      {u.short}
+                    </span>
                   </th>
                   {cols.map((c, i) => {
                     const v = value(u.id, c.key)

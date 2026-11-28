@@ -16,7 +16,7 @@
     "build:extract": "python scripts/extract_sources.py && python scripts/extract_quota.py",
     "build:hira": "python scripts/build_hira_index.py && python scripts/match_hira.py",
     "build:data": "python scripts/build_data.py",
-    "build:univ": "python -I scripts/univ_fetch.py && python -I scripts/univ_build.py",
+    "build:univ": "python -I scripts/univ_fetch.py && python -I scripts/univ_logos.py && python -I scripts/univ_build.py",
     "build:logos": "python scripts/build_logos.py --copy && python scripts/build_data.py",
     "build:all": "npm run build:extract && npm run build:hira && npm run build:data && npm run build:logos && npm run validate"
   },

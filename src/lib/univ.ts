@@ -7,8 +7,6 @@ export const LEVEL_LABEL: Record<Level, string> = { U: '학부', G: '일반대�
 
 export interface UDept {
   u: string
-  /** 분교 이름(세종·미래·ERICA·글로컬·WISE). 본교는 빈 문자열 */
-  campus: string
   level: Level
   /** 대학원 이름(학부는 빈 문자열) */
   unit: string
@@ -28,7 +26,7 @@ export interface UDept {
 
 export interface UnivData {
   meta: { year: number; asOf: string; source: string; sourceUrl: string; classSource: string; classSourceUrl: string }
-  universities: Array<{ id: string; name: string; short: string }>
+  universities: Array<{ id: string; name: string; short: string; /** SVG 로고 (BASE 기준 경로) */ logo: string }>
   majors: Record<string, string>
   groups: Array<{ id: string; label: string; mids: string[] }>
   /** 중계열(3자리)·소계열(6자리) 코드 → 이름 */

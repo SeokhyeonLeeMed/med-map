@@ -1,0 +1,90 @@
+{
+  "note": "대학 학과 탭 로고. 모두 SVG 원본(비트맵을 따라 그린 것 없음). file 은 MEDMAP_UNIV_LOGO_DIR(기본 %USERPROFILE%\\Pictures\\svg 모음) 기준, cache 는 저장소 .cache/univ/logos 기준.",
+  "logos": {
+    "snu": {
+      "file": "서울대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "korea": {
+      "file": "고려대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "yonsei": {
+      "file": "연세대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "kaist": {
+      "file": "한국과학기술원 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "postech": {
+      "cache": "namu-postech-emblem.svg",
+      "source": "나무위키 「포항공과대학교」 문서의 POSTECH emblem",
+      "url": "https://i.namu.wiki/i/w-V8u2Xo42pBoy8LdSTa3R4vtQApRix6aa-W4AUZ5d63KTjeezB1jSRtuWHEVsTvj_Ry-gLah9iLmQOvnVnvug.svg"
+    },
+    "sogang": {
+      "file": "서강대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "skku": {
+      "file": "성균관대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "hanyang": {
+      "file": "한양대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "ewha": {
+      "file": "이화여자대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "unist": {
+      "file": "울산과학기술원 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "gist": {
+      "file": "광주과학기술원 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "dgist": {
+      "file": "대구경북과학기술원 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "cau": {
+      "file": "중앙대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "khu": {
+      "file": "경희대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "hufs": {
+      "file": "한국외국어대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "uos": {
+      "file": "서울시립대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "knu": {
+      "file": "경북대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "pnu": {
+      "file": "부산대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "konkuk": {
+      "file": "건국대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "dongguk": {
+      "file": "동국대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    },
+    "hongik": {
+      "file": "홍익대학교 로고.svg",
+      "source": "사용자 정리 폴더 「svg 모음」"
+    }
+  }
+}

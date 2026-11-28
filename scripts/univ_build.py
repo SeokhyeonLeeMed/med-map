@@ -114,6 +114,14 @@ def class_names() -> dict[str, str]:
     return out
 
 
+def logo_of(uid: str) -> str:
+    """scripts/univ_logos.py 가 복사해 둔 SVG 로고 경로"""
+    path = ROOT / 'public' / 'logos' / 'univ' / f'{uid}.svg'
+    if not path.exists():
+        die(f'{uid} 로고가 없습니다. 먼저 python -I scripts/univ_logos.py')
+    return f'logos/univ/{uid}.svg'
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding='utf-8')
     std = json.loads((CACHE / 'std_all.json').read_text(encoding='utf-8'))
@@ -125,10 +133,10 @@ def main() -> None:
     for r in std:
         full = r['SCHL_NM'].strip()
         base, _, unit = full.partition(' ')
-        campus = ''
-        if '(' in base and base.endswith(')'):
-            base, campus = base[:-1].split('(', 1)
+        # 분교(고려대학교(세종) 등)는 본교와 다른 대학이다. 사용자 지시로 이 탭에서는 아예 뺀다.
         if base not in UNIV_BY_NAME:
+            if '(' in base and base.endswith(')') and base.split('(')[0] in UNIV_BY_NAME:
+                dropped['분교'] += 1
             continue
         uid, _ = UNIV_BY_NAME[base]
         level = LEVEL_OF.get(r['SCHL_SE_NM'])
@@ -153,7 +161,7 @@ def main() -> None:
         code = r['STD_CLSF_AFIL_CD']
         if code[:3] not in names:
             die(f'계열 이름을 모르는 코드: {code} ({full} {name})')
-        key = (uid, campus, level, unit, college, name, r['DEG_CRSE_CRS_NM'], r['SCHL_SCSBJT_PROP_NM'])
+        key = (uid, level, unit, college, name, r['DEG_CRSE_CRS_NM'], r['SCHL_SCSBJT_PROP_NM'])
         night = r['DAN_CRS_NM'] == '야간'
         if key in seen:
             # 같은 학과의 주간·야간 행은 하나로 합치고 야간 표시만 남긴다
@@ -169,7 +177,6 @@ def main() -> None:
         d = {
             '_k': key,
             'u': uid,
-            'campus': campus,
             'level': level,
             'unit': unit if level != 'U' else '',
             'college': college,
@@ -194,7 +201,7 @@ def main() -> None:
             die(f'계열 묶음에 없는 중계열: {mid} {names.get(mid)}')
         del d['_k']
 
-    depts.sort(key=lambda d: ([u[0] for u in UNIVERSITIES].index(d['u']), d['campus'], 'UGPS'.index(d['level']), d['unit'], d['college'], d['name']))
+    depts.sort(key=lambda d: ([u[0] for u in UNIVERSITIES].index(d['u']), 'UGPS'.index(d['level']), d['unit'], d['college'], d['name']))
 
     used_codes = sorted({d['code'] for d in depts} | {d['code'][:3] for d in depts})
     out = {
@@ -206,7 +213,7 @@ def main() -> None:
             'classSource': '교육부 「대학알리미 재적 학생 현황(대학·학과별)」(공공데이터포털 15164558)의 표준분류 이름',
             'classSourceUrl': 'https://www.data.go.kr/data/15164558/fileData.do',
         },
-        'universities': [{'id': i, 'name': n, 'short': s} for i, n, s in UNIVERSITIES],
+        'universities': [{'id': i, 'name': n, 'short': s, 'logo': logo_of(i)} for i, n, s in UNIVERSITIES],
         'majors': MAJOR_LABEL,
         'groups': [{'id': g, 'label': label, 'mids': mids} for g, label, mids in GROUPS],
         'classes': {c: names[c] for c in used_codes if c in names},

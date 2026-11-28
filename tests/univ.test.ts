@@ -20,6 +20,15 @@ describe('대학 학과 자료', () => {
     }
   })
 
+  it('21개 대학 모두 SVG 로고가 있고 비트맵이 섞이지 않았다', () => {
+    for (const u of data.universities) {
+      expect(u.logo).toBe(`logos/univ/${u.id}.svg`)
+      const svg = readFileSync(join(__dirname, '..', 'public', u.logo), 'utf-8')
+      expect(svg).toContain('<svg')
+      expect(svg).not.toContain('<image')
+    }
+  })
+
   it('폐과·소속학과 없음 행이 없고, 과정·코드가 올바르다', () => {
     for (const d of data.depts) {
       expect(d.status).not.toBe('폐과')
@@ -38,13 +47,15 @@ describe('대학 학과 자료', () => {
     for (const d of data.depts) expect(mids).toContain(d.code.slice(0, 3))
   })
 
-  it('분교는 다섯 곳이다', () => {
-    const campuses = [...new Set(data.depts.filter((d) => d.campus).map((d) => `${d.u}:${d.campus}`))].sort()
-    expect(campuses).toEqual(['dongguk:WISE', 'hanyang:ERICA', 'konkuk:글로컬', 'korea:세종', 'yonsei:미래'])
+  it('분교(세종·미래·ERICA·글로컬·WISE) 학과는 싣지 않는다', () => {
+    expect(data.depts.some((d) => 'campus' in d)).toBe(false)
+    // 분교에만 있는 학과가 본교 이름으로 섞여 들어오지 않았는지: 고려대 세종 과학기술대학, 연세대 미래 RC융합대학
+    expect(data.depts.some((d) => d.u === 'korea' && d.college === '과학기술대학')).toBe(false)
+    expect(data.depts.some((d) => d.u === 'yonsei' && d.college === 'RC융합대학')).toBe(false)
   })
 
   it('고려대 의예과는 의약 계열, 간호학과는 의약 > 간호', () => {
-    const ko = data.depts.filter((d) => d.u === 'korea' && d.level === 'U' && !d.campus)
+    const ko = data.depts.filter((d) => d.u === 'korea' && d.level === 'U')
     const med = ko.find((d) => d.name === '의예과')!
     expect(groupOf(data, med.code.slice(0, 3))).toBe('med')
     expect(med.quota).toBeGreaterThan(0)
