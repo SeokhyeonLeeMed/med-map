@@ -1,0 +1,1607 @@
+{
+ "_note": "한국 기관의 공식 영문 명칭과, 그것으로 만든 공개 ID(링크·로고 파일 이름). 키는 예전 로마자 ID 이며 빌드는 이 키로 기관을 만든 뒤 id 로 바꾸고 예전 ID 는 legacyIds 에 남긴다(옛 ?sel= 링크가 새 ID 로 넘어간다). en 이 null 이면 공식 영문 명칭을 찾지 못한 것이라 예전 ID 를 그대로 쓴다. abbr 은 검색용 약칭(CMC·SMC·AMC 등). basis: 나무위키 정보상자 = 나무위키 문서 정보상자의 영문 표기, 공식 누리집 = 기관 누리집의 저작권 표시·영문 누리집·제목, 로고 글자 = 공식 로고 속 영문, 같은 계열 표기 = 같은 법인·대학 다른 병원의 표기 방식을 따름(직접 확인 못함), 언론 영문 표기 = 영문 기사에서 쓰는 이름, 널리 쓰는 공식 명칭 = 이 조사에서 원문을 다시 열어 보지 않은 잘 알려진 명칭, 사용자 지정 = 사용자가 직접 정해 준 이름. 대소문자는 문장식으로 맞추고 철자 오기(Haspital 등)는 고쳤다.",
+ "_checked": "2026-12-14",
+ "entries": {
+  "h-gatolrikgwandongdaehakgyogukjeseongmobyeongwon": {
+   "id": "catholic-kwandong-university-international-st-marys-hospital",
+   "en": "Catholic Kwandong University International St. Mary's Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gatolrikdaehakgyoseongbinsenteubyeongwon": {
+   "id": "the-catholic-university-of-korea-st-vincents-hospital",
+   "en": "The Catholic University of Korea St. Vincent's Hospital",
+   "abbr": "CMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gatolrikdaehakgyoyeouidoseongmobyeongwon": {
+   "id": "the-catholic-university-of-korea-yeouido-st-marys-hospital",
+   "en": "The Catholic University of Korea Yeouido St. Mary's Hospital",
+   "abbr": "CMC",
+   "basis": "사용자 지정"
+  },
+  "h-gatolrikdaehakgyoeunpyeongseongmobyeongwon": {
+   "id": "the-catholic-university-of-korea-eunpyeong-st-marys-hospital",
+   "en": "The Catholic University of Korea Eunpyeong St. Mary's Hospital",
+   "abbr": "CMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gatolrikdaehakgyobucheonseongmobyeongwon": {
+   "id": "the-catholic-university-of-korea-bucheon-st-marys-hospital",
+   "en": "The Catholic University of Korea Bucheon St. Mary's Hospital",
+   "abbr": "CMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gatolrikdaehakgyouijeongbuseongmobyeongwon": {
+   "id": "the-catholic-university-of-korea-uijeongbu-st-marys-hospital",
+   "en": "The Catholic University of Korea Uijeongbu St. Mary's Hospital",
+   "abbr": "CMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gatolrikdaehakgyoincheonseongmobyeongwon": {
+   "id": "the-catholic-university-of-korea-incheon-st-marys-hospital",
+   "en": "The Catholic University of Korea Incheon St. Mary's Hospital",
+   "abbr": "CMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangnamyonginbyeongwon": {
+   "id": "kangnam-general-hospital",
+   "en": "Kangnam General Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangdonggyeonghuidaehakgyobyeongwon": {
+   "id": "kyung-hee-university-hospital-at-gangdong",
+   "en": "Kyung Hee University Hospital at Gangdong",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangdonggyeonghuidaehakgyochigwabyeongwon": {
+   "id": "kyung-hee-university-dental-hospital-at-gangdong",
+   "en": "Kyung Hee University Dental Hospital at Gangdong",
+   "basis": "같은 계열 표기"
+  },
+  "h-gangreungasanbyeongwon": {
+   "id": "gangneung-asan-hospital",
+   "en": "Gangneung Asan Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangbuksamseongbyeongwon": {
+   "id": "kangbuk-samsung-hospital",
+   "en": "Kangbuk Samsung Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangwondaehakgyobyeongwon": {
+   "id": "kangwon-national-university-hospital",
+   "en": "Kangwon National University Hospital",
+   "abbr": "KNUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangwondaehakgyochigwabyeongwon": {
+   "id": "kangwon-national-university-dental-hospital",
+   "en": "Kangwon National University Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangwondosamcheokuiryowon": {
+   "id": "gangwon-state-samcheok-medical-center",
+   "en": "Gangwon State Samcheok Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangwondosokchouiryowon": {
+   "id": "gangwon-state-sokcho-medical-center",
+   "en": "Gangwon State Sokcho Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangwondowonjuuiryowon": {
+   "id": "gangwon-state-wonju-medical-center",
+   "en": "Gangwon State Wonju Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-geongukdaehakgyochungjubyeongwon": {
+   "id": "konkuk-university-chungju-hospital",
+   "en": "Konkuk University Chungju Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-geongukdaehakgyobyeongwon": {
+   "id": "konkuk-university-medical-center",
+   "en": "Konkuk University Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gimangwabyeongwon": {
+   "id": "kims-eye-hospital",
+   "en": "Kim's Eye Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-gyeonggidouiryowonsuwonbyeongwon": {
+   "id": "gyeonggi-provincial-medical-center-suwon-hospital",
+   "en": "Gyeonggi Provincial Medical Center Suwon Hospital",
+   "basis": "로고 글자"
+  },
+  "h-gyeonggidouiryowonicheonbyeongwon": {
+   "id": "gyeonggi-provincial-medical-center-icheon-hospital",
+   "en": "Gyeonggi Provincial Medical Center Icheon Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gyeonggidouiryowonpajubyeongwon": {
+   "id": "gyeonggi-provincial-medical-center-paju-hospital",
+   "en": "Gyeonggi Provincial Medical Center Paju Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gyeonggidouiryowonpocheonbyeongwon": {
+   "id": "gyeonggi-provincial-medical-center-pocheon-hospital",
+   "en": "Gyeonggi Provincial Medical Center Pocheon Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gyeongbukdaehakgyobyeongwon": {
+   "id": "kyungpook-national-university-hospital",
+   "en": "Kyungpook National University Hospital",
+   "abbr": "KNUH",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-gyeongbukdaehakgyochigwabyeongwon": {
+   "id": "kyungpook-national-university-dental-hospital",
+   "en": "Kyungpook National University Dental Hospital",
+   "abbr": "KNUDH",
+   "basis": "로고 글자"
+  },
+  "h-gyeongsanggukripdaehakgyobyeongwon": {
+   "id": "gyeongsang-national-university-hospital",
+   "en": "Gyeongsang National University Hospital",
+   "abbr": "GNUH",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-gyeongsangnamdomasanuiryowon": {
+   "id": "masan-medical-center",
+   "en": "Masan Medical Center",
+   "abbr": "MMC",
+   "basis": "공식 누리집"
+  },
+  "h-gyeongsangbukdogimcheonuiryowon": {
+   "id": "gimcheon-medical-center",
+   "en": "Gimcheon Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gyeongsangbukdopohanguiryowon": {
+   "id": "pohang-medical-center",
+   "en": "Pohang Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gukripgyeongchalbyeongwon": {
+   "id": "national-police-hospital",
+   "en": "National Police Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gyeonghuidaehakgyobyeongwon": {
+   "id": "kyung-hee-university-hospital",
+   "en": "Kyung Hee University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gyeonghuidaehakgyochigwabyeongwon": {
+   "id": "kyung-hee-university-dental-hospital",
+   "en": "Kyung Hee University Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gyemyeongdaehakgyodaegudongsanbyeongwon": {
+   "id": "keimyung-university-daegu-dongsan-hospital",
+   "en": "Keimyung University Daegu Dongsan Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gyemyeongdaehakgyodongsanbyeongwon": {
+   "id": "keimyung-university-dongsan-medical-center",
+   "en": "Keimyung University Dongsan Medical Center",
+   "abbr": "DSMC",
+   "basis": "공식 누리집"
+  },
+  "h-goryeodaehakgyouigwadaehakbusokgurobyeongwon": {
+   "id": "korea-university-guro-hospital",
+   "en": "Korea University Guro Hospital",
+   "abbr": "KUMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-goryeodaehakgyouigwadaehakbusokansanbyeongwon": {
+   "id": "korea-university-ansan-hospital",
+   "en": "Korea University Ansan Hospital",
+   "abbr": "KUMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gosindaehakgyobokeumbyeongwon": {
+   "id": "kosin-university-gospel-hospital",
+   "en": "Kosin University Gospel Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gwanakseouldaehakgyochigwabyeongwon": {
+   "id": "gwanak-seoul-national-university-dental-hospital",
+   "en": "Gwanak Seoul National University Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gwangmyeongseongaebyeongwon": {
+   "id": "gwangmyeong-sungae-hospital",
+   "en": "Gwangmyeong Sungae Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-gwangjugidokbyeongwon": {
+   "id": "kwangju-christian-hospital",
+   "en": "Kwangju Christian Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gwangjubohunbyeongwon": {
+   "id": "vhs-gwangju-hospital",
+   "en": "VHS Gwangju Hospital",
+   "abbr": "VHS",
+   "basis": "같은 계열 표기"
+  },
+  "h-gukgunsudobyeongwon": {
+   "id": "armed-forces-capital-hospital",
+   "en": "Armed Forces Capital Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gukripgongjubyeongwon": {
+   "id": "gongju-national-hospital",
+   "en": "Gongju National Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-gukripgyotongjaehwalbyeongwon": {
+   "id": "national-traffic-injury-rehabilitation-hospital",
+   "en": "National Traffic Injury Rehabilitation Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gukripnajubyeongwon": {
+   "id": "naju-national-hospital",
+   "en": "Naju National Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-gukripbeopmubyeongwon": {
+   "id": "national-forensic-hospital",
+   "en": "National Forensic Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-gukripbugokbyeongwon": {
+   "id": "bugok-national-hospital",
+   "en": "Bugok National Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-gukripamsenteo": {
+   "id": "national-cancer-center",
+   "en": "National Cancer Center",
+   "abbr": "NCC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gukripamsenteoyeonguso": {
+   "id": "national-cancer-center-research-institute",
+   "en": "National Cancer Center Research Institute",
+   "abbr": "NCC",
+   "basis": "같은 계열 표기"
+  },
+  "h-gukripjaehwalbyeongwon": {
+   "id": "national-rehabilitation-center",
+   "en": "National Rehabilitation Center",
+   "basis": "공식 누리집"
+  },
+  "h-gukripjeongsingeongangsenteo": {
+   "id": "national-center-for-mental-health",
+   "en": "National Center for Mental Health",
+   "abbr": "NCMH",
+   "basis": "공식 누리집"
+  },
+  "h-gukripjunganguiryowon": {
+   "id": "national-medical-center",
+   "en": "National Medical Center",
+   "abbr": "NMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gukripchuncheonbyeongwon": {
+   "id": "chuncheon-national-hospital",
+   "en": "Chuncheon National Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-gukmingeongangboheomgongdanilsanbyeongwon": {
+   "id": "national-health-insurance-service-ilsan-hospital",
+   "en": "National Health Insurance Service Ilsan Hospital",
+   "abbr": "NHIS",
+   "basis": "공식 누리집"
+  },
+  "h-geunrobokjigongdandaejeonbyeongwon": {
+   "id": "kcomwel-daejeon-hospital",
+   "en": "KCOMWEL Daejeon Hospital",
+   "abbr": "KCOMWEL",
+   "basis": "같은 계열 표기"
+  },
+  "h-geunrobokjigongdantaebaekbyeongwon": {
+   "id": "kcomwel-taebaek-hospital",
+   "en": "KCOMWEL Taebaek Hospital",
+   "abbr": "KCOMWEL",
+   "basis": "나무위키 정보상자"
+  },
+  "h-namyangjuhanyangbyeongwon": {
+   "id": "h-namyangjuhanyangbyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-nowoneuljidaehakgyobyeongwon": {
+   "id": "nowon-eulji-medical-center-eulji-university",
+   "en": "Nowon Eulji Medical Center, Eulji University",
+   "abbr": "EMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-noksaekbyeongwon": {
+   "id": "green-hospital",
+   "en": "Green Hospital",
+   "basis": "언론 영문 표기"
+  },
+  "h-nuneangwabyeongwon": {
+   "id": "nune-eye-hospital",
+   "en": "Nune Eye Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-nuneangwadaegu": {
+   "id": "nune-eye-hospital-daegu",
+   "en": "Nune Eye Hospital Daegu",
+   "basis": "같은 계열 표기"
+  },
+  "h-dangukdaehakgyochigwadaehaksejongchigwabyeongwon": {
+   "id": "dankook-university-sejong-dental-hospital",
+   "en": "Dankook University Sejong Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-dangukdaehakgyochigwadaehakjukjeonchigwabyeongwon": {
+   "id": "dankook-university-jukjeon-dental-hospital",
+   "en": "Dankook University Jukjeon Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-dangukdaehakgyouigwadaehakbusokbyeongwon": {
+   "id": "dankook-university-hospital",
+   "en": "Dankook University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-dangukdaehakgyochigwadaehakchigwabyeongwon": {
+   "id": "dankook-university-dental-hospital",
+   "en": "Dankook University Dental Hospital",
+   "basis": "같은 계열 표기"
+  },
+  "h-daegugatolrikdaehakgyobyeongwon": {
+   "id": "daegu-catholic-university-medical-center",
+   "en": "Daegu Catholic University Medical Center",
+   "abbr": "DCMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-daeguuiryowon": {
+   "id": "daegu-medical-center",
+   "en": "Daegu Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-daegupatimabyeongwon": {
+   "id": "daegu-fatima-hospital",
+   "en": "Daegu Fatima Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-daedongbyeongwon": {
+   "id": "daedong-hospital",
+   "en": "Daedong Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-handobyeongwon": {
+   "id": "handoh-hospital",
+   "en": "Handoh Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-daejainbyeongwon": {
+   "id": "design-hospital",
+   "en": "Design Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-daejeonbohunbyeongwon": {
+   "id": "vhs-daejeon-hospital",
+   "en": "VHS Daejeon Hospital",
+   "abbr": "VHS",
+   "basis": "공식 누리집"
+  },
+  "h-daejeonhangukbyeongwon": {
+   "id": "daejeon-hankook-hospital",
+   "en": "Daejeon Hankook Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-daejinuiryojaedanbundangjesaengbyeongwon": {
+   "id": "bundang-jesaeng-general-hospital",
+   "en": "Bundang Jesaeng General Hospital",
+   "abbr": "DMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-donggukdaehakgyogyeongjubyeongwon": {
+   "id": "dongguk-university-gyeongju-hospital",
+   "en": "Dongguk University Gyeongju Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-donggukdaehakgyoilsanbulgyobyeongwon": {
+   "id": "dongguk-university-ilsan-hospital",
+   "en": "Dongguk University Ilsan Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-dongnamgwonwonjaryeokuihakwon": {
+   "id": "dongnam-institute-of-radiological-and-medical-sciences",
+   "en": "Dongnam Institute of Radiological & Medical Sciences",
+   "abbr": "DIRAMS",
+   "basis": "나무위키 정보상자"
+  },
+  "h-dongadaehakgyobyeongwon": {
+   "id": "dong-a-university-hospital",
+   "en": "Dong-A University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-mokpohangukbyeongwon": {
+   "id": "mokpo-hankook-hospital",
+   "en": "Mokpo Hankook Hospital",
+   "basis": "같은 계열 표기"
+  },
+  "h-buminbyeongwonseoul": {
+   "id": "bumin-hospital-seoul",
+   "en": "Bumin Hospital Seoul",
+   "basis": "같은 계열 표기"
+  },
+  "h-busangwangyeoksiuiryowon": {
+   "id": "busan-medical-center",
+   "en": "Busan Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-busandaehakgyobyeongwon": {
+   "id": "pusan-national-university-hospital",
+   "en": "Pusan National University Hospital",
+   "abbr": "PNUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-busandaehakgyochigwabyeongwon": {
+   "id": "pusan-national-university-dental-hospital",
+   "en": "Pusan National University Dental Hospital",
+   "abbr": "PNUDH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-busanseongmobyeongwon": {
+   "id": "busan-st-marys-hospital",
+   "en": "Busan St. Mary's Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-busanseongmoangwabyeongwon": {
+   "id": "sungmo-eye-hospital",
+   "en": "Sungmo Eye Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-bucheonsejongbyeongwon": {
+   "id": "bucheon-sejong-hospital",
+   "en": "Bucheon Sejong Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-bupyeongserimbyeongwon": {
+   "id": "bupyeong-serim-hospital",
+   "en": "Bupyeong Serim Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-bundangseouldaehakgyobyeongwon": {
+   "id": "seoul-national-university-bundang-hospital",
+   "en": "Seoul National University Bundang Hospital",
+   "abbr": "SNUBH",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-bhshanseobyeongwon": {
+   "id": "bhs-hanseo-hospital",
+   "en": "BHS Hanseo Hospital",
+   "basis": "같은 계열 표기"
+  },
+  "h-bitgoeuljeonnamdaehakgyobyeongwon": {
+   "id": "chonnam-national-university-bitgoeul-hospital",
+   "en": "Chonnam National University Bitgoeul Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-saneopanjeonbogeonyeonguwon": {
+   "id": "occupational-safety-and-health-research-institute",
+   "en": "Occupational Safety and Health Research Institute",
+   "abbr": "OSHRI",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-samseongseoulbyeongwon": {
+   "id": "samsung-medical-center",
+   "en": "Samsung Medical Center",
+   "abbr": "SMC",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-busansamyukbyeongwon": {
+   "id": "sahmyook-busan-adventist-hospital",
+   "en": "Sahmyook Busan Adventist Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-samyukseoulbyeongwon": {
+   "id": "sahmyook-seoul-adventist-hospital",
+   "en": "Sahmyook Seoul Adventist Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-sangjujeoksipjabyeongwon": {
+   "id": "sangju-red-cross-hospital",
+   "en": "Sangju Red Cross Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seouldaehakgyobyeongwon": {
+   "id": "seoul-national-university-hospital",
+   "en": "Seoul National University Hospital",
+   "abbr": "SNUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seouldaehakgyobogeondaehakwon": {
+   "id": "seoul-national-university-graduate-school-of-public-health",
+   "en": "Seoul National University Graduate School of Public Health",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-seouldaehakgyochigwabyeongwon": {
+   "id": "seoul-national-university-dental-hospital",
+   "en": "Seoul National University Dental Hospital",
+   "abbr": "SNUDH",
+   "basis": "공식 누리집"
+  },
+  "h-seoulseongsimbyeongwon": {
+   "id": "seoul-sacred-heart-general-hospital",
+   "en": "Seoul Sacred Heart General Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seouljeoksipjabyeongwon": {
+   "id": "seoul-red-cross-hospital",
+   "en": "Seoul Red Cross Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seoulteukbyeolsidongbubyeongwon": {
+   "id": "seoul-metropolitan-city-dongbu-hospital",
+   "en": "Seoul Metropolitan City Dongbu Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seoulteukbyeolsiboramaebyeongwon": {
+   "id": "smg-snu-boramae-medical-center",
+   "en": "SMG-SNU Boramae Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-seoulteukbyeolsiseonambyeongwon": {
+   "id": "seoul-metropolitan-city-seonam-hospital",
+   "en": "Seoul Metropolitan City Seonam Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seoulteukbyeolsiseobukbyeongwon": {
+   "id": "seoul-metropolitan-city-seobuk-hospital",
+   "en": "Seoul Metropolitan City Seobuk Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seoulteukbyeolsiseouluiryowon": {
+   "id": "seoul-medical-center",
+   "en": "Seoul Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seoulteukbyeolsieunpyeongbyeongwon": {
+   "id": "seoul-metropolitan-city-eunpyeong-hospital",
+   "en": "Seoul Metropolitan City Eunpyeong Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seonggarolrobyeongwon": {
+   "id": "st-carollo-hospital",
+   "en": "St. Carollo Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-seongnamsiuiryowon": {
+   "id": "seongnam-citizens-medical-center",
+   "en": "Seongnam Citizens Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gangdongseongsimbyeongwon": {
+   "id": "kangdong-sacred-heart-hospital",
+   "en": "Kangdong Sacred Heart Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-seongaebyeongwon": {
+   "id": "sungae-hospital",
+   "en": "Sungae Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-sejongchungnamdaehakgyobyeongwon": {
+   "id": "chungnam-national-university-sejong-hospital",
+   "en": "Chungnam National University Sejong Hospital",
+   "abbr": "CNUSH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-suncheonhyangdaehakgyobusokgumibyeongwon": {
+   "id": "soonchunhyang-university-hospital-gumi",
+   "en": "Soonchunhyang University Hospital Gumi",
+   "abbr": "SCHMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-suncheonhyangdaehakgyobusokseoulbyeongwon": {
+   "id": "soonchunhyang-university-hospital-seoul",
+   "en": "Soonchunhyang University Hospital Seoul",
+   "abbr": "SCHMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-suncheonhyangdaehakgyobusokcheonanbyeongwon": {
+   "id": "soonchunhyang-university-hospital-cheonan",
+   "en": "Soonchunhyang University Hospital Cheonan",
+   "abbr": "SCHMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-suncheonhyangdaehakgyobusokbucheonbyeongwon": {
+   "id": "soonchunhyang-university-hospital-bucheon",
+   "en": "Soonchunhyang University Hospital Bucheon",
+   "abbr": "SCHMC",
+   "basis": "같은 계열 표기"
+  },
+  "h-silroamangwabyeongwon": {
+   "id": "siloam-eye-hospital",
+   "en": "Siloam Eye Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-asanchungmubyeongwon": {
+   "id": "asan-chungmu-hospital",
+   "en": "Asan Chungmu Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-ajudaehakgyobyeongwon": {
+   "id": "ajou-university-hospital",
+   "en": "Ajou University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-andongseongsobyeongwon": {
+   "id": "andong-sungso-hospital",
+   "en": "Andong Sungso Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-yangsanbyeongwon": {
+   "id": "yangsan-neuro-psychiatric-hospital",
+   "en": "Yangsan Neuro Psychiatric Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-yangsanbusandaehakgyobyeongwon": {
+   "id": "pusan-national-university-yangsan-hospital",
+   "en": "Pusan National University Yangsan Hospital",
+   "abbr": "PNUYH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-yeosujeonnambyeongwon": {
+   "id": "h-yeosujeonnambyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-yeocheonjeonnambyeongwon": {
+   "id": "h-yeocheonjeonnambyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-yeonsedaehakgyowonjusebeuranseugidokbyeongwon": {
+   "id": "wonju-severance-christian-hospital",
+   "en": "Wonju Severance Christian Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-yeonsedaehakgyouigwadaehakyonginsebeuranseubyeongwon": {
+   "id": "yongin-severance-hospital",
+   "en": "Yongin Severance Hospital",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-yeonsedaehakgyobogeondaehakwon": {
+   "id": "yonsei-university-graduate-school-of-public-health",
+   "en": "Yonsei University Graduate School of Public Health",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-yeonsedaehakgyouigwadaehakgangnamsebeuranseubyeongwon": {
+   "id": "gangnam-severance-hospital",
+   "en": "Gangnam Severance Hospital",
+   "basis": "사용자 지정"
+  },
+  "h-yeonsedaehakgyouigwadaehaksebeuranseubyeongwon": {
+   "id": "severance-hospital",
+   "en": "Severance Hospital",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-yeonsedaehakgyochigwadaehakchigwabyeongwon": {
+   "id": "yonsei-university-dental-hospital",
+   "en": "Yonsei University Dental Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-yeongnamdaehakgyobyeongwon": {
+   "id": "yeungnam-university-medical-center",
+   "en": "Yeungnam University Medical Center",
+   "abbr": "YUMC",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-yeongnamdaehakgyouigwadaehakbusokyeongcheonbyeongwon": {
+   "id": "yeungnam-university-yeongcheon-hospital",
+   "en": "Yeungnam University Yeongcheon Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-yeongdobyeongwon": {
+   "id": "young-do-hospital",
+   "en": "Young Do Hospital",
+   "basis": "로고 글자"
+  },
+  "h-osanhangukbyeongwon": {
+   "id": "h-osanhangukbyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-yonginjeongsinbyeongwon": {
+   "id": "yongin-mental-hospital",
+   "en": "Yongin Mental Hospital",
+   "basis": "언론 영문 표기"
+  },
+  "h-wongwangdaehakgyodaejeonchigwabyeongwon": {
+   "id": "wonkwang-university-daejeon-dental-hospital",
+   "en": "Wonkwang University Daejeon Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-wongwangdaehakgyouigwadaehaksanbonbyeongwon": {
+   "id": "wonkwang-university-sanbon-hospital",
+   "en": "Wonkwang University Sanbon Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-wongwangdaehakgyochigwabyeongwon": {
+   "id": "wonkwang-university-dental-hospital",
+   "en": "Wonkwang University Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-wongwangdaehakgyobyeongwon": {
+   "id": "wonkwang-university-hospital",
+   "en": "Wonkwang University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-wongwangdaehakgyochigwadaehaksanbonchigwabyeongwon": {
+   "id": "wonkwang-university-sanbon-dental-hospital",
+   "en": "Wonkwang University Sanbon Dental Hospital",
+   "basis": "같은 계열 표기"
+  },
+  "h-gyeyouiryojaedangyeyobyeongwon": {
+   "id": "h-gyeyouiryojaedangyeyobyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-gilbyeongwon": {
+   "id": "gachon-university-gil-medical-center",
+   "en": "Gachon University Gil Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-noksanuiryojaedandongsuwonbyeongwon": {
+   "id": "dongsuwon-general-hospital",
+   "en": "Dongsuwon General Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-daeuuiryojaedandaeubyeongwon": {
+   "id": "daewoo-general-hospital",
+   "en": "Daewoo General Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-donggangbyeongwon": {
+   "id": "dongkang-hospital",
+   "en": "Dongkang Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hwahongbyeongwon": {
+   "id": "hwahong-hospital",
+   "en": "Hwahong Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jecheonmyeongjibyeongwon": {
+   "id": "jecheon-myongji-hospital",
+   "en": "Jecheon Myongji Hospital",
+   "basis": "같은 계열 표기"
+  },
+  "h-saebitangwabyeongwon": {
+   "id": "saevit-eye-center",
+   "en": "Saevit Eye Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-yeongseouiryojaedancheonanchungmubyeongwon": {
+   "id": "cheonan-chungmu-hospital",
+   "en": "Cheonan Chungmu Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-sejongbyeongwon": {
+   "id": "nk-sejong-hospital",
+   "en": "NK Sejong Hospital",
+   "basis": "같은 계열 표기"
+  },
+  "h-yeonghunuiryojaedandaejeonseonbyeongwon": {
+   "id": "daejeon-sun-hospital",
+   "en": "Daejeon Sun Hospital",
+   "abbr": "Sun Medical Center",
+   "basis": "같은 계열 표기"
+  },
+  "h-ongeurupuiryojaedanonbyeongwon": {
+   "id": "on-hospital",
+   "en": "On Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-joteunganganbyeongwon": {
+   "id": "good-gang-an-hospital",
+   "en": "Good Gang-An Hospital",
+   "basis": "로고 글자"
+  },
+  "h-joteunsamseonbyeongwon": {
+   "id": "good-samsun-hospital",
+   "en": "Good Samsun Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-buminbyeongwon": {
+   "id": "bumin-hospital-busan",
+   "en": "Bumin Hospital Busan",
+   "basis": "같은 계열 표기"
+  },
+  "h-haeundaebuminbyeongwon": {
+   "id": "bumin-hospital-haeundae",
+   "en": "Bumin Hospital Haeundae",
+   "basis": "나무위키 정보상자"
+  },
+  "h-incheonsarangbyeongwon": {
+   "id": "incheon-sarang-hospital",
+   "en": "Incheon Sarang Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-inhwajaedanhangukbyeongwon": {
+   "id": "cheongju-hankook-general-hospital",
+   "en": "Cheongju Hankook General Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jecheonseoulbyeongwon": {
+   "id": "h-jecheonseoulbyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-jeongsanjaedanhyoseongbyeongwon": {
+   "id": "hyosung-hospital",
+   "en": "Hyosung Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-junganguiryojaedanjungangbyeongwon": {
+   "id": "h-junganguiryojaedanjungangbyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-wilseuginyeombyeongwon": {
+   "id": "wiltse-memorial-hospital",
+   "en": "Wiltse Memorial Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hyeinuiryojaedanhangukbyeongwon": {
+   "id": "hankook-general-hospital",
+   "en": "Hankook General Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-rugauiryojaedannaeunbyeongwon": {
+   "id": "naeun-hospital",
+   "en": "Naeun Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-myeongjibyeongwon": {
+   "id": "myongji-hospital",
+   "en": "Myongji Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-eichipeulreoseuyangjibyeongwon": {
+   "id": "h-plus-yangji-hospital",
+   "en": "H Plus Yangji Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-ilsanchabyeongwon": {
+   "id": "cha-ilsan-medical-center",
+   "en": "CHA Ilsan Medical Center",
+   "abbr": "CHA",
+   "basis": "나무위키 정보상자"
+  },
+  "h-andongbyeongwon": {
+   "id": "h-andongbyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-yeonggyeonguiryojaedanjeonjubyeongwon": {
+   "id": "h-yeonggyeonguiryojaedanjeonjubyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-yeonghunuiryojaedanyuseongseonbyeongwon": {
+   "id": "yuseong-sun-hospital",
+   "en": "Yuseong Sun Hospital",
+   "abbr": "Sun Medical Center",
+   "basis": "같은 계열 표기"
+  },
+  "h-gimpouribyeongwon": {
+   "id": "gimpo-woori-hospital",
+   "en": "Gimpo Woori Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-gimwonmukginyeombongsaengbyeongwon": {
+   "id": "bongseng-memorial-hospital",
+   "en": "Bongseng Memorial Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanhangilangwabyeongwon": {
+   "id": "hangil-eye-hospital",
+   "en": "Hangil Eye Hospital",
+   "basis": "언론 영문 표기"
+  },
+  "h-yeosujeilbyeongwon": {
+   "id": "yeosu-jeil-hospital",
+   "en": "Yeosu Jeil Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-cheongjuhanabyeongwon": {
+   "id": "hana-general-hospital",
+   "en": "Hana General Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-pohangsemyeonggidokbyeongwon": {
+   "id": "pohang-sm-christianity-hospital",
+   "en": "Pohang SM Christianity Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanjeonuiryojaedanhanilbyeongwon": {
+   "id": "hanil-general-hospital",
+   "en": "Hanil General Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-ihwayeojadaehakgyouigwadaehakbusokmokdongbyeongwon": {
+   "id": "ewha-womans-university-mokdong-hospital",
+   "en": "Ewha Womans University Mokdong Hospital",
+   "abbr": "EUMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-ihwayeojadaehakgyouigwadaehakbusokseoulbyeongwon": {
+   "id": "ewha-womans-university-seoul-hospital",
+   "en": "Ewha Womans University Seoul Hospital",
+   "abbr": "EUMC",
+   "basis": "같은 계열 표기"
+  },
+  "h-injedaehakgyosanggyebaekbyeongwon": {
+   "id": "inje-university-sanggye-paik-hospital",
+   "en": "Inje University Sanggye Paik Hospital",
+   "abbr": "Paik",
+   "basis": "나무위키 정보상자"
+  },
+  "h-injedaehaeundaebaekbyeongwon": {
+   "id": "inje-university-haeundae-paik-hospital",
+   "en": "Inje University Haeundae Paik Hospital",
+   "abbr": "Paik",
+   "basis": "나무위키 정보상자"
+  },
+  "h-injedaehakgyobusanbaekbyeongwon": {
+   "id": "inje-university-busan-paik-hospital",
+   "en": "Inje University Busan Paik Hospital",
+   "abbr": "Paik",
+   "basis": "나무위키 정보상자"
+  },
+  "h-injedaehakgyoilsanbaekbyeongwon": {
+   "id": "inje-university-ilsan-paik-hospital",
+   "en": "Inje University Ilsan Paik Hospital",
+   "abbr": "Paik",
+   "basis": "나무위키 정보상자"
+  },
+  "h-incheongwangyeoksiuiryowon": {
+   "id": "incheon-medical-center",
+   "en": "Incheon Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-incheonsejongbyeongwon": {
+   "id": "incheon-sejong-hospital",
+   "en": "Incheon Sejong Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-inhadaehakgyouigwadaehakbusokbyeongwon": {
+   "id": "inha-university-hospital",
+   "en": "Inha University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jeongeupasanbyeongwon": {
+   "id": "jeongeup-asan-hospital",
+   "en": "Jeongeup Asan Hospital",
+   "basis": "로고 글자"
+  },
+  "h-seoulasanbyeongwon": {
+   "id": "asan-medical-center",
+   "en": "Asan Medical Center",
+   "abbr": "AMC",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-yesubyeongwon": {
+   "id": "presbyterian-medical-center",
+   "en": "Presbyterian Medical Center",
+   "abbr": "PMC",
+   "basis": "로고 글자"
+  },
+  "h-merinolbyeongwon": {
+   "id": "maryknoll-hospital",
+   "en": "Maryknoll Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jeonnamdaehakgyobyeongwon": {
+   "id": "chonnam-national-university-hospital",
+   "en": "Chonnam National University Hospital",
+   "abbr": "CNUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jeonnamdaehakgyochigwabyeongwon": {
+   "id": "chonnam-national-university-dental-hospital",
+   "en": "Chonnam National University Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jeonbukdaehakgyobyeongwon": {
+   "id": "jeonbuk-national-university-hospital",
+   "en": "Jeonbuk National University Hospital",
+   "abbr": "JBNUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jeonbukdaehakgyochigwabyeongwon": {
+   "id": "jeonbuk-national-university-dental-hospital",
+   "en": "Jeonbuk National University Dental Hospital",
+   "basis": "같은 계열 표기"
+  },
+  "h-jeonrabukdogunsanuiryowon": {
+   "id": "gunsan-medical-center",
+   "en": "Gunsan Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-jeonrabukdonamwonuiryowon": {
+   "id": "namwon-medical-center",
+   "en": "Namwon Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-jeonrabukdomaeumsarangbyeongwon": {
+   "id": "h-jeonrabukdomaeumsarangbyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-jeilangwabyeongwon": {
+   "id": "cheil-eye-hospital",
+   "en": "Cheil Eye Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-jejudaehakgyobyeongwon": {
+   "id": "jeju-national-university-hospital",
+   "en": "Jeju National University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jejuteukbyeoljachidoseogwipouiryowon": {
+   "id": "seogwipo-medical-center",
+   "en": "Seogwipo Medical Center",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jejuhanrabyeongwon": {
+   "id": "cheju-halla-general-hospital",
+   "en": "Cheju Halla General Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-joseondaehakgyobyeongwon": {
+   "id": "chosun-university-hospital",
+   "en": "Chosun University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-joseondaehakgyochigwabyeongwon": {
+   "id": "chosun-university-dental-hospital",
+   "en": "Chosun University Dental Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-joteunmunhwabyeongwon": {
+   "id": "good-moonhwa-hospital",
+   "en": "Good Moonhwa Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-jungangdaehakgyogwangmyeongbyeongwon": {
+   "id": "chung-ang-university-gwangmyeong-hospital",
+   "en": "Chung-Ang University Gwangmyeong Hospital",
+   "abbr": "CAUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-jungangdaehakgyobyeongwon": {
+   "id": "chung-ang-university-hospital",
+   "en": "Chung-Ang University Hospital",
+   "abbr": "CAUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-chauigwahakdaehakgyogangnamchabyeongwon": {
+   "id": "cha-university-cha-gangnam-hospital",
+   "en": "CHA University CHA Gangnam Hospital",
+   "abbr": "CHA",
+   "basis": "나무위키 정보상자"
+  },
+  "h-chauigwahakdaehakgyobusokgumichabyeongwon": {
+   "id": "cha-gumi-medical-center",
+   "en": "CHA Gumi Medical Center",
+   "abbr": "CHA",
+   "basis": "같은 계열 표기"
+  },
+  "h-chauigwahakdaehakgyobundangchabyeongwon": {
+   "id": "cha-bundang-medical-center",
+   "en": "CHA Bundang Medical Center",
+   "abbr": "CHA",
+   "basis": "나무위키 정보상자"
+  },
+  "h-chamjoeunbyeongwon": {
+   "id": "h-chamjoeunbyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-changwongyeongsanggukripdaehakgyobyeongwon": {
+   "id": "gyeongsang-national-university-changwon-hospital",
+   "en": "Gyeongsang National University Changwon Hospital",
+   "abbr": "GNUCH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-changwonpatimabyeongwon": {
+   "id": "changwon-fatima-hospital",
+   "en": "Changwon Fatima Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-changwonhanmaeumbyeongwon": {
+   "id": "changwon-hanmaeum-hospital",
+   "en": "Changwon Hanmaeum Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-cheongjuseongmobyeongwon": {
+   "id": "cheongju-st-marys-hospital",
+   "en": "Cheongju St. Mary's Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-chubyeongwon": {
+   "id": "h-chubyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-chungnamdaehakgyobyeongwon": {
+   "id": "chungnam-national-university-hospital",
+   "en": "Chungnam National University Hospital",
+   "abbr": "CNUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-chungbukdaehakgyobyeongwon": {
+   "id": "chungbuk-national-university-hospital",
+   "en": "Chungbuk National University Hospital",
+   "abbr": "CBNUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-chungcheongnamdogongjuuiryowon": {
+   "id": "chungcheongnam-do-gongju-medical-center",
+   "en": "Chungcheongnam-do Gongju Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-chungcheongnamdoseosanuiryowon": {
+   "id": "chungcheongnam-do-seosan-medical-center",
+   "en": "Chungcheongnam-do Seosan Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-chungcheongnamdohongseonguiryowon": {
+   "id": "chungcheongnam-do-hongseong-medical-center",
+   "en": "Chungcheongnam-do Hongseong Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-chungcheongbukdocheongjuuiryowon": {
+   "id": "cheongju-medical-center",
+   "en": "Cheongju Medical Center",
+   "basis": "같은 계열 표기"
+  },
+  "h-chungcheongbukdochungjuuiryowon": {
+   "id": "chungju-medical-center",
+   "en": "Chungju Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-chilgokgyeongbukdaehakgyobyeongwon": {
+   "id": "kyungpook-national-university-chilgok-hospital",
+   "en": "Kyungpook National University Chilgok Hospital",
+   "abbr": "KNUCH",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "h-pohangseongmobyeongwon": {
+   "id": "pohang-st-marys-hospital",
+   "en": "Pohang St. Mary's Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-gatolrikdaehakgyodaejeonseongmobyeongwon": {
+   "id": "the-catholic-university-of-korea-daejeon-st-marys-hospital",
+   "en": "The Catholic University of Korea Daejeon St. Mary's Hospital",
+   "abbr": "CMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-geonyangdaehakgyobyeongwon": {
+   "id": "konyang-university-hospital",
+   "en": "Konyang University Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-geonyangdaehakgyobuyeobyeongwon": {
+   "id": "konyang-university-buyeo-hospital",
+   "en": "Konyang University Buyeo Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-goryeodaehakgyouigwadaehakbusokbyeongwonanambyeongwon": {
+   "id": "korea-university-anam-hospital",
+   "en": "Korea University Anam Hospital",
+   "abbr": "KUMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-ulsandaehakgyobyeongwon": {
+   "id": "ulsan-university-hospital",
+   "en": "Ulsan University Hospital",
+   "abbr": "UUH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-daejeoneuljidaehakgyobyeongwon": {
+   "id": "daejeon-eulji-medical-center-eulji-university",
+   "en": "Daejeon Eulji Medical Center, Eulji University",
+   "abbr": "EMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-uijeongbueuljidaehakgyobyeongwon": {
+   "id": "uijeongbu-eulji-medical-center-eulji-university",
+   "en": "Uijeongbu Eulji Medical Center, Eulji University",
+   "abbr": "EMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-donguibyeongwon": {
+   "id": "dong-eui-medical-center",
+   "en": "Dong-Eui Medical Center",
+   "basis": "공식 누리집"
+  },
+  "h-gatolrikdaehakgyoseoulseongmobyeongwon": {
+   "id": "the-catholic-university-of-korea-seoul-st-marys-hospital",
+   "en": "The Catholic University of Korea Seoul St. Mary's Hospital",
+   "abbr": "CMC",
+   "basis": "공식 누리집"
+  },
+  "h-gyosamseongchangwonbyeongwon": {
+   "id": "sungkyunkwan-university-samsung-changwon-hospital",
+   "en": "Sungkyunkwan University Samsung Changwon Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-daegubohunbyeongwon": {
+   "id": "vhs-daegu-hospital",
+   "en": "VHS Daegu Hospital",
+   "abbr": "VHS",
+   "basis": "공식 누리집"
+  },
+  "h-busanbohunbyeongwon": {
+   "id": "vhs-busan-hospital",
+   "en": "VHS Busan Hospital",
+   "abbr": "VHS",
+   "basis": "같은 계열 표기"
+  },
+  "h-jungangbohunbyeongwon": {
+   "id": "vhs-medical-center",
+   "en": "VHS Medical Center",
+   "abbr": "VHS",
+   "basis": "공식 누리집"
+  },
+  "h-wonjaryeokbyeongwon": {
+   "id": "korea-cancer-center-hospital",
+   "en": "Korea Cancer Center Hospital",
+   "abbr": "KCCH",
+   "basis": "공식 누리집"
+  },
+  "h-hanrimdaehakgyogangnamseongsimbyeongwon": {
+   "id": "hallym-university-kangnam-sacred-heart-hospital",
+   "en": "Hallym University Kangnam Sacred Heart Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanrimdaehakgyohangangseongsimbyeongwon": {
+   "id": "hallym-university-hangang-sacred-heart-hospital",
+   "en": "Hallym University Hangang Sacred Heart Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanrimdaehakgyodongtanseongsimbyeongwon": {
+   "id": "hallym-university-dongtan-sacred-heart-hospital",
+   "en": "Hallym University Dongtan Sacred Heart Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanrimdaehakgyoseongsimbyeongwon": {
+   "id": "hallym-university-sacred-heart-hospital",
+   "en": "Hallym University Sacred Heart Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanrimdaehakgyochuncheonseongsimbyeongwon": {
+   "id": "hallym-university-chuncheon-sacred-heart-hospital",
+   "en": "Hallym University Chuncheon Sacred Heart Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-inseonguiryojaedanincheonhanrimbyeongwon": {
+   "id": "inseong-medical-foundation-hallym-hospital",
+   "en": "Inseong Medical Foundation Hallym Hospital",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanmaeumjejubyeongwon": {
+   "id": "h-hanmaeumjejubyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-hanyangdaehakgyoguribyeongwon": {
+   "id": "hanyang-university-guri-hospital",
+   "en": "Hanyang University Guri Hospital",
+   "abbr": "HYUMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanyangdaehakgyobyeongwon": {
+   "id": "hanyang-university-seoul-hospital",
+   "en": "Hanyang University Seoul Hospital",
+   "abbr": "HYUMC",
+   "basis": "나무위키 정보상자"
+  },
+  "h-hanilbyeongwon": {
+   "id": "hanil-hospital",
+   "en": "Hanil Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-hyeondaebyeongwon": {
+   "id": "hyundae-general-hospital",
+   "en": "Hyundae General Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-hongikbyeongwon": {
+   "id": "hongik-hospital",
+   "en": "Hongik Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-hongcheonasanbyeongwon": {
+   "id": "hongcheon-asan-hospital",
+   "en": "Hongcheon Asan Hospital",
+   "basis": "공식 누리집"
+  },
+  "h-hwasunjeonnamdaehakgyobyeongwon": {
+   "id": "chonnam-national-university-hwasun-hospital",
+   "en": "Chonnam National University Hwasun Hospital",
+   "abbr": "CNUHH",
+   "basis": "나무위키 정보상자"
+  },
+  "h-saemanyangbyeongwon": {
+   "id": "h-saemanyangbyeongwon",
+   "en": null,
+   "basis": "공식 영문 명칭을 찾지 못함"
+  },
+  "h-jisaembyeongwon": {
+   "id": "g-sam-hospital",
+   "en": "G Sam Hospital",
+   "basis": "공식 누리집"
+  },
+  "ms-gacheon": {
+   "id": "gachon-university-college-of-medicine",
+   "en": "Gachon University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-gatolrikgwandong": {
+   "id": "catholic-kwandong-university-college-of-medicine",
+   "en": "Catholic Kwandong University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-gatolrik": {
+   "id": "the-catholic-university-of-korea-college-of-medicine",
+   "en": "The Catholic University of Korea College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-gangwon": {
+   "id": "kangwon-national-university-school-of-medicine",
+   "en": "Kangwon National University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-geongukgeulrokeol": {
+   "id": "konkuk-university-school-of-medicine",
+   "en": "Konkuk University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-geonyang": {
+   "id": "konyang-university-college-of-medicine",
+   "en": "Konyang University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-gyeongbuk": {
+   "id": "kyungpook-national-university-school-of-medicine",
+   "en": "Kyungpook National University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-gyeongsanggukrip": {
+   "id": "gyeongsang-national-university-college-of-medicine",
+   "en": "Gyeongsang National University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-gyeonghui": {
+   "id": "kyung-hee-university-college-of-medicine",
+   "en": "Kyung Hee University College of Medicine",
+   "basis": "나무위키 정보상자"
+  },
+  "ms-gyemyeong": {
+   "id": "keimyung-university-school-of-medicine",
+   "en": "Keimyung University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-goryeo": {
+   "id": "korea-university-college-of-medicine",
+   "en": "Korea University College of Medicine",
+   "basis": "나무위키 정보상자"
+  },
+  "ms-gosin": {
+   "id": "kosin-university-college-of-medicine",
+   "en": "Kosin University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-danguk": {
+   "id": "dankook-university-college-of-medicine",
+   "en": "Dankook University College of Medicine",
+   "basis": "나무위키 정보상자"
+  },
+  "ms-daegugatolrik": {
+   "id": "daegu-catholic-university-school-of-medicine",
+   "en": "Daegu Catholic University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-donggukwise": {
+   "id": "dongguk-university-college-of-medicine",
+   "en": "Dongguk University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-donga": {
+   "id": "dong-a-university-college-of-medicine",
+   "en": "Dong-A University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-busan": {
+   "id": "pusan-national-university-school-of-medicine",
+   "en": "Pusan National University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-seoul": {
+   "id": "seoul-national-university-college-of-medicine",
+   "en": "Seoul National University College of Medicine",
+   "basis": "나무위키 정보상자"
+  },
+  "ms-gyo": {
+   "id": "sungkyunkwan-university-school-of-medicine",
+   "en": "Sungkyunkwan University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-suncheonhyang": {
+   "id": "soonchunhyang-university-college-of-medicine",
+   "en": "Soonchunhyang University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-aju": {
+   "id": "ajou-university-school-of-medicine",
+   "en": "Ajou University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-yeonse": {
+   "id": "yonsei-university-college-of-medicine",
+   "en": "Yonsei University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-yeonsemirae": {
+   "id": "yonsei-university-wonju-college-of-medicine",
+   "en": "Yonsei University Wonju College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-yeongnam": {
+   "id": "yeungnam-university-college-of-medicine",
+   "en": "Yeungnam University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-ulsan": {
+   "id": "university-of-ulsan-college-of-medicine",
+   "en": "University of Ulsan College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-wongwang": {
+   "id": "wonkwang-university-school-of-medicine",
+   "en": "Wonkwang University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-eulji": {
+   "id": "eulji-university-school-of-medicine",
+   "en": "Eulji University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-ihwayeoja": {
+   "id": "ewha-womans-university-college-of-medicine",
+   "en": "Ewha Womans University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-inje": {
+   "id": "inje-university-college-of-medicine",
+   "en": "Inje University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-inha": {
+   "id": "inha-university-college-of-medicine",
+   "en": "Inha University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-jeonnam": {
+   "id": "chonnam-national-university-medical-school",
+   "en": "Chonnam National University Medical School",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-jeonbuk": {
+   "id": "jeonbuk-national-university-medical-school",
+   "en": "Jeonbuk National University Medical School",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-jeju": {
+   "id": "jeju-national-university-college-of-medicine",
+   "en": "Jeju National University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-joseon": {
+   "id": "chosun-university-college-of-medicine",
+   "en": "Chosun University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-jungang": {
+   "id": "chung-ang-university-college-of-medicine",
+   "en": "Chung-Ang University College of Medicine",
+   "basis": "나무위키 정보상자"
+  },
+  "ms-chauigwahakuijeonwon": {
+   "id": "cha-university-school-of-medicine",
+   "en": "CHA University School of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-chungnam": {
+   "id": "chungnam-national-university-college-of-medicine",
+   "en": "Chungnam National University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-chungbuk": {
+   "id": "chungbuk-national-university-college-of-medicine",
+   "en": "Chungbuk National University College of Medicine",
+   "basis": "나무위키 정보상자"
+  },
+  "ms-hanrim": {
+   "id": "hallym-university-college-of-medicine",
+   "en": "Hallym University College of Medicine",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ms-hanyang": {
+   "id": "hanyang-university-college-of-medicine",
+   "en": "Hanyang University College of Medicine",
+   "basis": "나무위키 정보상자"
+  },
+  "ds-seoul": {
+   "id": "seoul-national-university-school-of-dentistry",
+   "en": "Seoul National University School of Dentistry",
+   "basis": "나무위키 정보상자"
+  },
+  "ds-yeonse": {
+   "id": "yonsei-university-college-of-dentistry",
+   "en": "Yonsei University College of Dentistry",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ds-gyeonghui": {
+   "id": "kyung-hee-university-college-of-dentistry",
+   "en": "Kyung Hee University College of Dentistry",
+   "basis": "나무위키 정보상자"
+  },
+  "ds-danguk": {
+   "id": "dankook-university-college-of-dentistry",
+   "en": "Dankook University College of Dentistry",
+   "basis": "나무위키 정보상자"
+  },
+  "ds-joseon": {
+   "id": "chosun-university-school-of-dentistry",
+   "en": "Chosun University School of Dentistry",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ds-wongwang": {
+   "id": "wonkwang-university-school-of-dentistry",
+   "en": "Wonkwang University School of Dentistry",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ds-jeonnam": {
+   "id": "chonnam-national-university-school-of-dentistry",
+   "en": "Chonnam National University School of Dentistry",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ds-jeonbuk": {
+   "id": "jeonbuk-national-university-school-of-dentistry",
+   "en": "Jeonbuk National University School of Dentistry",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ds-busan": {
+   "id": "pusan-national-university-school-of-dentistry",
+   "en": "Pusan National University School of Dentistry",
+   "basis": "널리 쓰는 공식 명칭"
+  },
+  "ds-gyeongbuk": {
+   "id": "kyungpook-national-university-school-of-dentistry",
+   "en": "Kyungpook National University School of Dentistry",
+   "basis": "나무위키 정보상자"
+  },
+  "ds-gangwon": {
+   "id": "kangwon-national-university-college-of-dentistry",
+   "en": "Kangwon National University College of Dentistry",
+   "basis": "널리 쓰는 공식 명칭"
+  }
+ }
+}

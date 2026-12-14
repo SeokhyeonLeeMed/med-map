@@ -12,7 +12,8 @@
 
 로고는 각 기관의 상표다. 사용자 지시로 public/logos/ 사본을 저장소에 포함한다.
 sourceDir 가 "web" 인 항목은 fetch_logos.py 로 공식 누리집에서 받아 사람이 고른 것이며,
-sourceUrl 에 원래 주소를 남긴다.
+sourceUrl 에 원래 주소를 남긴다. sourceDir 가 "namu" 인 항목은 나무위키 문서의 SVG 그림을
+kr_logo_sheet.mjs 시트에서 사람이 고른 것이다(scripts/kr_svg_logos.py).
 """
 from __future__ import annotations
 
@@ -32,6 +33,7 @@ DATA = os.path.join(ROOT, "data")
 OUT_DIR = os.path.join(ROOT, "public", "logos")
 MANIFEST = os.path.join(DATA, "curation", "logo-manifest.json")
 WEB_DIR = os.path.join(ROOT, ".cache", "logos_web")
+NAMU_DIR = os.path.join(ROOT, ".cache", "logos_namu")  # 나무위키에서 받아 사람이 고른 SVG(scripts/kr_svg_logos.py)
 
 DEFAULT_DIRS = [
     os.path.join(os.environ.get("USERPROFILE", ""), "Pictures", "로고", "ai", "정리"),
@@ -131,9 +133,10 @@ def main(argv: list[str]) -> int:
     for iid, e in entries.items():
         if e.get("fileName") is None or e.get("sourceDir") is None:
             continue
-        if e["sourceDir"] == "web":
-            # 공식 누리집에서 받아 사람이 고른 후보(scripts/fetch_logos.py → .cache/logos_web/).
-            src = os.path.join(WEB_DIR, e["fileName"])
+        if e["sourceDir"] in ("web", "namu"):
+            # 공식 누리집(scripts/fetch_logos.py → .cache/logos_web/)이나 나무위키(.cache/logos_namu/)에서
+            # 받아 사람이 고른 후보.
+            src = os.path.join(WEB_DIR if e["sourceDir"] == "web" else NAMU_DIR, e["fileName"])
             if not os.path.exists(src):
                 print(f"  -- {iid}: 내려받은 원본이 없어 기존 사본을 그대로 둡니다 ({e['fileName']})")
                 continue
@@ -161,7 +164,7 @@ def main(argv: list[str]) -> int:
             e["copiedExt"] = shrink_raster(src, os.path.join(OUT_DIR, iid))
         copied += 1
     for iid, e in entries.items():
-        if e.get("fileName") and e.get("sourceDir") != "web" and "copiedExt" not in e:
+        if e.get("fileName") and e.get("sourceDir") not in ("web", "namu") and "copiedExt" not in e:
             e["copiedExt"] = ".svg" if e["fileName"].lower().endswith(".svg") else None
     doc["entries"] = entries
     json.dump(doc, io.open(MANIFEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

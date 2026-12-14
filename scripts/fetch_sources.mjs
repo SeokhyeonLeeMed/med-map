@@ -4,7 +4,7 @@
  *
  *   node scripts/fetch_sources.mjs           둘 다
  *   node scripts/fetch_sources.mjs hira      심평원 전국 병의원 및 약국 현황 (ZIP, 약 20MB)
- *   node scripts/fetch_sources.mjs quota     2023~2026년도 전공의 정원 PDF
+ *   node scripts/fetch_sources.mjs quota     2023~2027년도 전공의 정원 PDF
  *
  * 받은 파일은 .cache/ 아래에 두고, 각각 build_hira_index.py 와 extract_quota.py 가 읽는다.
  * .cache 는 저장소에 올리지 않는다.
@@ -51,6 +51,7 @@ const QUOTA_POSTS = [
   { year: 2024, view: ['38010', 'Y', 'B150720', 'ALL,KHA_STAFF,HOSPITAL'], keyword: '2024년도 전공의' },
   { year: 2025, view: ['38063', 'Y', 'B150720', 'ALL,KHA_STAFF,HOSPITAL'], keyword: '2025년도 인턴' },
   { year: 2026, view: ['38121', 'Y', 'B211201', 'ALL,KHA_STAFF,HOSPITAL'], keyword: '2026년도 인턴' },
+  { year: 2027, view: ['38171', 'Y', 'B211201', 'ALL,KHA_STAFF,HOSPITAL'], keyword: '2027년도 인턴' },
 ]
 
 async function fetchQuota(ctx) {

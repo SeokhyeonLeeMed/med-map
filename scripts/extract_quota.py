@@ -10,6 +10,7 @@
   2024 인턴    병원명 | 기본정원 | 정책적 별도정원
   2025 인턴    병원명 | 과목 | 기본정원(A) | 별도정원(B) | 최종정원(A+B)
   2026 인턴    병원명 | 과목 | 기본정원(A) | 별도정원(B) | 감원(C) | 최종정원(A+B-C)
+  2027 인턴·레지던트 병원명 | 과목 | 기본정원(a) | 별도정원(b) | 감원(c, 음수로 적음) | 최종정원(a+b+c) | 비고
   2023 레지던트 연번 | 병원명 | 과목명 | 기본정원(A) | 미충원 별도정원(B) | 정책적 별도정원(C) | 비고
   2024 레지던트 병원명 | 과목 | 기본정원 | 미충원 별도정원 | 정책적 별도정원 | 비고
   2025·2026    병원명 | 과목 | 기본정원(A) | 별도정원(B) | 최종정원(A+B) | 비고
@@ -120,6 +121,9 @@ def parse(path: str, track: str) -> list[dict]:
         policy, _ = parse_cell(get(row, roles, "policy"))
         extra, _ = parse_cell(get(row, roles, "extra"))
         reduction, _ = parse_cell(get(row, roles, "reduction"))
+        # 2026년 표는 감원을 양수(최종 = A+B-C)로, 2027년 표는 음수(최종 = a+b+c)로 적는다. 크기로 맞춘다.
+        if reduction is not None:
+            reduction = abs(reduction)
         final, _ = parse_cell(get(row, roles, "final"))
         # 국군수도병원처럼 기본정원 칸은 비어 있고 별도정원에만 값이 있는 행이 있다.
         # 기본정원이 없다고 행을 버리면 그 기관이 통째로 빠지므로, 숫자가 하나라도 있으면 싣는다.

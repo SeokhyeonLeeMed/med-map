@@ -19,7 +19,8 @@ import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const outDir = path.join(root, '.cache', 'intl_harvest')
+// 한국 기관처럼 다른 묶음은 MEDMAP_HARVEST_DIR 로 결과 폴더를 따로 둔다(result.json 이 섞이지 않게).
+const outDir = process.env.MEDMAP_HARVEST_DIR ? path.resolve(process.env.MEDMAP_HARVEST_DIR) : path.join(root, '.cache', 'intl_harvest')
 const resultPath = path.join(outDir, 'result.json')
 const targets = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))
 const workers = Number(process.argv[3] || 6)

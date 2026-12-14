@@ -21,7 +21,7 @@ import {
   toggleSub,
 } from '../src/lib/domain'
 import type { JapanFile } from '../src/lib/japan'
-import { parseUrl, serializeUrl } from '../src/store'
+import { parseUrl, resolveLegacyId, serializeUrl } from '../src/store'
 import type { Dataset, Filters, Hospital } from '../src/types'
 
 const ROOT = join(__dirname, '..')
@@ -277,6 +277,24 @@ describe('수련 모집', () => {
     expect(sum(2026, '인턴')).toBe(3275)
     expect(sum(2023, '레지던트')).toBe(3464)
     expect(sum(2026, '레지던트')).toBe(2827)
+    // 2027: 최종정원(a+b+c) 열 합계
+    expect(sum(2027, '인턴')).toBe(3374)
+    expect(sum(2027, '레지던트')).toBe(3289)
+  })
+
+  it('2027년 표는 감원을 음수로 적지만 크기로 싣는다', () => {
+    const rows = uniqueRecords.filter((r) => r.year === 2027 && r.quotaBreakdown?.['감원'])
+    expect(rows.length).toBeGreaterThan(0)
+    for (const r of rows) {
+      const b = r.quotaBreakdown!
+      expect(b['감원']).toBeGreaterThan(0)
+      expect(r.quota).toBe((b['기본정원'] ?? 0) + (b['별도정원'] ?? 0) - b['감원']!)
+    }
+  })
+
+  it('의료법인 이름이 같아도 시도가 다르면 한 계열로 묶지 않는다 (한마음의료재단)', () => {
+    expect(data.networks.some((n) => n.name === '한마음의료재단')).toBe(false)
+    expect(data.networks.some((n) => n.name === '명지의료재단')).toBe(true)
   })
 })
 
@@ -305,7 +323,7 @@ describe('연도별 정원 자료', () => {
   it('기본정원 칸이 비고 별도정원만 있는 행도 버리지 않는다 (국군수도병원)', () => {
     const afch = data.hospitals.find((h) => h.officialName === '국군수도병원')!
     const years = new Set((data.recruitment[afch.id] ?? []).filter((r) => r.quotaKind === '정원').map((r) => r.year))
-    expect([...years].sort()).toEqual([2023, 2024, 2025, 2026])
+    expect([...years].sort()).toEqual([2023, 2024, 2025, 2026, 2027])
   })
 
   it('2023년 표의 옛 명칭 흉부외과는 심장혈관흉부외과로 맞춘다', () => {
@@ -313,8 +331,8 @@ describe('연도별 정원 자료', () => {
     expect(allRecords.some((r) => r.year === 2023 && r.specialty === '심장혈관흉부외과')).toBe(true)
   })
 
-  it('2023~2026년 네 해의 정원을 모두 싣는다', () => {
-    for (const year of [2023, 2024, 2025, 2026]) {
+  it('2023~2027년 다섯 해의 정원을 모두 싣는다', () => {
+    for (const year of [2023, 2024, 2025, 2026, 2027]) {
       expect(institutionsWithYear(year)).toBeGreaterThan(190)
     }
   })
@@ -356,7 +374,7 @@ describe('심평원 연계 데이터', () => {
     const on = data.hospitals.filter((h) => /온(종합)?병원$/.test(h.officialName.replace(/\s/g, '')))
     expect(on.map((h) => h.officialName)).toEqual(['의료법인 온병원그룹의료재단 온병원'])
     const years = new Set((data.recruitment[on[0].id] ?? []).map((r) => r.year))
-    expect([...years].sort()).toEqual([2023, 2024, 2025, 2026])
+    expect([...years].sort()).toEqual([2023, 2024, 2025, 2026, 2027])
   })
 
   it('의과대학 권역은 지도 위치(교육 장소)를 따른다', () => {
@@ -474,6 +492,7 @@ describe('일본 데이터', () => {
 
 describe('치과', () => {
   const krDental = data.schools.filter((x) => x.discipline === 'dental')
+  const krDentalIds = new Set(krDental.map((x) => x.id))
   const jpDental = jp.schools.filter((x) => x.discipline === 'dental')
 
   it('한국 치과대학 11곳, 2027학년도 정원 내 모집인원 합계 670명', () => {
@@ -488,7 +507,7 @@ describe('치과', () => {
       expect(h.hiraKind).toBe('치과병원')
       expect(h.address.status).toBe('확인됨')
       expect(h.coord.lat).toBeTypeOf('number')
-      expect(h.universityRelations.some((r) => r.schoolId.startsWith('ds-'))).toBe(true)
+      expect(h.universityRelations.some((r) => krDentalIds.has(r.schoolId))).toBe(true)
     }
   })
 
@@ -512,8 +531,8 @@ describe('같은 대학의 의과·치과대학', () => {
     const groups = [...new Set(universityGroups(data.schools).values())]
     expect(groups).toHaveLength(11)
     expect(groups.filter((g) => !g.sameCampus).map((g) => g.universityName).sort()).toEqual(['강원대학교', '전남대학교'])
-    const khu = universityGroups(data.schools).get('ds-gyeonghui')!
-    expect(khu.members.map((m) => m.id)).toEqual(['ms-gyeonghui', 'ds-gyeonghui'])
+    const khu = universityGroups(data.schools).get('kyung-hee-university-college-of-dentistry')!
+    expect(khu.members.map((m) => m.id)).toEqual(['kyung-hee-university-college-of-medicine', 'kyung-hee-university-college-of-dentistry'])
     expect(khu.sameCampus).toBe(true)
   })
 
@@ -575,5 +594,76 @@ describe('병원 계열', () => {
   it('일본 대학병원 본원과 분원을 같은 대학 계열로 잇는다', () => {
     const juntendo = jp.networks.find((n) => n.name.startsWith('順天堂大学'))!
     expect(juntendo.memberIds.length).toBeGreaterThanOrEqual(6)
+  })
+})
+
+describe('공식 영문 명칭 ID', () => {
+  const byName = (name: string) => data.hospitals.find((h) => h.officialName.includes(name))!
+
+  it('영문 명칭이 있는 기관은 그 명칭으로 ID를 만들고 예전 로마자 ID를 남긴다', () => {
+    const h = byName('강남세브란스')
+    expect(h.id).toBe('gangnam-severance-hospital')
+    expect(h.englishName).toBe('Gangnam Severance Hospital')
+    expect(h.legacyIds).toContain('h-yeonsedaehakgyouigwadaehakgangnamsebeuranseubyeongwon')
+    expect(byName('여의도성모').id).toBe('the-catholic-university-of-korea-yeouido-st-marys-hospital')
+  })
+
+  it('예전 링크의 ID를 새 ID로 바꿔 준다', () => {
+    expect(resolveLegacyId('h-yeonsedaehakgyouigwadaehakgangnamsebeuranseubyeongwon', data)).toBe('gangnam-severance-hospital')
+    expect(resolveLegacyId('gangnam-severance-hospital', data)).toBeNull()
+  })
+
+  it('ID는 겹치지 않고 소문자·숫자·하이픈만 쓴다', () => {
+    const ids = [...data.hospitals, ...data.schools].map((x) => x.id)
+    expect(new Set(ids).size).toBe(ids.length)
+    for (const id of ids) expect(id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/)
+  })
+
+  it('CMC·SMC·AMC 같은 영문 약칭으로도 찾힌다', () => {
+    const hit = (q: string) => data.hospitals.filter((h) => searchMatches(searchIndex, q).has(h.id)).map((h) => h.officialName)
+    expect(hit('CMC').some((n) => n.includes('서울성모'))).toBe(true)
+    expect(hit('SMC').some((n) => n.includes('삼성서울'))).toBe(true)
+    expect(hit('AMC').some((n) => n.includes('서울아산'))).toBe(true)
+  })
+})
+
+describe('보완한 대학·병원 관계', () => {
+  const byName = (name: string) => data.hospitals.find((h) => h.officialName.includes(name))!
+  const schoolOf = (name: string) => data.schools.find((s) => s.officialName.includes(name) && s.discipline !== 'dental')!
+
+  it('건국대학교병원은 건국대 의대 부속병원이다', () => {
+    const h = byName('건국대학교병원')
+    expect(h.universityRelations.some((r) => r.schoolId === schoolOf('건국대').id && r.relationType === '부속')).toBe(true)
+  })
+
+  it('참조은병원은 경희대 교육협력병원이다', () => {
+    const h = byName('참조은')
+    expect(h.universityRelations.some((r) => r.schoolId === schoolOf('경희대').id && r.relationType === '협력')).toBe(true)
+  })
+
+  it('국립교통재활병원은 서울대학교병원이 위탁 운영하고, 대학병원으로 세지 않는다', () => {
+    const h = byName('교통재활')
+    const snuh = data.hospitals.find((x) => x.officialName === '서울대학교병원')!
+    const rel = data.relations.find((r) => r.toId === h.id && r.relationType === '위탁운영병원')!
+    expect(rel.fromId).toBe(snuh.id)
+    expect(rel.fromType).toBe('hospital')
+    expect(h.universityRelations).toHaveLength(0)
+  })
+
+  it('교류협력·임상실습 협력은 관계로만 남기고 대학병원으로 세지 않는다', () => {
+    const daejain = byName('대자인')
+    expect(data.relations.some((r) => r.toId === daejain.id && r.relationType === '교류협력병원')).toBe(true)
+    expect(daejain.universityRelations).toHaveLength(0)
+    const practicum = data.relations.filter((r) => r.relationType === '임상실습 협력병원')
+    expect(practicum.length).toBeGreaterThan(0)
+    for (const r of practicum) {
+      const h = data.hospitals.find((x) => x.id === r.toId)!
+      expect(h.universityRelations.some((u) => u.schoolId === r.fromId)).toBe(false)
+    }
+  })
+
+  it('보완 관계는 모두 출처가 있다', () => {
+    const sourceIds = new Set(data.sources.map((s) => s.id))
+    for (const r of data.relations) expect(sourceIds.has(r.sourceId)).toBe(true)
   })
 })

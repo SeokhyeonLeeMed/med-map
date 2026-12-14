@@ -4,159 +4,94 @@ SVG(벡터)가 아니라 PNG·JPG 같은 비트맵으로 들어간 로고다. �
 벡터 원본을 구하면 `data/curation/logo-manifest.json` 의 해당 항목을 바꾸고
 `python scripts/build_logos.py --copy` 로 다시 복사한다. 이 문서는 `python scripts/list_bitmap_logos.py` 로 다시 만든다.
 
-로고가 있는 기관 2454곳 중 비트맵 **1790곳**, SVG 664곳. 로고가 없는 기관 149곳.
+로고가 있는 기관 2456곳 중 비트맵 **1725곳**, SVG 731곳. 로고가 없는 기관 149곳.
 
 | 나라 | 종류 | 기관 | 파일 | 크기(px) | 원본 |
 |---|---|---|---|---|---|
-| 한국 | 병원 | 강남병원 | `logos/h-gangnamyonginbyeongwon.png` | 490×127 | https://www.knmc.or.kr/imgs/comm/logo.png?ver=6ae3e32f28ba9 |
-| 한국 | 병원 | 강릉아산병원 | `logos/h-gangreungasanbyeongwon.png` | 170×49 | https://www.gnah.co.kr/attach/IMAGE/TopDesignMgr/LogoImgUpload/2020/8/kUi2WpIG8c7jcOn9.PNG |
-| 한국 | 병원 | 강원특별자치도삼척의료원 | `logos/h-gangwondosamcheokuiryowon.png` | 512×105 | https://www.ksmc.or.kr/img/slogo.png |
-| 한국 | 병원 | 강원특별자치도속초의료원 | `logos/h-gangwondosokchouiryowon.jpg` | 184×72 | https://www.sokchomc.co.kr/img/logo.png |
-| 한국 | 병원 | 강원특별자치도원주의료원 | `logos/h-gangwondowonjuuiryowon.png` | 300×60 | http://www.kwmc.or.kr/images/t_logo.png?v=1.03 |
-| 한국 | 병원 | 건국대학교 충주병원 | `logos/h-geongukdaehakgyochungjubyeongwon.jpg` | 456×100 | https://www.kuh.co.kr/index.do |
-| 한국 | 병원 | 건양의료재단 김안과병원 | `logos/h-gimangwabyeongwon.png` | 185×42 | https://www.kimeye.com/theme/kimeye/img/common/img_logo.png |
-| 한국 | 병원 | 경기도의료원 수원병원 | `logos/h-gyeonggidouiryowonsuwonbyeongwon.png` | 207×54 | https://www.medical.or.kr/suwon/images/suwon_logo.png |
-| 한국 | 병원 | 경기도의료원 이천병원 | `logos/h-gyeonggidouiryowonicheonbyeongwon.jpg` | 412×108 | https://www.medical.or.kr/icheon/index.do |
-| 한국 | 병원 | 경기도의료원파주병원 | `logos/h-gyeonggidouiryowonpajubyeongwon.jpg` | 412×108 | https://www.medical.or.kr/paju/index.do |
-| 한국 | 병원 | 경기도의료원포천병원 | `logos/h-gyeonggidouiryowonpocheonbyeongwon.jpg` | 412×108 | https://www.medical.or.kr/pocheon/index.do |
-| 한국 | 병원 | 경상남도마산의료원 | `logos/h-gyeongsangnamdomasanuiryowon.jpg` | 496×126 | https://www.mmc.or.kr/ |
-| 한국 | 병원 | 경상북도김천의료원 | `logos/h-gyeongsangbukdogimcheonuiryowon.jpg` | 354×116 | https://www.gcmc.or.kr/ |
-| 한국 | 병원 | 경찰병원 | `logos/h-gukripgyeongchalbyeongwon.jpg` | 354×127 | https://www.nph.go.kr/nph/main/main.do |
-| 한국 | 병원 | 광명성애병원 | `logos/h-gwangmyeongseongaebyeongwon.png` | 487×38 | https://h.ksungae.co.kr/images/gm/logo.png |
-| 한국 | 병원 | 광주기독병원 | `logos/h-gwangjugidokbyeongwon.jpg` | 310×76 | https://www.kch.or.kr/ |
-| 한국 | 병원 | 광주보훈병원 | `logos/h-gwangjubohunbyeongwon.png` | 206×50 | https://www.bohun.or.kr/images/web/gwangju/common/logo.png |
-| 한국 | 병원 | 국군수도병원 | `logos/h-gukgunsudobyeongwon.png` | 194×56 | https://afmd.mnd.go.kr/sites/afmd/images/logo.png |
-| 한국 | 병원 | 국립공주병원 | `logos/h-gukripgongjubyeongwon.png` | 175×59 | https://www.knmh.go.kr:443/main/img/layout/logo.png |
-| 한국 | 병원 | 국립교통재활병원 | `logos/h-gukripgyotongjaehwalbyeongwon.png` | 282×30 | http://www.ntrh.or.kr/images/common/footlogo.png |
-| 한국 | 병원 | 국립나주병원 | `logos/h-gukripnajubyeongwon.png` | 148×55 | https://www.najumh.go.kr:443/static/image/header/nj.png |
-| 한국 | 병원 | 국립법무병원 | `logos/h-gukripbeopmubyeongwon.png` | 145×54 | https://www.moj.go.kr/sites/moj/images/logo_main_2.png |
-| 한국 | 병원 | 국립부곡병원 | `logos/h-gukripbugokbyeongwon.jpg` | 356×116 | https://www.bgnmh.go.kr/ |
-| 한국 | 병원 | 국립암센터 | `logos/h-gukripamsenteo.png` | 332×110 | https://www.ncc.re.kr/images/main/intro_logo_2026.png |
-| 한국 | 병원 | 국립암센터연구소 | `logos/h-gukripamsenteoyeonguso.png` | 332×110 | https://www.ncc.re.kr/images/main/intro_logo_2026.png |
-| 한국 | 병원 | 국립재활원 | `logos/h-gukripjaehwalbyeongwon.png` | 132×55 | https://www.nrc.go.kr:443/static/nrc/image/header/nrc.png |
-| 한국 | 병원 | 국립정신건강센터 | `logos/h-gukripjeongsingeongangsenteo.jpg` | 420×103 | https://www.ncmh.go.kr/ncmh/main.do |
-| 한국 | 병원 | 국립춘천병원 | `logos/h-gukripchuncheonbyeongwon.jpg` | 360×116 | https://www.cnmh.go.kr/ |
-| 한국 | 병원 | 국민건강보험공단일산병원 | `logos/h-gukmingeongangboheomgongdanilsanbyeongwon.png` | 139×67 | https://www.nhimc.or.kr/common/front/kor/images/comm/logo_hd.png |
-| 한국 | 병원 | 근로복지공단 대전병원 | `logos/h-geunrobokjigongdandaejeonbyeongwon.jpg` | 494×66 | https://www.comwel.or.kr/daejeon/index.jsp |
-| 한국 | 병원 | 근로복지공단 태백병원 | `logos/h-geunrobokjigongdantaebaekbyeongwon.jpg` | 496×68 | https://www.comwel.or.kr/taebaek/index.jsp |
-| 한국 | 병원 | 녹색병원 | `logos/h-noksaekbyeongwon.png` | 131×83 | https://www.greenhospital.co.kr/images/main/head_logo_pc.png |
-| 한국 | 병원 | 누네안과병원 | `logos/h-nuneangwadaegu.png` | 213×42 | https://vision.noon.co.kr/src/img/logo_c.png |
-| 한국 | 병원 | 대구의료원 | `logos/h-daeguuiryowon.jpg` | 310×78 | https://www.daegumc.co.kr/main/main.do |
-| 한국 | 병원 | 대구파티마병원 | `logos/h-daegupatimabyeongwon.jpg` | 270×47 | https://www.fatima.or.kr/data/builder/logo_3.jpg |
-| 한국 | 병원 | 대동병원 | `logos/h-daedongbyeongwon.png` | 212×69 | https://www.ddh.co.kr/images/common/top_logo.png |
-| 한국 | 병원 | 대아의료재단한도병원 | `logos/h-handobyeongwon.png` | 216×48 | https://www.handoh.com/images/inc/logo_new.png |
-| 한국 | 병원 | 대자인병원 | `logos/h-daejainbyeongwon.png` | 450×122 | https://www.designhospital.co.kr/images/common/header-logo-on.png |
-| 한국 | 병원 | 대전보훈병원 | `logos/h-daejeonbohunbyeongwon.png` | 205×50 | https://www.bohun.or.kr/images/web/daejeon/common/logo.png |
-| 한국 | 병원 | 대전한국병원 | `logos/h-daejeonhangukbyeongwon.png` | 265×44 | https://www.djh.kr/resources/img/site/header_logo.png |
-| 한국 | 병원 | 대진의료재단 분당제생병원 | `logos/h-daejinuiryojaedanbundangjesaengbyeongwon.png` | 219×24 | https://www.dmc.or.kr/common/front/kor/images/common/logo_top.png |
-| 한국 | 병원 | 동남권원자력의학원 | `logos/h-dongnamgwonwonjaryeokuihakwon.jpg` | 512×100 | https://www.dirams.re.kr/kor/main.do |
-| 한국 | 병원 | 부민병원 | `logos/h-buminbyeongwonseoul.jpg` | 375×72 | https://www.bumin.co.kr/seoul/ |
-| 한국 | 병원 | 부산광역시의료원 | `logos/h-busangwangyeoksiuiryowon.png` | 155×33 | https://www.busanmc.or.kr/_Template/Layout/busanmc/_Img/logo.png |
-| 한국 | 병원 | 부산성모안과병원 | `logos/h-busanseongmoangwabyeongwon.png` | 300×30 | http://sungmo.co.kr/public/img/index_logo.png |
-| 한국 | 병원 | 부천세종병원 | `logos/h-bucheonsejongbyeongwon.jpg` | 394×143 | http://www.sejongh.co.kr/site.png |
-| 한국 | 병원 | 부평세림병원 | `logos/h-bupyeongserimbyeongwon.jpg` | 324×97 | https://www.iserim.co.kr/inc/css/favicon_400x210.png |
-| 한국 | 병원 | 비에이치에스한서병원 | `logos/h-bhshanseobyeongwon.jpg` | 236×48 | http://www.hanseohospital.or.kr/images/main_logo_01.gif |
-| 한국 | 병원 | 빛고을전남대학교병원 | `logos/h-bitgoeuljeonnamdaehakgyobyeongwon.jpg` | 512×71 | 로고 폴더 0: 빛고을전남대학교병원.jpg |
-| 한국 | 병원 | 산업안전보건연구원 | `logos/h-saneopanjeonbogeonyeonguwon.png` | 512×170 | https://kosha.or.kr/images/common/logo2.png |
-| 한국 | 병원 | 삼육서울병원 | `logos/h-samyukseoulbyeongwon.jpg` | 472×112 | https://www.symcs.co.kr/ |
-| 한국 | 병원 | 서울적십자병원 | `logos/h-seouljeoksipjabyeongwon.jpg` | 400×97 | https://www.rch.or.kr/web/rchseoul/main/ |
-| 한국 | 병원 | 서울특별시 동부병원 | `logos/h-seoulteukbyeolsidongbubyeongwon.jpg` | 254×76 | https://www.dbhosp.go.kr/ |
-| 한국 | 병원 | 서울특별시서남병원 | `logos/h-seoulteukbyeolsiseonambyeongwon.jpg` | 236×76 | https://www.seoulsnh.or.kr/ |
-| 한국 | 병원 | 서울특별시서북병원 | `logos/h-seoulteukbyeolsiseobukbyeongwon.jpg` | 220×74 | https://sbhosp.seoul.go.kr/ |
-| 한국 | 병원 | 서울특별시서울의료원 | `logos/h-seoulteukbyeolsiseouluiryowon.jpg` | 273×88 | https://www.seoulmc.or.kr/site/kr/index.jsp |
-| 한국 | 병원 | 서울특별시은평병원 | `logos/h-seoulteukbyeolsieunpyeongbyeongwon.png` | 120×39 | https://ephosp.seoul.go.kr/wp-content/themes/ephosp/images/common/footer_logo_new.png |
-| 한국 | 병원 | 성가롤로병원 | `logos/h-seonggarolrobyeongwon.png` | 248×51 | https://www.stcarollo.or.kr/img/layout/logo.png |
-| 한국 | 병원 | 성남시의료원 | `logos/h-seongnamsiuiryowon.jpg` | 392×103 | https://www.scmc.kr/ |
-| 한국 | 병원 | 성애의료재단 성애병원 | `logos/h-seongaebyeongwon.png` | 449×38 | https://www.sungae.co.kr/images/intro/logo.png |
-| 한국 | 병원 | 세종충남대학교병원 | `logos/h-sejongchungnamdaehakgyobyeongwon.jpg` | 512×105 | 로고 폴더 0: 세종충남대학교병원.jpg |
-| 한국 | 병원 | 실로암안과병원 | `logos/h-silroamangwabyeongwon.png` | 260×48 | https://siloam.co.kr/wp/wp-content/uploads/2022/06/logo_n.png |
-| 한국 | 병원 | 아산충무병원 | `logos/h-asanchungmubyeongwon.png` | 512×64 | https://www.asancm.co.kr/static/common/images/logo.6b9318b55184.png |
-| 한국 | 병원 | 안동성소병원 | `logos/h-andongseongsobyeongwon.jpg` | 186×58 | https://www.sungso.com/main_images/logo2.gif |
+| 한국 | 병원 | 강남병원 | `logos/kangnam-general-hospital.png` | 490×127 | https://www.knmc.or.kr/imgs/comm/logo.png?ver=6ae3e32f28ba9 |
+| 한국 | 병원 | 강릉아산병원 | `logos/gangneung-asan-hospital.png` | 170×49 | https://www.gnah.co.kr/attach/IMAGE/TopDesignMgr/LogoImgUpload/2020/8/kUi2WpIG8c7jcOn9.PNG |
+| 한국 | 병원 | 강원특별자치도삼척의료원 | `logos/gangwon-state-samcheok-medical-center.png` | 512×105 | https://www.ksmc.or.kr/img/slogo.png |
+| 한국 | 병원 | 강원특별자치도속초의료원 | `logos/gangwon-state-sokcho-medical-center.jpg` | 184×72 | https://www.sokchomc.co.kr/img/logo.png |
+| 한국 | 병원 | 강원특별자치도원주의료원 | `logos/gangwon-state-wonju-medical-center.png` | 300×60 | http://www.kwmc.or.kr/images/t_logo.png?v=1.03 |
+| 한국 | 병원 | 건국대학교 충주병원 | `logos/konkuk-university-chungju-hospital.jpg` | 456×100 | https://www.kuh.co.kr/index.do |
+| 한국 | 병원 | 건양의료재단 김안과병원 | `logos/kims-eye-hospital.png` | 185×42 | https://www.kimeye.com/theme/kimeye/img/common/img_logo.png |
+| 한국 | 병원 | 경상남도마산의료원 | `logos/masan-medical-center.jpg` | 496×126 | https://www.mmc.or.kr/ |
+| 한국 | 병원 | 경상북도김천의료원 | `logos/gimcheon-medical-center.jpg` | 354×116 | https://www.gcmc.or.kr/ |
+| 한국 | 병원 | 광명성애병원 | `logos/gwangmyeong-sungae-hospital.png` | 487×38 | https://h.ksungae.co.kr/images/gm/logo.png |
+| 한국 | 병원 | 국군수도병원 | `logos/armed-forces-capital-hospital.png` | 194×56 | https://afmd.mnd.go.kr/sites/afmd/images/logo.png |
+| 한국 | 병원 | 국립교통재활병원 | `logos/national-traffic-injury-rehabilitation-hospital.png` | 282×30 | http://www.ntrh.or.kr/images/common/footlogo.png |
+| 한국 | 병원 | 국립암센터연구소 | `logos/national-cancer-center-research-institute.png` | 332×110 | https://www.ncc.re.kr/images/main/intro_logo_2026.png |
+| 한국 | 병원 | 근로복지공단 대전병원 | `logos/kcomwel-daejeon-hospital.jpg` | 494×66 | https://www.comwel.or.kr/daejeon/index.jsp |
+| 한국 | 병원 | 근로복지공단 태백병원 | `logos/kcomwel-taebaek-hospital.jpg` | 496×68 | https://www.comwel.or.kr/taebaek/index.jsp |
+| 한국 | 병원 | 녹색병원 | `logos/green-hospital.png` | 131×83 | https://www.greenhospital.co.kr/images/main/head_logo_pc.png |
+| 한국 | 병원 | 누네안과병원 | `logos/nune-eye-hospital-daegu.png` | 213×42 | https://vision.noon.co.kr/src/img/logo_c.png |
+| 한국 | 병원 | 대아의료재단한도병원 | `logos/handoh-hospital.png` | 216×48 | https://www.handoh.com/images/inc/logo_new.png |
+| 한국 | 병원 | 대자인병원 | `logos/design-hospital.png` | 450×122 | https://www.designhospital.co.kr/images/common/header-logo-on.png |
+| 한국 | 병원 | 대전한국병원 | `logos/daejeon-hankook-hospital.png` | 265×44 | https://www.djh.kr/resources/img/site/header_logo.png |
+| 한국 | 병원 | 부민병원 | `logos/bumin-hospital-seoul.jpg` | 375×72 | https://www.bumin.co.kr/seoul/ |
+| 한국 | 병원 | 부산광역시의료원 | `logos/busan-medical-center.png` | 155×33 | https://www.busanmc.or.kr/_Template/Layout/busanmc/_Img/logo.png |
+| 한국 | 병원 | 부산성모안과병원 | `logos/sungmo-eye-hospital.png` | 300×30 | http://sungmo.co.kr/public/img/index_logo.png |
+| 한국 | 병원 | 부평세림병원 | `logos/bupyeong-serim-hospital.jpg` | 324×97 | https://www.iserim.co.kr/inc/css/favicon_400x210.png |
+| 한국 | 병원 | 비에이치에스한서병원 | `logos/bhs-hanseo-hospital.jpg` | 236×48 | http://www.hanseohospital.or.kr/images/main_logo_01.gif |
+| 한국 | 병원 | 서울특별시 동부병원 | `logos/seoul-metropolitan-city-dongbu-hospital.jpg` | 254×76 | https://www.dbhosp.go.kr/ |
+| 한국 | 병원 | 서울특별시서북병원 | `logos/seoul-metropolitan-city-seobuk-hospital.jpg` | 220×74 | https://sbhosp.seoul.go.kr/ |
+| 한국 | 병원 | 서울특별시은평병원 | `logos/seoul-metropolitan-city-eunpyeong-hospital.png` | 120×39 | https://ephosp.seoul.go.kr/wp-content/themes/ephosp/images/common/footer_logo_new.png |
+| 한국 | 병원 | 성애의료재단 성애병원 | `logos/sungae-hospital.png` | 449×38 | https://www.sungae.co.kr/images/intro/logo.png |
+| 한국 | 병원 | 실로암안과병원 | `logos/siloam-eye-hospital.png` | 260×48 | https://siloam.co.kr/wp/wp-content/uploads/2022/06/logo_n.png |
 | 한국 | 병원 | 여수전남병원 | `logos/h-yeosujeonnambyeongwon.png` | 512×67 | https://www.yscnhosp.com/img/ych/logo/logo_pc.png |
 | 한국 | 병원 | 여천전남병원 | `logos/h-yeocheonjeonnambyeongwon.jpg` | 149×48 | http://www.yccnhosp.com/images/main_logo_01.gif |
-| 한국 | 병원 | 영도병원 | `logos/h-yeongdobyeongwon.jpg` | 180×45 | https://www.ydh.co.kr/images/common/logo.jpg |
 | 한국 | 병원 | 오산한국병원 | `logos/h-osanhangukbyeongwon.png` | 197×44 | http://www.oshankook.net/images/main/logo.png |
-| 한국 | 병원 | 용인정신병원 | `logos/h-yonginjeongsinbyeongwon.png` | 512×489 | https://www.yonginmh.co.kr/files/attach/images/167/7b7cadf68827554e0dc692e9590b2ef0.png |
-| 한국 | 병원 | 원광대학교 산본병원 | `logos/h-wongwangdaehakgyouigwadaehaksanbonbyeongwon.png` | 261×54 | https://www.wmcsb.co.kr/theme/sanbon_t/img/logo_2.png |
+| 한국 | 병원 | 용인정신병원 | `logos/yongin-mental-hospital.png` | 512×489 | https://www.yonginmh.co.kr/files/attach/images/167/7b7cadf68827554e0dc692e9590b2ef0.png |
+| 한국 | 병원 | 원광대학교 산본병원 | `logos/wonkwang-university-sanbon-hospital.png` | 261×54 | https://www.wmcsb.co.kr/theme/sanbon_t/img/logo_2.png |
 | 한국 | 병원 | 의료법인 계요의료재단 계요병원 | `logos/h-gyeyouiryojaedangyeyobyeongwon.jpg` | 512×103 | https://www.keyo.co.kr/ |
-| 한국 | 병원 | 의료법인 녹산의료재단동수원병원 | `logos/h-noksanuiryojaedandongsuwonbyeongwon.jpg` | 512×146 | https://www.dswhosp.co.kr/common/img/layout/logo_color.png |
-| 한국 | 병원 | 의료법인 대우의료재단대우병원 | `logos/h-daeuuiryojaedandaeubyeongwon.png` | 512×116 | http://www.dwho.or.kr/eyoom/theme/company_h4/image/dwho_nlogo.png |
-| 한국 | 병원 | 의료법인 동강의료재단 동강병원 | `logos/h-donggangbyeongwon.png` | 153×33 | https://www.dkmc.or.kr/images/common/logo_head.png |
-| 한국 | 병원 | 의료법인 명지의료재단 명지병원 | `logos/h-jecheonmyeongjibyeongwon.png` | 207×60 | http://www.jcmj.co.kr/web/theme/d_nanum/html/image/top_logo.png |
-| 한국 | 병원 | 의료법인 세경의료재단 새빛안과병원 | `logos/h-saebitangwabyeongwon.jpg` | 203×50 | https://www.saeviteye.com/img/comm/on_logo.png |
-| 한국 | 병원 | 의료법인 영서의료재단 천안충무병원 | `logos/h-yeongseouiryojaedancheonanchungmubyeongwon.png` | 318×58 | http://m.cmhos.co.kr/img/logo.png |
-| 한국 | 병원 | 의료법인 영제 의료재단 엔케이세종병원 | `logos/h-sejongbyeongwon.jpg` | 240×60 | https://www.nksjhsp.co.kr/img/logo.png |
-| 한국 | 병원 | 의료법인 영훈의료재단 대전선병원 | `logos/h-yeonghunuiryojaedandaejeonseonbyeongwon.jpg` | 512×112 | https://www.sunhospital.com/main.html |
-| 한국 | 병원 | 의료법인 온병원그룹의료재단 온병원 | `logos/h-ongeurupuiryojaedanonbyeongwon.png` | 512×139 | https://onhospital.org/files/attach/xeicon/1039/default_image.png?t=1773981956 |
-| 한국 | 병원 | 의료법인 은성의료재단 좋은강안병원 | `logos/h-joteunganganbyeongwon.jpg` | 490×108 | http://gang-an.or.kr/ |
-| 한국 | 병원 | 의료법인 은성의료재단 좋은삼선병원 | `logos/h-joteunsamseonbyeongwon.jpg` | 203×51 | https://www.samsun.or.kr/samsun/images/layout/logo.png |
-| 한국 | 병원 | 의료법인 인당의료재단 부민병원 | `logos/h-buminbyeongwon.png` | 178×26 | http://www.bumin.co.kr/common/front/busan/images/logo/logo_busan.png |
-| 한국 | 병원 | 의료법인 인당의료재단 해운대부민병원 | `logos/h-haeundaebuminbyeongwon.jpg` | 404×52 | https://www.bumin.co.kr/haeundae/ |
-| 한국 | 병원 | 의료법인 인천사랑병원 | `logos/h-incheonsarangbyeongwon.jpg` | 194×36 | http://www.saranghospital.com/aboutstyle/images/main/logo_01.gif |
-| 한국 | 병원 | 의료법인 인화재단 한국병원 | `logos/h-inhwajaedanhangukbyeongwon.png` | 232×59 | http://www.hanhsp.co.kr/images/logo.gif |
+| 한국 | 병원 | 의료법인 대우의료재단대우병원 | `logos/daewoo-general-hospital.png` | 512×116 | http://www.dwho.or.kr/eyoom/theme/company_h4/image/dwho_nlogo.png |
+| 한국 | 병원 | 의료법인 세경의료재단 새빛안과병원 | `logos/saevit-eye-center.jpg` | 203×50 | https://www.saeviteye.com/img/comm/on_logo.png |
+| 한국 | 병원 | 의료법인 영서의료재단 천안충무병원 | `logos/cheonan-chungmu-hospital.png` | 318×58 | http://m.cmhos.co.kr/img/logo.png |
+| 한국 | 병원 | 의료법인 영제 의료재단 엔케이세종병원 | `logos/nk-sejong-hospital.jpg` | 240×60 | https://www.nksjhsp.co.kr/img/logo.png |
+| 한국 | 병원 | 의료법인 온병원그룹의료재단 온병원 | `logos/on-hospital.png` | 512×139 | https://onhospital.org/files/attach/xeicon/1039/default_image.png?t=1773981956 |
+| 한국 | 병원 | 의료법인 인당의료재단 부민병원 | `logos/bumin-hospital-busan.png` | 178×26 | http://www.bumin.co.kr/common/front/busan/images/logo/logo_busan.png |
+| 한국 | 병원 | 의료법인 인당의료재단 해운대부민병원 | `logos/bumin-hospital-haeundae.jpg` | 404×52 | https://www.bumin.co.kr/haeundae/ |
+| 한국 | 병원 | 의료법인 인천사랑병원 | `logos/incheon-sarang-hospital.jpg` | 194×36 | http://www.saranghospital.com/aboutstyle/images/main/logo_01.gif |
+| 한국 | 병원 | 의료법인 인화재단 한국병원 | `logos/cheongju-hankook-general-hospital.png` | 232×59 | http://www.hanhsp.co.kr/images/logo.gif |
 | 한국 | 병원 | 의료법인 자산의료재단 제천서울병원 | `logos/h-jecheonseoulbyeongwon.png` | 235×68 | http://www.seoulhp.co.kr/img/logo_m.png |
-| 한국 | 병원 | 의료법인 정산의료재단 효성병원 | `logos/h-jeongsanjaedanhyoseongbyeongwon.png` | 287×74 | http://106.248.126.61/hyosung/img/demos/medical/logo.png |
+| 한국 | 병원 | 의료법인 정산의료재단 효성병원 | `logos/hyosung-hospital.png` | 287×74 | http://106.248.126.61/hyosung/img/demos/medical/logo.png |
 | 한국 | 병원 | 의료법인 중앙의료재단 중앙병원 | `logos/h-junganguiryojaedanjungangbyeongwon.png` | 191×60 | https://www.jeju-jungangh.com/kor/_wpcomm/HomeType/basic/image/main/logo_on.png |
-| 한국 | 병원 | 의료법인 토마스의료재단 윌스기념병원 | `logos/h-wilseuginyeombyeongwon.jpg` | 297×59 | https://allspine.com/common/logo/16166533772544.gif |
-| 한국 | 병원 | 의료법인 혜인의료재단 한국병원 | `logos/h-hyeinuiryojaedanhangukbyeongwon.jpg` | 385×116 | http://www.hankookhospital.co.kr/ |
-| 한국 | 병원 | 의료법인루가의료재단 나은병원 | `logos/h-rugauiryojaedannaeunbyeongwon.png` | 190×54 | https://www.luga.co.kr/wp-content/uploads/2014/09/logo.png |
-| 한국 | 병원 | 의료법인명지의료재단명지병원 | `logos/h-myeongjibyeongwon.png` | 207×60 | http://www.jcmj.co.kr/web/theme/d_nanum/html/image/top_logo.png |
+| 한국 | 병원 | 의료법인 토마스의료재단 윌스기념병원 | `logos/wiltse-memorial-hospital.jpg` | 297×59 | https://allspine.com/common/logo/16166533772544.gif |
+| 한국 | 병원 | 의료법인 혜인의료재단 한국병원 | `logos/hankook-general-hospital.jpg` | 385×116 | http://www.hankookhospital.co.kr/ |
 | 한국 | 병원 | 의료법인안동병원 | `logos/h-andongbyeongwon.png` | 116×50 | https://www.andonghospital.co.kr:443/common/front/kor/images/layout/logo_hd.png |
-| 한국 | 병원 | 의료법인영훈의료재단 유성선병원 | `logos/h-yeonghunuiryojaedanyuseongseonbyeongwon.png` | 274×47 | http://yuseongsunhospital.com/img/common/logo_yu.png |
-| 한국 | 병원 | 의료법인우리의료재단김포우리병원 | `logos/h-gimpouribyeongwon.png` | 227×44 | https://www.gwhospital.co.kr/images/common/f_logo.png |
-| 한국 | 병원 | 의료법인정화의료재단 봉생기념병원 | `logos/h-gimwonmukginyeombongsaengbyeongwon.png` | 226×42 | http://www.bsmh.or.kr/page/img/common/logo@2x.png |
-| 한국 | 병원 | 의료법인한길의료재단한길안과병원 | `logos/h-hanhangilangwabyeongwon.png` | 224×43 | https://hangileye.co.kr/img/common/hangileye.png |
-| 한국 | 병원 | 의료법인한마음의료재단하나병원 | `logos/h-cheongjuhanabyeongwon.jpg` | 440×144 | https://www.cjhana.co.kr/main/index.php |
-| 한국 | 병원 | 의료법인한성재단포항세명기독병원 | `logos/h-pohangsemyeonggidokbyeongwon.png` | 217×47 | https://www.phgidok.com/Ivyimages/site/open_content/main/logo.png |
-| 한국 | 병원 | 의료법인한전의료재단 한일병원 | `logos/h-hanjeonuiryojaedanhanilbyeongwon.jpg` | 334×101 | http://www.kepcomedi.co.kr/portal/index.do;jsessionid=bTtxQfPvRUQX5qW7lYXlLaZ1W9BhMPLTboscVahZhkrErVrATzbL4d1x8ecLFfCQ.hpwebr01_servlet_hompg |
-| 한국 | 병원 | 인천광역시의료원 | `logos/h-incheongwangyeoksiuiryowon.png` | 222×55 | https://www.icmc.or.kr/images/common/head_logo2.png |
-| 한국 | 병원 | 인천세종병원 | `logos/h-incheonsejongbyeongwon.jpg` | 350×86 | https://incheon.sejongh.co.kr/ |
-| 한국 | 병원 | 재단법인 아산사회복지재단 정읍아산병원 | `logos/h-jeongeupasanbyeongwon.jpg` | 297×90 | http://www.jeh.or.kr/ |
-| 한국 | 병원 | 재단법인예수병원유지재단예수병원 | `logos/h-yesubyeongwon.png` | 176×59 | http://www.jesushospital.com/assets/images/kor/common/header-logo-2022(2).png |
-| 한국 | 병원 | 전북특별자치도 군산의료원 | `logos/h-jeonrabukdogunsanuiryowon.jpg` | 512×109 | https://www.kunmed.or.kr/data/img_logo.png |
+| 한국 | 병원 | 의료법인영경의료재단전주병원 | `logos/h-yeonggyeonguiryojaedanjeonjubyeongwon.png` | 133×40 | https://www.jjhospital.co.kr/img_up/shop_pds/jjhospital/farm/main_logo1779928700.png |
+| 한국 | 병원 | 의료법인한길의료재단한길안과병원 | `logos/hangil-eye-hospital.png` | 224×43 | https://hangileye.co.kr/img/common/hangileye.png |
+| 한국 | 병원 | 의료법인한마음의료재단 여수제일병원 | `logos/yeosu-jeil-hospital.png` | 512×104 | 로고 폴더 namu: yeosu-jeil-hospital/logo.png |
+| 한국 | 병원 | 의료법인한성재단포항세명기독병원 | `logos/pohang-sm-christianity-hospital.png` | 217×47 | https://www.phgidok.com/Ivyimages/site/open_content/main/logo.png |
+| 한국 | 병원 | 의료법인한전의료재단 한일병원 | `logos/hanil-general-hospital.jpg` | 334×101 | http://www.kepcomedi.co.kr/portal/index.do;jsessionid=bTtxQfPvRUQX5qW7lYXlLaZ1W9BhMPLTboscVahZhkrErVrATzbL4d1x8ecLFfCQ.hpwebr01_servlet_hompg |
+| 한국 | 병원 | 재단법인 아산사회복지재단 정읍아산병원 | `logos/jeongeup-asan-hospital.jpg` | 297×90 | http://www.jeh.or.kr/ |
+| 한국 | 병원 | 전북특별자치도 군산의료원 | `logos/gunsan-medical-center.jpg` | 512×109 | https://www.kunmed.or.kr/data/img_logo.png |
 | 한국 | 병원 | 전북특별자치도마음사랑병원 | `logos/h-jeonrabukdomaeumsarangbyeongwon.png` | 500×86 | http://www.maeumsarang.co.kr/layouts/bluebDesign/_var/home/logo_home.png |
-| 한국 | 병원 | 제주특별자치도 서귀포의료원 | `logos/h-jejuteukbyeoljachidoseogwipouiryowon.jpg` | 272×51 | https://www.jjsmc.or.kr/res/images/copy/ci.png |
-| 한국 | 병원 | 제주한라병원 | `logos/h-jejuhanrabyeongwon.png` | 204×58 | https://www.hallahosp.co.kr/images/top/logo.png |
-| 한국 | 병원 | 좋은문화병원 | `logos/h-joteunmunhwabyeongwon.png` | 366×65 | https://www.moonhwa.or.kr/icons/logo-default.png |
-| 한국 | 병원 | 창원경상국립대학교병원 | `logos/h-changwongyeongsanggukripdaehakgyobyeongwon.png` | 315×73 | https://www.gnuch.co.kr/gnuh/images/layout/logo.png |
-| 한국 | 병원 | 창원파티마병원 | `logos/h-changwonpatimabyeongwon.png` | 282×40 | data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARoAAAAoCAYAAAAhdjWoAAAACXBIWXMAAAsTAAALEwEAmpwYAAAViElEQVR4nO2de9hUVbnAf8CniBpgtbwkeb8kR5JMMzuZeKnMTE3H1uCI7hE1yi6evIB2Uksrj4pxKs1KmUU2OrsmM0lF7ZAJJ8tLkeUF9RgIGrbBQEVU4OP88a5h9tqXmb3n+z7Bmt/zzAN77bXX2vPN3u9+13vbgxhISvVhwL8BY+y/O9jP1sBWwMjIEb3AstDnGeAJ4F |
-| 한국 | 병원 | 창원한마음병원 | `logos/h-changwonhanmaeumbyeongwon.png` | 466×108 | https://www.hanheart.co.kr/img/public_health/hanmaeum_logo.png |
-| 한국 | 병원 | 청주성모병원 | `logos/h-cheongjuseongmobyeongwon.png` | 192×33 | https://www.ccmc.or.kr/img/main/logo.png |
+| 한국 | 병원 | 제주특별자치도 서귀포의료원 | `logos/seogwipo-medical-center.jpg` | 272×51 | https://www.jjsmc.or.kr/res/images/copy/ci.png |
+| 한국 | 병원 | 창원파티마병원 | `logos/changwon-fatima-hospital.png` | 282×40 | https://www.fatimahosp.co.kr/ (페이지에 박힌 그림) |
+| 한국 | 병원 | 청주성모병원 | `logos/cheongju-st-marys-hospital.png` | 192×33 | https://www.ccmc.or.kr/img/main/logo.png |
 | 한국 | 병원 | 추병원 | `logos/h-chubyeongwon.jpg` | 198×48 | https://www.choomc.com/new_images/main_img/logo.jpg |
-| 한국 | 병원 | 충청남도 공주의료원 | `logos/h-chungcheongnamdogongjuuiryowon.jpg` | 512×99 | https://gjmc.or.kr/gongjuImg/logo_color.jpg |
-| 한국 | 병원 | 충청남도 서산의료원 | `logos/h-chungcheongnamdoseosanuiryowon.png` | 225×39 | http://www.seosanmc.or.kr/assets/images/logo.png |
-| 한국 | 병원 | 충청남도 홍성의료원 | `logos/h-chungcheongnamdohongseonguiryowon.png` | 209×63 | http://www.hsmc.or.kr/assets/images/logo.png |
-| 한국 | 병원 | 충청북도 청주의료원 | `logos/h-chungcheongbukdocheongjuuiryowon.jpg` | 488×188 | https://www.cjmc.or.kr/intro.php |
-| 한국 | 병원 | 포항성모병원 | `logos/h-pohangseongmobyeongwon.jpg` | 270×95 | https://www.pohangsmh.co.kr/ |
-| 한국 | 병원 | 학교법인)동의병원 | `logos/h-donguibyeongwon.png` | 198×48 | https://www.demc.kr/images/intro/ci.png |
-| 한국 | 병원 | 한국보훈복지의료공단 대구보훈병원 | `logos/h-daegubohunbyeongwon.png` | 204×50 | https://www.bohun.or.kr/images/web/daegu/common/logo.png |
-| 한국 | 병원 | 한국보훈복지의료공단 부산보훈병원 | `logos/h-busanbohunbyeongwon.png` | 209×50 | https://www.bohun.or.kr/images/web/busan/common/logo.png |
-| 한국 | 병원 | 한국보훈복지의료공단 중앙보훈병원 | `logos/h-jungangbohunbyeongwon.png` | 204×50 | https://www.bohun.or.kr/images/web/seoul/common/logo.png |
-| 한국 | 병원 | 한국원자력의학원원자력병원 | `logos/h-wonjaryeokbyeongwon.png` | 152×48 | http://www.kcch.re.kr/common/front/kor/images/comm/logo_hd.png |
-| 한국 | 병원 | 한림병원 | `logos/h-inseonguiryojaedanincheonhanrimbyeongwon.jpg` | 500×106 | http://www.hallym.net/ |
+| 한국 | 병원 | 충청남도 공주의료원 | `logos/chungcheongnam-do-gongju-medical-center.jpg` | 512×99 | https://gjmc.or.kr/gongjuImg/logo_color.jpg |
+| 한국 | 병원 | 충청남도 서산의료원 | `logos/chungcheongnam-do-seosan-medical-center.png` | 225×39 | http://www.seosanmc.or.kr/assets/images/logo.png |
+| 한국 | 병원 | 충청남도 홍성의료원 | `logos/chungcheongnam-do-hongseong-medical-center.png` | 209×63 | http://www.hsmc.or.kr/assets/images/logo.png |
+| 한국 | 병원 | 충청북도 청주의료원 | `logos/cheongju-medical-center.jpg` | 488×188 | https://www.cjmc.or.kr/intro.php |
+| 한국 | 병원 | 학교법인)동의병원 | `logos/dong-eui-medical-center.png` | 198×48 | https://www.demc.kr/images/intro/ci.png |
+| 한국 | 병원 | 한국보훈복지의료공단 대구보훈병원 | `logos/vhs-daegu-hospital.png` | 204×50 | https://www.bohun.or.kr/images/web/daegu/common/logo.png |
+| 한국 | 병원 | 한국보훈복지의료공단 부산보훈병원 | `logos/vhs-busan-hospital.png` | 209×50 | https://www.bohun.or.kr/images/web/busan/common/logo.png |
 | 한국 | 병원 | 한마음병원 | `logos/h-hanmaeumjejubyeongwon.jpg` | 160×44 | http://www.hanmaeum.jeju.kr/img/top_logo.jpg |
-| 한국 | 병원 | 현대병원 | `logos/h-hyeondaebyeongwon.png` | 312×48 | https://www.hdgh.co.kr/img/common/logo_hdgh.png |
-| 한국 | 병원 | 홍익병원 | `logos/h-hongikbyeongwon.jpg` | 512×163 | http://www.hih.or.kr/images/Thumbnail.png |
-| 한국 | 병원 | 홍천아산병원 | `logos/h-hongcheonasanbyeongwon.jpg` | 280×76 | https://hch.asanfoundation.or.kr/asan/depts/hch/K/deptMain.do |
-| 한국 | 병원 | 화순전남대학교병원 | `logos/h-hwasunjeonnamdaehakgyobyeongwon.jpg` | 512×86 | 로고 폴더 0: 화순전남대학교병원.jpg |
+| 한국 | 병원 | 현대병원 | `logos/hyundae-general-hospital.png` | 312×48 | https://www.hdgh.co.kr/img/common/logo_hdgh.png |
+| 한국 | 병원 | 홍익병원 | `logos/hongik-hospital.jpg` | 512×163 | http://www.hih.or.kr/images/Thumbnail.png |
+| 한국 | 병원 | 홍천아산병원 | `logos/hongcheon-asan-hospital.jpg` | 280×76 | https://hch.asanfoundation.or.kr/asan/depts/hch/K/deptMain.do |
 | 한국 | 병원 | 효산의료재단 안양샘병원 | `logos/h-saemanyangbyeongwon.jpg` | 440×82 | https://anyang.samhospital.com/ |
-| 한국 | 병원 | 효산의료재단 지샘병원 | `logos/h-jisaembyeongwon.jpg` | 440×82 | https://gsamhospital.com/ |
-| 한국 | 치과병원 | 강동경희대학교치과병원 | `logos/h-gangdonggyeonghuidaehakgyochigwabyeongwon.png` | 359×51 | https://dent.khnmc.or.kr/resources/KR/dental/images/common/logo_top01.png |
-| 한국 | 치과병원 | 강원대학교치과병원 | `logos/h-gangwondaehakgyochigwabyeongwon.png` | 370×65 | https://www.knudh.or.kr/images/common/logo.gif |
-| 한국 | 치과병원 | 경북대학교치과병원 | `logos/h-gyeongbukdaehakgyochigwabyeongwon.png` | 227×31 | https://www.knudh.kr/img/intro/logo4.png |
-| 한국 | 치과병원 | 경희대학교치과병원 | `logos/h-gyeonghuidaehakgyochigwabyeongwon.png` | 308×51 | https://dent.khmc.or.kr/resources/KR/dental/images/common/logo_top01.png |
-| 한국 | 치과병원 | 관악서울대학교치과병원 | `logos/h-gwanakseouldaehakgyochigwabyeongwon.png` | 270×75 | https://www.snudhgw.org/static/img/gw/intro/logo.png |
-| 한국 | 치과병원 | 단국대학교 치과대학 세종치과병원 | `logos/h-dangukdaehakgyochigwadaehaksejongchigwabyeongwon.png` | 370×57 | https://sjdh.dankook.ac.kr/imgs/sejong_logo_100h.png |
-| 한국 | 치과병원 | 단국대학교 치과대학 죽전치과병원 | `logos/h-dangukdaehakgyochigwadaehakjukjeonchigwabyeongwon.png` | 419×55 | https://dkdh.dankook.ac.kr/imgs/logo_dkdh_100h.png |
-| 한국 | 치과병원 | 단국대학교치과대학치과병원 | `logos/h-dangukdaehakgyochigwadaehakchigwabyeongwon.png` | 338×40 | https://dudh.dankook.ac.kr/images/logo_top.png |
-| 한국 | 치과병원 | 부산대학교치과병원 | `logos/h-busandaehakgyochigwabyeongwon.png` | 208×36 | https://www.pnudh.co.kr/resources/pnudh/images/layout/logo.png |
-| 한국 | 치과병원 | 서울대학교치과병원 | `logos/h-seouldaehakgyochigwabyeongwon.png` | 225×60 | https://www.snudh.org/static/img/gw/intro/logo.png |
-| 한국 | 치과병원 | 연세대학교치과대학치과병원 | `logos/h-yeonsedaehakgyochigwadaehakchigwabyeongwon.png` | 458×80 | https://dental.severance.healthcare/_res/yuhs/dental/img/common/dental_logo@2x.png |
-| 한국 | 치과병원 | 원광대학교 대전치과병원 | `logos/h-wongwangdaehakgyodaejeonchigwabyeongwon.jpg` | 328×93 | http://www.wkudh.ac.kr/gnuwd2/contents/common/images/main/logo.gif |
-| 한국 | 치과병원 | 원광대학교 치과병원 | `logos/h-wongwangdaehakgyochigwabyeongwon.png` | 283×54 | http://www.wkdh.ac.kr/img/topmenu/logo.gif |
-| 한국 | 치과병원 | 원광대학교치과대학산본치과병원 | `logos/h-wongwangdaehakgyochigwadaehaksanbonchigwabyeongwon.png` | 290×45 | http://www.sbdh.co.kr/img/logo_footer.png |
-| 한국 | 치과병원 | 전남대학교치과병원 | `logos/h-jeonnamdaehakgyochigwabyeongwon.jpg` | 230×36 | https://www.cnudh.co.kr/sites/cnudh/images/common/logo.jpg |
-| 한국 | 치과병원 | 조선대학교치과병원 | `logos/h-joseondaehakgyochigwabyeongwon.png` | 210×34 | https://dent.chosun.ac.kr:1443/groups/www/images/comm/h_logo_01.png |
+| 한국 | 병원 | 효산의료재단 지샘병원 | `logos/g-sam-hospital.jpg` | 440×82 | https://gsamhospital.com/ |
+| 한국 | 치과병원 | 강동경희대학교치과병원 | `logos/kyung-hee-university-dental-hospital-at-gangdong.png` | 359×51 | https://dent.khnmc.or.kr/resources/KR/dental/images/common/logo_top01.png |
+| 한국 | 치과병원 | 강원대학교치과병원 | `logos/kangwon-national-university-dental-hospital.png` | 370×65 | https://www.knudh.or.kr/images/common/logo.gif |
+| 한국 | 치과병원 | 관악서울대학교치과병원 | `logos/gwanak-seoul-national-university-dental-hospital.png` | 270×75 | https://www.snudhgw.org/static/img/gw/intro/logo.png |
+| 한국 | 치과병원 | 단국대학교 치과대학 세종치과병원 | `logos/dankook-university-sejong-dental-hospital.png` | 370×57 | https://sjdh.dankook.ac.kr/imgs/sejong_logo_100h.png |
+| 한국 | 치과병원 | 단국대학교 치과대학 죽전치과병원 | `logos/dankook-university-jukjeon-dental-hospital.png` | 419×55 | https://dkdh.dankook.ac.kr/imgs/logo_dkdh_100h.png |
+| 한국 | 치과병원 | 단국대학교치과대학치과병원 | `logos/dankook-university-dental-hospital.png` | 338×40 | https://dudh.dankook.ac.kr/images/logo_top.png |
+| 한국 | 치과병원 | 연세대학교치과대학치과병원 | `logos/yonsei-university-dental-hospital.png` | 458×80 | https://dental.severance.healthcare/_res/yuhs/dental/img/common/dental_logo@2x.png |
+| 한국 | 치과병원 | 원광대학교 대전치과병원 | `logos/wonkwang-university-daejeon-dental-hospital.jpg` | 328×93 | http://www.wkudh.ac.kr/gnuwd2/contents/common/images/main/logo.gif |
 | 일본 | 대학 | 三重大学医学部 | `logos/jp-s-cb34b0e06e.png` | 312×70 | https://www.mie-u.ac.jp/assets/img/common/logo.png |
 | 일본 | 대학 | 久留米大学医学部 | `logos/jp-s-fd1884abf8.jpg` | 306×96 | https://www.kurume-u.ac.jp/ |
 | 일본 | 대학 | 九州大学医学部 | `logos/jp-s-1e40265473.png` | 352×94 | https://www.kyushu-u.ac.jp/img/header_common/logo_header_en.png |

@@ -103,6 +103,10 @@ class Build:
         self.school_ids: dict[str, str] = {}
         self.taken_ids: set[str] = set()
         self.warnings: list[str] = []
+        # 공개 ID 는 공식 영문 명칭으로 만든다(data/curation/english-names.json). 표의 열쇠는 한글 이름을 로마자로 옮긴
+        # 옛 ID 이고, 옛 ID 는 legacyIds 로 남겨 예전 링크(?sel=…)가 새 ID 로 이어지게 한다.
+        self.english = (read_opt(DATA, "curation", "english-names.json") or {}).get("entries", {})
+        self.legacy_of: dict[str, str] = {}
 
     def load_logos(self) -> dict[str, str]:
         """manifest 에 있고 public/logos/ 에 실제로 복사된 로고만 연결한다."""
@@ -121,6 +125,33 @@ class Build:
             if os.path.exists(os.path.join(ROOT, "public", rel)):
                 out[iid] = rel
         return out
+
+    def public_id(self, key: str) -> str:
+        """로마자 열쇠 → 공식 영문 명칭으로 만든 공개 ID. 표에 없으면 열쇠를 그대로 쓴다.
+
+        표에 없는 기관은 마지막에(병합이 끝난 뒤) 한꺼번에 경고한다. 병합으로 사라질 중간 레코드까지 경고하지 않으려는 것이다.
+        """
+        e = self.english.get(key)
+        if not e:
+            # 큐레이션 파일(dental.json 등)이 이미 영문 ID 를 쓰는 경우
+            old = next((k for k, v in self.english.items() if v["id"] == key), None)
+            if old:
+                self.legacy_of[key] = old
+                return key
+            return key
+        self.legacy_of[e["id"]] = key
+        return e["id"]
+
+    def attach_english(self, rec: dict) -> None:
+        key = self.legacy_of.get(rec["id"])
+        e = self.english.get(key) if key else None
+        if not e or not e.get("en"):  # en 이 null 이면 공식 영문 명칭을 찾지 못한 기관이다
+            return
+        rec["englishName"] = e["en"]
+        if e.get("abbr"):
+            rec["englishAbbr"] = e["abbr"]
+        if key != rec["id"]:
+            rec["legacyIds"] = [key]
 
     # ---------------------------------------------------------- 병원 레지스트리
 
@@ -143,7 +174,7 @@ class Build:
             return rec
         if not create:
             return None
-        hid = slug("h", normalize(raw_name), self.taken_ids)
+        hid = self.public_id(slug("h", normalize(raw_name), self.taken_ids))
         rec = {
             "id": hid,
             "type": "hospital",
@@ -443,7 +474,7 @@ class Build:
         return names
 
     def add_quota_hospitals(self) -> None:
-        """정원 공고(2023~2026)에 나오는 수련병원 전체를 레지스트리에 넣는다."""
+        """정원 공고(2023~2027)에 나오는 수련병원 전체를 레지스트리에 넣는다."""
         before = len(self.hospitals)
         for n in sorted(self.quota_names()):
             if n.strip().endswith(("의과대학", "의학전문대학원")):
@@ -459,7 +490,7 @@ class Build:
         taken: set[str] = set()
         for s in self.schools_raw:
             uni, kind = s["university"], s["schoolKind"]
-            sid = slug("ms", core(uni) + ("의전원" if kind == "의학전문대학원" else ""), taken)
+            sid = self.public_id(slug("ms", core(uni) + ("의전원" if kind == "의학전문대학원" else ""), taken))
             code = self.resolve_sgg(s["sido"], s["sgg"])
             coord = self.school_coord(f"{uni} 의과대학", code)
             if coord.get("precision") in ("exact", "approximate"):
@@ -550,28 +581,51 @@ class Build:
                 continue
             seen.add(key)
             out.append(rel)
+        return out
+
+    # 보완 관계 중 대학병원으로 셀 유형(병원의 universityRelations 에 들어가는 것)과 그 짧은 이름.
+    # 임상실습 협력병원·교류협력병원은 실습이나 교류 협약일 뿐이어서 대학병원으로 세지 않는다.
+    UNIV_REL_SHORT = {"부속병원": "부속", "교육협력병원": "협력", "위탁운영병원": "위탁운영"}
+
+    def apply_relation_fixes(self, relations: list[dict], schools: list[dict]) -> list[dict]:
+        """data/curation/relation-corrections.json 의 관계를 더한다.
+
+        school 이 있으면 대학 → 병원, operator 가 있으면 병원 → 병원(예: 서울대학교병원이 위탁 운영하는 병원)이다.
+        모든 병원이 만들어진 뒤(모집 자료까지 읽은 뒤)에 불러야 이름으로 찾을 수 있다.
+        """
+        seen = {(r["fromId"], r["toId"], r["relationType"]) for r in relations}
+        out = list(relations)
         by_name = {s["officialName"]: s for s in schools}
         for fix in self.relation_fixes["add"]:
-            school = by_name.get(fix["school"])
             hosp = self.hospital_for(fix["hospital"], create=False)
-            if school is None or hosp is None:
-                self.warnings.append(f"보완 관계를 적용하지 못함: {fix['school']} ↔ {fix['hospital']}")
+            if fix.get("operator"):
+                src = self.hospital_for(fix["operator"], create=False)
+                from_type, label = "hospital", fix["operator"]
+            else:
+                src = by_name.get(fix["school"])
+                from_type, label = "medicalSchool", fix["school"]
+            if src is None or hosp is None:
+                self.warnings.append(f"보완 관계를 적용하지 못함: {label} ↔ {fix['hospital']}")
                 continue
-            key = (school["id"], hosp["id"], fix["relationType"])
+            key = (src["id"], hosp["id"], fix["relationType"])
             if key in seen:
                 continue
             seen.add(key)
-            out.append(
-                {
-                    "fromId": school["id"], "fromType": "medicalSchool",
-                    "toId": hosp["id"], "toType": "hospital",
-                    "relationType": fix["relationType"], "sourceId": "src-xlsx-medical-list",
-                    "asOf": "2026-09-22", "status": fix["status"], "note": fix["note"],
-                }
-            )
-            hosp["universityRelations"].append(
-                {"schoolId": school["id"], "universityName": school["universityName"], "relationType": "부속"}
-            )
+            rel = {
+                "fromId": src["id"], "fromType": from_type,
+                "toId": hosp["id"], "toType": "hospital",
+                "relationType": fix["relationType"],
+                "sourceId": fix.get("sourceId", "src-xlsx-medical-list"),
+                "asOf": fix.get("asOf", "2026-09-22"), "status": fix["status"],
+            }
+            if fix.get("note"):
+                rel["note"] = fix["note"]
+            out.append(rel)
+            short = self.UNIV_REL_SHORT.get(fix["relationType"])
+            if from_type == "medicalSchool" and short:
+                ur = {"schoolId": src["id"], "universityName": src["universityName"], "relationType": short}
+                if ur not in hosp["universityRelations"]:
+                    hosp["universityRelations"].append(ur)
         return out
 
     def school_coord(self, query: str, sgg_code: str | None) -> dict:
@@ -838,7 +892,7 @@ class Build:
                     "note": f"치과대학 건물을 따로 찍지 않고 같은 부지의 {s['mainHospital']} 좌표(심평원)를 썼다.",
                 }
             rec = {
-                "id": s["id"], "type": "medicalSchool", "discipline": "dental",
+                "id": self.public_id(s["id"]), "type": "medicalSchool", "discipline": "dental",
                 "officialName": s["officialName"], "universityName": s["university"], "schoolKind": s["schoolKind"],
                 "aliases": sorted({s["university"], s["officialName"].replace(" ", ""), *s.get("aliases", [])}),
                 "sgg": None, "sggName": None, "subRegionId": None, "macroRegionIds": [],
@@ -856,8 +910,11 @@ class Build:
             schools.append(rec)
         for h in cfg["hospitals"]:
             hosp = hosp_of.get(h["hiraName"])
-            school = next((x for x in schools if x["id"] == h["school"]), None)
+            # dental.json 은 로마자 열쇠(ds-…)로 적혀 있고, 레코드 ID 는 영문 명칭으로 바뀌어 있다.
+            sid = self.public_id(h["school"])
+            school = next((x for x in schools if x["id"] == sid), None)
             if not hosp or not school:
+                self.warnings.append(f"치과대학–치과병원 관계를 잇지 못함: {h['school']} ↔ {h['hiraName']}")
                 continue
             relations.append({
                 "fromId": school["id"], "fromType": "medicalSchool", "toId": hosp["id"], "toType": "hospital",
@@ -911,13 +968,19 @@ class Build:
                 "같은 치과대학의 본원·분원 치과병원이다. 심평원 요양기관명에 대학명이 들어 있다.")
 
         pat = re.compile(r"^(?:의료법인|재단법인|학교법인|사회복지법인)\s*(\S+?(?:재단|학원|법인))")
-        by_found: dict[str, list[str]] = {}
+        # 의료법인은 시도마다 따로 허가받으므로, 이름이 같아도 시도가 다르면 다른 법인일 수 있다
+        # (청주 하나병원과 여수제일병원은 둘 다 '한마음의료재단'이지만 같은 법인이라는 근거가 없다).
+        # 그래서 같은 시도끼리만 묶고, 여러 시도에 병원을 둔 것이 확인된 법인만 crossRegion 에 적는다.
+        ff = cfg["foundationFromName"]
+        cross = set(ff.get("crossRegion", {}))
+        by_found: dict[tuple[str, str], list[str]] = {}
         for h in hospitals:
             m = pat.match(h["officialName"])
             if m:
-                by_found.setdefault(m.group(1), []).append(h["id"])
-        ff = cfg["foundationFromName"]
-        for found, ids in sorted(by_found.items()):
+                found = m.group(1)
+                sido = "" if found in cross else ((h.get("address") or {}).get("value") or "").split(" ")[0]
+                by_found.setdefault((found, sido), []).append(h["id"])
+        for (found, _sido), ids in sorted(by_found.items()):
             add(f"net-found-{normalize(found)}", found, "같은 법인", ids, ff["sourceId"], ff["note"])
 
         for rule in cfg["rules"]:
@@ -948,6 +1011,7 @@ class Build:
         self.pick_official_name()
         self.attach_location()
         units, recruitment = self.build_recruitment()
+        relations = self.apply_relation_fixes(relations, schools)
 
         unique: dict[str, dict] = {}
         for rec in self.hospitals.values():
@@ -1004,6 +1068,14 @@ class Build:
                     "note": h["bedDetail"]["note"],
                 }
                 h["beds"] = [primary] + [b for b in h["beds"] if b["value"] != primary["value"]]
+        for x in [*hospitals, *schools]:
+            self.attach_english(x)
+            if x["id"] not in self.legacy_of and x["id"] not in self.english:
+                self.warnings.append(f"영문 명칭 표(english-names.json)에 없는 기관: {x['id']} {x['officialName']}")
+        ids = [x["id"] for x in [*hospitals, *schools]]
+        dup = {i for i in ids if ids.count(i) > 1}
+        if dup:
+            raise SystemExit(f"공개 ID 가 겹친다: {sorted(dup)}")
         for s in schools:
             s["logo"] = self.logos.get(s["id"])
             if s["id"] in self.logo_dark and s["logo"]:

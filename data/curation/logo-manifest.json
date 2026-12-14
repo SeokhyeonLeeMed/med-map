@@ -4,7 +4,7 @@
  "_sourceDirs": "sourceDir 는 MEDMAP_LOGO_DIRS(또는 기본 로고 폴더) 목록의 순번이다. 개인 PC 의 절대 경로는 남기지 않는다.",
  "_sourceDirCount": 2,
  "entries": {
-  "h-gatolrikgwandongdaehakgyogukjeseongmobyeongwon": {
+  "catholic-kwandong-university-international-st-marys-hospital": {
    "institution": "가톨릭관동대학교 국제성모병원",
    "sourceDir": 0,
    "fileName": "가톨릭관동대학교국제성모병원.svg",
@@ -12,7 +12,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gatolrikdaehakgyoseongbinsenteubyeongwon": {
+  "the-catholic-university-of-korea-st-vincents-hospital": {
    "institution": "가톨릭대학교 성빈센트병원",
    "sourceDir": 0,
    "fileName": "가톨릭대학교성빈센트병원.svg",
@@ -20,7 +20,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gatolrikdaehakgyoyeouidoseongmobyeongwon": {
+  "the-catholic-university-of-korea-yeouido-st-marys-hospital": {
    "institution": "가톨릭대학교 여의도성모병원",
    "sourceDir": 0,
    "fileName": "가톨릭대학교 여의도성모병원.svg",
@@ -28,7 +28,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gatolrikdaehakgyoeunpyeongseongmobyeongwon": {
+  "the-catholic-university-of-korea-eunpyeong-st-marys-hospital": {
    "institution": "가톨릭대학교 은평성모병원",
    "sourceDir": 0,
    "fileName": "가톨릭대학교은평성모병원.svg",
@@ -36,7 +36,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gatolrikdaehakgyobucheonseongmobyeongwon": {
+  "the-catholic-university-of-korea-bucheon-st-marys-hospital": {
    "institution": "가톨릭대학교부천성모병원",
    "sourceDir": 0,
    "fileName": "가톨릭대학교 부천성모병원.svg",
@@ -44,7 +44,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gatolrikdaehakgyouijeongbuseongmobyeongwon": {
+  "the-catholic-university-of-korea-uijeongbu-st-marys-hospital": {
    "institution": "가톨릭대학교의정부성모병원",
    "sourceDir": 0,
    "fileName": "가톨릭대학교의정부성모병원.svg",
@@ -52,7 +52,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gatolrikdaehakgyoincheonseongmobyeongwon": {
+  "the-catholic-university-of-korea-incheon-st-marys-hospital": {
    "institution": "가톨릭대학교인천성모병원",
    "sourceDir": 0,
    "fileName": "가톨릭대학교인천성모병원.svg",
@@ -60,7 +60,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gangnamyonginbyeongwon": {
+  "kangnam-general-hospital": {
    "institution": "강남병원",
    "sourceDir": "web",
    "fileName": "h-gangnamyonginbyeongwon/cand0.png",
@@ -71,7 +71,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-gangdonggyeonghuidaehakgyobyeongwon": {
+  "kyung-hee-university-hospital-at-gangdong": {
    "institution": "강동경희대학교병원",
    "sourceDir": 0,
    "fileName": "강동경희대학교의대병원.svg",
@@ -79,7 +79,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-gangdonggyeonghuidaehakgyochigwabyeongwon": {
+  "kyung-hee-university-dental-hospital-at-gangdong": {
    "institution": "강동경희대학교치과병원",
    "sourceDir": "web",
    "fileName": "h-gangdonggyeonghuidaehakgyochigwabyeongwon/h1.png",
@@ -92,7 +92,7 @@
    "note": "치과병원 전용 로고(흰 글자). 같은 누리집 머리에 걸린 강동경희대학교병원 로고와 다르다.",
    "copiedExt": ".png"
   },
-  "h-gangreungasanbyeongwon": {
+  "gangneung-asan-hospital": {
    "institution": "강릉아산병원",
    "sourceDir": "web",
    "fileName": "h-gangreungasanbyeongwon/cand0.png",
@@ -103,7 +103,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-gangbuksamseongbyeongwon": {
+  "kangbuk-samsung-hospital": {
    "institution": "강북삼성병원",
    "sourceDir": 0,
    "fileName": "강북삼성병원.svg",
@@ -111,7 +111,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gangwondaehakgyobyeongwon": {
+  "kangwon-national-university-hospital": {
    "institution": "강원대학교병원",
    "sourceDir": 0,
    "fileName": "강원대학교병원.svg",
@@ -119,7 +119,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gangwondaehakgyochigwabyeongwon": {
+  "kangwon-national-university-dental-hospital": {
    "institution": "강원대학교치과병원",
    "sourceDir": "web",
    "fileName": "h-gangwondaehakgyochigwabyeongwon/h1.gif",
@@ -130,7 +130,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-gangwondosamcheokuiryowon": {
+  "gangwon-state-samcheok-medical-center": {
    "institution": "강원특별자치도삼척의료원",
    "sourceDir": "web",
    "fileName": "h-gangwondosamcheokuiryowon/h3.png",
@@ -142,7 +142,7 @@
    "background": "dark",
    "copiedExt": ".png"
   },
-  "h-gangwondosokchouiryowon": {
+  "gangwon-state-sokcho-medical-center": {
    "institution": "강원특별자치도속초의료원",
    "sourceDir": "web",
    "fileName": "h-gangwondosokchouiryowon/cand0.png",
@@ -153,7 +153,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-gangwondowonjuuiryowon": {
+  "gangwon-state-wonju-medical-center": {
    "institution": "강원특별자치도원주의료원",
    "sourceDir": "web",
    "fileName": "h-gangwondowonjuuiryowon/cand0.png",
@@ -164,7 +164,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-geongukdaehakgyochungjubyeongwon": {
+  "konkuk-university-chungju-hospital": {
    "institution": "건국대학교 충주병원",
    "sourceDir": "web",
    "fileName": "h-geongukdaehakgyochungjubyeongwon/browser0.png",
@@ -176,7 +176,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-geongukdaehakgyobyeongwon": {
+  "konkuk-university-medical-center": {
    "institution": "건국대학교병원",
    "sourceDir": 0,
    "fileName": "건국대학교병원.svg",
@@ -184,7 +184,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gimangwabyeongwon": {
+  "kims-eye-hospital": {
    "institution": "건양의료재단 김안과병원",
    "sourceDir": "web",
    "fileName": "h-gimangwabyeongwon/cand0.png",
@@ -195,54 +195,55 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-gyeonggidouiryowonsuwonbyeongwon": {
+  "gyeonggi-provincial-medical-center-suwon-hospital": {
    "institution": "경기도의료원 수원병원",
-   "sourceDir": "web",
-   "fileName": "h-gyeonggidouiryowonsuwonbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/_-I0wsQF-htU0m5nIPvpmFoZaygbcd6H4C8wN9p8YuA8Ge2MjCYdQCGzDFGLtNiw9ZLXX127ceftpoVmrw0SDQyxmyYsaqutyefgB1g1IgsdgfgqMLyMUbQbSgAh0FHE_Hp7yGEnPGbPbKCgzkMqjw.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%9D%98%EB%A3%8C%EC%9B%90%20%EC%88%98%EC%9B%90%EB%B3%91%EC%9B%90",
+   "alt": "경기도의료원 수원병원 로고",
+   "fileName": "h-gyeonggidouiryowonsuwonbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.medical.or.kr/suwon/images/suwon_logo.png",
-   "pageUrl": "https://www.medical.or.kr/suwon/index.do",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gyeonggidouiryowonicheonbyeongwon": {
+  "gyeonggi-provincial-medical-center-icheon-hospital": {
    "institution": "경기도의료원 이천병원",
-   "sourceDir": "web",
-   "fileName": "h-gyeonggidouiryowonicheonbyeongwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/V0HxexwSKyUSHKjNZATjcRIGZrFXak1zlqD1Frhg1AG8ygLefPQjMGn5AigMtsfHszfBtgNv0wBN3O4gkiFZrK9M1znIU4YiEv2P92xyI25bwVhblB6lQzdxRT1Co2fXfFDIVJuYF5jf0vP0ByoYcg.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%9D%98%EB%A3%8C%EC%9B%90%20%EC%9D%B4%EC%B2%9C%EB%B3%91%EC%9B%90",
+   "alt": "경기도의료원 이천병원 로고",
+   "fileName": "h-gyeonggidouiryowonicheonbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.medical.or.kr/icheon/index.do",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gyeonggidouiryowonpajubyeongwon": {
+  "gyeonggi-provincial-medical-center-paju-hospital": {
    "institution": "경기도의료원파주병원",
-   "sourceDir": "web",
-   "fileName": "h-gyeonggidouiryowonpajubyeongwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/k-C4Dv4qwuhgAzOLdRmFkidilXizWpibIHZGKOnnEadEiCjmtE4x8mLpc7GlrWQNnLGgk4ruYgaSw_4Pj8_P7Q2S_4IK9jnVbEnmna-flhvjNGJezMgWjLZwSt0OIwJPVxsnjY85oSxJlEeEVkC16g.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%9D%98%EB%A3%8C%EC%9B%90%20%ED%8C%8C%EC%A3%BC%EB%B3%91%EC%9B%90",
+   "alt": "경기도의료원 파주병원 로고",
+   "fileName": "h-gyeonggidouiryowonpajubyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.medical.or.kr/paju/index.do",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gyeonggidouiryowonpocheonbyeongwon": {
+  "gyeonggi-provincial-medical-center-pocheon-hospital": {
    "institution": "경기도의료원포천병원",
-   "sourceDir": "web",
-   "fileName": "h-gyeonggidouiryowonpocheonbyeongwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/gClPUU8SgTph511GNq9WOK4uQafzca7aJS4ZigOA8fexQvFOeBNrG_Hr0UCeOtaczaSsOx6bLBCCEwk2Cp4t6crN1jOH22recveVyjveU2vc2jcAOB59fCAlUNBpnnv-2sSnm7OtZthg_Am4gTDi7w.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%9D%98%EB%A3%8C%EC%9B%90%20%ED%8F%AC%EC%B2%9C%EB%B3%91%EC%9B%90",
+   "alt": "경기도의료원 포천병원 로고",
+   "fileName": "h-gyeonggidouiryowonpocheonbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.medical.or.kr/pocheon/index.do",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gyeongbukdaehakgyobyeongwon": {
+  "kyungpook-national-university-hospital": {
    "institution": "경북대학교병원",
    "sourceDir": 0,
    "fileName": "경북대학교병원.svg",
@@ -250,19 +251,19 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gyeongbukdaehakgyochigwabyeongwon": {
+  "kyungpook-national-university-dental-hospital": {
    "institution": "경북대학교치과병원",
-   "sourceDir": "web",
-   "fileName": "h-gyeongbukdaehakgyochigwabyeongwon/h1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/gwXPx_0CVIWA1RZ9i62WFXiHm5ZVRgDVukFdhpT1RMrPCeeW_M-zWtoHUfTn-6pTJMr_qERZ8NdArMoXedmtdUQ6hQkkHkcH8LOwWtrChcX1fF06sA-lu3t8svGCPd4FDQtP0XMqseocZJKHSAd8hg.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90",
+   "alt": "경북대학교치과병원 로고",
+   "fileName": "h-gyeongbukdaehakgyochigwabyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.knudh.kr/img/intro/logo4.png",
-   "pageUrl": "https://www.knudh.kr/",
-   "retrievedOn": "2026-11-09",
-   "background": "dark",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gyeongsanggukripdaehakgyobyeongwon": {
+  "gyeongsang-national-university-hospital": {
    "institution": "경상국립대학교병원",
    "sourceDir": 1,
    "fileName": "경상국립대학교병원.svg",
@@ -270,7 +271,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gyeongsangnamdomasanuiryowon": {
+  "masan-medical-center": {
    "institution": "경상남도마산의료원",
    "sourceDir": "web",
    "fileName": "h-gyeongsangnamdomasanuiryowon/topcrop.png",
@@ -282,7 +283,7 @@
    "retrievedOn": "2026-11-03",
    "copiedExt": ".jpg"
   },
-  "h-gyeongsangbukdogimcheonuiryowon": {
+  "gimcheon-medical-center": {
    "institution": "경상북도김천의료원",
    "sourceDir": "web",
    "fileName": "h-gyeongsangbukdogimcheonuiryowon/topcrop.png",
@@ -294,7 +295,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-gyeongsangbukdopohanguiryowon": {
+  "pohang-medical-center": {
    "institution": "경상북도포항의료원",
    "sourceDir": "web",
    "fileName": "h-gyeongsangbukdopohanguiryowon/cand0.svg",
@@ -305,19 +306,19 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-gukripgyeongchalbyeongwon": {
+  "national-police-hospital": {
    "institution": "경찰병원",
-   "sourceDir": "web",
-   "fileName": "h-gukripgyeongchalbyeongwon/topcrop.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/YTNOiQ9ijPklHybd6TMfclIrEziCj-T4hXmTMcq6Rqa8jGz2xknf_HEdmRzNmZhJRVH8yDQzU8o0kA1f2g-8GmV3JS_dFZ2sG3FHdmD90IVHSX4cgOfUjBYm6nNsPZavvSAGNpLJjPZdKpSU4dtrnA.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EA%B2%BD%EC%B0%B0%EB%B3%91%EC%9B%90",
+   "alt": "국립경찰병원 로고",
+   "fileName": "h-gukripgyeongchalbyeongwon/n4.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.nph.go.kr/nph/main/main.do",
-   "capture": "브라우저로 연 공식 누리집 첫 화면에서 로고 부분을 사람이 잘라 냄",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gyeonghuidaehakgyobyeongwon": {
+  "kyung-hee-university-hospital": {
    "institution": "경희대학교병원",
    "sourceDir": 0,
    "fileName": "경희대학교병원.svg",
@@ -325,19 +326,19 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gyeonghuidaehakgyochigwabyeongwon": {
+  "kyung-hee-university-dental-hospital": {
    "institution": "경희대학교치과병원",
-   "sourceDir": "web",
-   "fileName": "h-gyeonghuidaehakgyochigwabyeongwon/h1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/t8EzT-jXy_aM50nmpYvDePmGo9GAhjXWueT8ZeKbTkhH6Gy7hKrOXfNjR5lhGoXHhwiDYiNzfFDeGsFVO8rbHvRSTgclaaaKGw-sQF1Aph52Auh3YwGZXJSpC7eAkMPxwu13hMFwmP_7s4seJl5-zw.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90",
+   "alt": "경희대학교치과병원 엠블럼",
+   "fileName": "h-gyeonghuidaehakgyochigwabyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://dent.khmc.or.kr/resources/KR/dental/images/common/logo_top01.png",
-   "pageUrl": "https://dent.khmc.or.kr/kr/main.do",
-   "retrievedOn": "2026-11-09",
-   "background": "dark",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gyemyeongdaehakgyodaegudongsanbyeongwon": {
+  "keimyung-university-daegu-dongsan-hospital": {
    "institution": "계명대학교대구동산병원",
    "sourceDir": 0,
    "fileName": "계명대학교대구동산병원.svg",
@@ -345,7 +346,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gyemyeongdaehakgyodongsanbyeongwon": {
+  "keimyung-university-dongsan-medical-center": {
    "institution": "계명대학교동산병원",
    "sourceDir": 0,
    "fileName": "계명대학교동산병원.svg",
@@ -353,7 +354,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-goryeodaehakgyouigwadaehakbusokgurobyeongwon": {
+  "korea-university-guro-hospital": {
    "institution": "고려대학교의과대학부속구로병원",
    "sourceDir": 0,
    "fileName": "고려대학교구로병원.svg",
@@ -361,7 +362,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-goryeodaehakgyouigwadaehakbusokansanbyeongwon": {
+  "korea-university-ansan-hospital": {
    "institution": "고려대학교의과대학부속안산병원",
    "sourceDir": 0,
    "fileName": "고려대학교안산병원.svg",
@@ -369,7 +370,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gosindaehakgyobokeumbyeongwon": {
+  "kosin-university-gospel-hospital": {
    "institution": "고신대학교복음병원",
    "sourceDir": 0,
    "fileName": "고신대학교복음병원.svg",
@@ -377,7 +378,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gwanakseouldaehakgyochigwabyeongwon": {
+  "gwanak-seoul-national-university-dental-hospital": {
    "institution": "관악서울대학교치과병원",
    "sourceDir": "web",
    "fileName": "h-gwanakseouldaehakgyochigwabyeongwon/h1.png",
@@ -388,7 +389,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-gwangmyeongseongaebyeongwon": {
+  "gwangmyeong-sungae-hospital": {
    "institution": "광명성애병원",
    "sourceDir": "web",
    "fileName": "h-gwangmyeongseongaebyeongwon/h2.png",
@@ -399,30 +400,31 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-gwangjugidokbyeongwon": {
+  "kwangju-christian-hospital": {
    "institution": "광주기독병원",
-   "sourceDir": "web",
-   "fileName": "h-gwangjugidokbyeongwon/topcrop.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/3uITPQ-d8Ta_5dq-R9xjOUkZTknW-khkXNTIEdqXSXuoXSHoJikqvT9wbzT9E6gvSIxbxHeVmUhDqW5kZfeF_WNclZg8FdUQgTdho471YheyXwjaEPAO1pj6o9mrqRfeTK-5hL6T4QvTASQGnI7dhA.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B4%91%EC%A3%BC%EA%B8%B0%EB%8F%85%EB%B3%91%EC%9B%90",
+   "alt": "광주기독병원 로고",
+   "fileName": "h-gwangjugidokbyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.kch.or.kr/",
-   "capture": "브라우저로 연 공식 누리집 첫 화면에서 로고 부분을 사람이 잘라 냄",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gwangjubohunbyeongwon": {
+  "vhs-gwangju-hospital": {
    "institution": "광주보훈병원",
-   "sourceDir": "web",
-   "fileName": "h-gwangjubohunbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/ubfsXwIh-G953-U6paFWZZDkS06_Xfq7hlrTCFMjXWr9DIfqPLUjC-IX-Ty7H67sY0zQDzTJI0lR0H0CZKj6oKo5I4cRu2u2p0uIHjc8W6T6NaUdVE-VGC9kkPeGRhUO5t7qxPlvXYyzrVj6C_yPUw.svg",
+   "pageUrl": "https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EB%B3%B4%ED%9B%88%EB%B3%B5%EC%A7%80%EC%9D%98%EB%A3%8C%EA%B3%B5%EB%8B%A8%20%EB%B3%B4%ED%9B%88%EB%B3%91%EC%9B%90",
+   "alt": "한국보훈복지의료공단 심볼",
+   "fileName": "h-gwangjubohunbyeongwon/n10.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.bohun.or.kr/images/web/gwangju/common/logo.png",
-   "pageUrl": "https://www.bohun.or.kr/gwangju/main.do",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukgunsudobyeongwon": {
+  "armed-forces-capital-hospital": {
    "institution": "국군수도병원",
    "sourceDir": "web",
    "fileName": "h-gukgunsudobyeongwon/h1.png",
@@ -433,18 +435,19 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-gukripgongjubyeongwon": {
+  "gongju-national-hospital": {
    "institution": "국립공주병원",
-   "sourceDir": "web",
-   "fileName": "h-gukripgongjubyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/Th7jDpF3VTrjPmrFU_TyNrWfMfdHjKKc6Zdl6cBHoWFHIfIEYXA0YAxs8zHEEbSit4Fm0XYn3PbIP-goywVUrBo_sLolRviwXjEPj_LZLyhV5ZhJ2jGpM6kVuKvJUOkx0pJGjfKct5dthECZ9WyYoQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%A3%BC%EB%B3%91%EC%9B%90",
+   "alt": "국립공주병원 로고",
+   "fileName": "h-gukripgongjubyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.knmh.go.kr:443/main/img/layout/logo.png",
-   "pageUrl": "https://www.knmh.go.kr:443/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukripgyotongjaehwalbyeongwon": {
+  "national-traffic-injury-rehabilitation-hospital": {
    "institution": "국립교통재활병원",
    "sourceDir": "web",
    "fileName": "h-gukripgyotongjaehwalbyeongwon/cand0.png",
@@ -455,55 +458,55 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-gukripnajubyeongwon": {
+  "naju-national-hospital": {
    "institution": "국립나주병원",
-   "sourceDir": "web",
-   "fileName": "h-gukripnajubyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/uvl8EYDqkU9IVbcZSkZCMhv2JL6gZN2BiJHakApeoJk1EKJpsgRZOpx_R5hdurhWZTnaBZlKs-kguAoDxL4Gjf1lI8lCYEVR3198q0nOAxKLxmw-FoZxdczUP48bjSsoVHjN6ZRnXi4PaV2J8fzKEA.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EB%82%98%EC%A3%BC%EB%B3%91%EC%9B%90",
+   "alt": "국립나주병원 로고",
+   "fileName": "h-gukripnajubyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.najumh.go.kr:443/static/image/header/nj.png",
-   "pageUrl": "https://www.najumh.go.kr:443/main.do",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukripbeopmubyeongwon": {
+  "national-forensic-hospital": {
    "institution": "국립법무병원",
-   "sourceDir": "web",
-   "fileName": "h-gukripbeopmubyeongwon/h4.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/JyY9dKcUQOQhIAisEGAxBbkNgj8iVIYy42OK-gISf4t1Xrv5H4aDRUZExDcHxGSGldY24aUSzHXc87-AWNcWNsurwAa4sGh6O3oQmwIQ_Beh3lvsfgED1h8kTRGdYLCSYFNnm5Zb9pkvJhPxwaufJw.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EB%B2%95%EB%AC%B4%EB%B3%91%EC%9B%90",
+   "alt": "국립법무병원 로고",
+   "fileName": "h-gukripbeopmubyeongwon/n8.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.moj.go.kr/sites/moj/images/logo_main_2.png",
-   "pageUrl": "https://www.moj.go.kr/moj/index.do",
-   "retrievedOn": "2026-11-09",
-   "note": "자체 로고를 찾지 못해 소속 기관인 법무부 로고를 쓴다(국립법무병원은 법무부 소속 기관).",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukripbugokbyeongwon": {
+  "bugok-national-hospital": {
    "institution": "국립부곡병원",
-   "sourceDir": "web",
-   "fileName": "h-gukripbugokbyeongwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/ZAPyTMGA_WFuG1pp0RXunXwG8I3QbeSiepuRS65G03GwwYXSyh75NsjeLTSyfbaIGrbVvQiKMfE_atREcKtuEq8RrfG6eY9ELohwYWqFHBXsKu0eC4GvDTZk0dtfkecVWS3t-JLMq4sYO6b2n9c4Jg.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EB%B6%80%EA%B3%A1%EB%B3%91%EC%9B%90",
+   "alt": "국립부곡병원 로고",
+   "fileName": "h-gukripbugokbyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.bgnmh.go.kr/",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukripamsenteo": {
+  "national-cancer-center": {
    "institution": "국립암센터",
-   "sourceDir": "web",
-   "fileName": "h-gukripamsenteo/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/z6epkMKaqIk_LVZ7_xUhvJBQFAcOOxtMPp3jj9fGaxX2AafBC43GeO89Lir5E3RjbolZQvUDBkQLD8kfnKJA-Hw7SRX8NAWeKXsQYHUXSxflwNJRuDQkja_jkgBB5QQ2DwgMSJef8ObVSG-NgP8UzQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EC%95%94%EC%84%BC%ED%84%B0",
+   "alt": "국립암센터 로고",
+   "fileName": "h-gukripamsenteo/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.ncc.re.kr/images/main/intro_logo_2026.png",
-   "pageUrl": "https://www.ncc.re.kr/",
-   "retrievedOn": "2026-10-30",
-   "background": "dark",
-   "note": "공식 누리집의 로고는 어두운 배경용(흰 글자)이라 화면에서 어두운 판 위에 놓는다.",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukripamsenteoyeonguso": {
+  "national-cancer-center-research-institute": {
    "institution": "국립암센터연구소",
    "sourceDir": "web",
    "fileName": "h-gukripamsenteo/cand0.png",
@@ -516,30 +519,31 @@
    "note": "공식 누리집의 로고는 어두운 배경용(흰 글자)이라 화면에서 어두운 판 위에 놓는다. 연구소는 국립암센터 로고를 쓴다.",
    "copiedExt": ".png"
   },
-  "h-gukripjaehwalbyeongwon": {
+  "national-rehabilitation-center": {
    "institution": "국립재활원",
-   "sourceDir": "web",
-   "fileName": "h-gukripjaehwalbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/iv4xfKvcxNkIIiU7y0IUjzv2l1U8OzrQGt0olwp52HjXSEwIcqkgw_H3yuUXCmt-io85Nkt5vZldAqPQiCjUosKE1nXYER3VNEZ3X_Pom5rgAkBLSulLZpBnvul9lkpAcr90hmkMW0dKW9juh5URag.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EC%9E%AC%ED%99%9C%EC%9B%90",
+   "alt": "국립재활원 로고",
+   "fileName": "h-gukripjaehwalbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.nrc.go.kr:443/static/nrc/image/header/nrc.png",
-   "pageUrl": "https://www.nrc.go.kr:443/nrc/main.do",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukripjeongsingeongangsenteo": {
+  "national-center-for-mental-health": {
    "institution": "국립정신건강센터",
-   "sourceDir": "web",
-   "fileName": "h-gukripjeongsingeongangsenteo/topcrop.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/JWWOkznWjnfEiEYFDLy8ZIH7AXBs4jq04uipVrYeNabC3hBZNlMAbymuIPlqtr6BrcTDNDlGf-JNVASDAuEgcsOwyEo8kolKNZshp9RdTkVkZNS9Dl0Efxo8fVXFB-s6rsDsTROP_mMM_-5KK_LEhg.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%84%BC%ED%84%B0",
+   "alt": "국립정신건강센터 로고",
+   "fileName": "h-gukripjeongsingeongangsenteo/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.ncmh.go.kr/ncmh/main.do",
-   "capture": "브라우저로 연 공식 누리집 첫 화면에서 로고 부분을 사람이 잘라 냄",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukripjunganguiryowon": {
+  "national-medical-center": {
    "institution": "국립중앙의료원",
    "sourceDir": "web",
    "fileName": "h-gukripjunganguiryowon/cand0.svg",
@@ -550,30 +554,31 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-gukripchuncheonbyeongwon": {
+  "chuncheon-national-hospital": {
    "institution": "국립춘천병원",
-   "sourceDir": "web",
-   "fileName": "h-gukripchuncheonbyeongwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/GuR2jys1E26zAxxzXPZr2fzwHhbi8Mae_Ckc7ST6LoKQniKqNKdbs1LHObgzyM-PvaLRlUe833IHv-GGXNKquLGSqiRO_h_tTH5XwXxgm_LZpz9xoy5QnFpUc0JO34VgUyeAHXWE232tEutvrgHdGQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%A6%BD%EC%B6%98%EC%B2%9C%EB%B3%91%EC%9B%90",
+   "alt": "국립춘천병원 로고",
+   "fileName": "h-gukripchuncheonbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.cnmh.go.kr/",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gukmingeongangboheomgongdanilsanbyeongwon": {
+  "national-health-insurance-service-ilsan-hospital": {
    "institution": "국민건강보험공단일산병원",
-   "sourceDir": "web",
-   "fileName": "h-gukmingeongangboheomgongdanilsanbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/9XoPvPNndWYz_jxDe6_hhzqlSrSXLWtsaHEsmRvrwNhTVkFzX_HJrWW5koDL6FVJnK1h3dhe4XmfWDVldv9GRUdsdiPi9HlVa0_im-01gquj4Z3Y1Kk35EgqQaSGMNCAr8SSZ0TNFTvamNBWmYWTtQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%20%EC%9D%BC%EC%82%B0%EB%B3%91%EC%9B%90",
+   "alt": "국민건강보험 일산병원 로고",
+   "fileName": "h-gukmingeongangboheomgongdanilsanbyeongwon/n3.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.nhimc.or.kr/common/front/kor/images/comm/logo_hd.png",
-   "pageUrl": "https://www.nhimc.or.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-geunrobokjigongdandaejeonbyeongwon": {
+  "kcomwel-daejeon-hospital": {
    "institution": "근로복지공단 대전병원",
    "sourceDir": "web",
    "fileName": "h-geunrobokjigongdandaejeonbyeongwon/topcrop.png",
@@ -585,7 +590,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-geunrobokjigongdantaebaekbyeongwon": {
+  "kcomwel-taebaek-hospital": {
    "institution": "근로복지공단 태백병원",
    "sourceDir": "web",
    "fileName": "h-geunrobokjigongdantaebaekbyeongwon/topcrop.png",
@@ -608,7 +613,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-nowoneuljidaehakgyobyeongwon": {
+  "nowon-eulji-medical-center-eulji-university": {
    "institution": "노원을지대학교병원",
    "sourceDir": 0,
    "fileName": "노원을지대학교병원.svg",
@@ -616,7 +621,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-noksaekbyeongwon": {
+  "green-hospital": {
    "institution": "녹색병원",
    "sourceDir": "web",
    "fileName": "h-noksaekbyeongwon/cand0.png",
@@ -627,7 +632,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-nuneangwabyeongwon": {
+  "nune-eye-hospital": {
    "institution": "누네안과병원",
    "sourceDir": "web",
    "fileName": "h-nuneangwabyeongwon/h1.svg",
@@ -639,7 +644,7 @@
    "background": "dark",
    "copiedExt": ".svg"
   },
-  "h-nuneangwadaegu": {
+  "nune-eye-hospital-daegu": {
    "institution": "누네안과병원",
    "sourceDir": "web",
    "fileName": "h-nuneangwadaegu/h2.png",
@@ -650,7 +655,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-dangukdaehakgyochigwadaehaksejongchigwabyeongwon": {
+  "dankook-university-sejong-dental-hospital": {
    "institution": "단국대학교 치과대학 세종치과병원",
    "sourceDir": "web",
    "fileName": "h-dangukdaehakgyochigwadaehaksejongchigwabyeongwon/h1.png",
@@ -661,7 +666,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-dangukdaehakgyochigwadaehakjukjeonchigwabyeongwon": {
+  "dankook-university-jukjeon-dental-hospital": {
    "institution": "단국대학교 치과대학 죽전치과병원",
    "sourceDir": "web",
    "fileName": "h-dangukdaehakgyochigwadaehakjukjeonchigwabyeongwon/h1.png",
@@ -672,7 +677,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-dangukdaehakgyouigwadaehakbusokbyeongwon": {
+  "dankook-university-hospital": {
    "institution": "단국대학교의과대학부속병원",
    "sourceDir": 0,
    "fileName": "단국대학교병원.svg",
@@ -680,7 +685,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-dangukdaehakgyochigwadaehakchigwabyeongwon": {
+  "dankook-university-dental-hospital": {
    "institution": "단국대학교치과대학치과병원",
    "sourceDir": "web",
    "fileName": "h-dangukdaehakgyochigwadaehakchigwabyeongwon/h1.png",
@@ -692,7 +697,7 @@
    "background": "dark",
    "copiedExt": ".png"
   },
-  "h-daegugatolrikdaehakgyobyeongwon": {
+  "daegu-catholic-university-medical-center": {
    "institution": "대구가톨릭대학교병원",
    "sourceDir": 0,
    "fileName": "대구가톨릭대학교병원.svg",
@@ -700,41 +705,43 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-daeguuiryowon": {
+  "daegu-medical-center": {
    "institution": "대구의료원",
-   "sourceDir": "web",
-   "fileName": "h-daeguuiryowon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/NAy899Acz1FfNk-sSiAlsYP18-Rx2Jww0hyUqCGu8O5CQAy2w57AU6r8i5e97bzhfbaTGnJEsnBkHnnLnPy0wkJVBoPFdhF721_iqAe174NoYZROyo_jY3b98xyHg7HaNszc0amlWa_jiJpCBZBKmQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%8C%80%EA%B5%AC%EC%9D%98%EB%A3%8C%EC%9B%90",
+   "alt": "대구의료원 로고",
+   "fileName": "h-daeguuiryowon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.daegumc.co.kr/main/main.do",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-daegupatimabyeongwon": {
+  "daegu-fatima-hospital": {
    "institution": "대구파티마병원",
-   "sourceDir": "web",
-   "fileName": "h-daegupatimabyeongwon/cand0.jpg",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/-cluvqouP5lEYTS0KBWIUfEkSRtt4qVGPuDQ3NsxSojj0Ra9ssaMeq9Jj5CdD1qdvELjW5qU_edXpneGHm0hvu16e-RX8PXCFoRtLE63K0sTELKdRGzJd95VU-4oNeZbRtQy0c7DLi7uZ9M4lklfbA.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%8C%80%EA%B5%AC%ED%8C%8C%ED%8B%B0%EB%A7%88%EB%B3%91%EC%9B%90",
+   "alt": "대구파티마병원 로고",
+   "fileName": "h-daegupatimabyeongwon/n8.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.fatima.or.kr/data/builder/logo_3.jpg",
-   "pageUrl": "https://www.fatima.or.kr/main/main.do",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-daedongbyeongwon": {
+  "daedong-hospital": {
    "institution": "대동병원",
-   "sourceDir": "web",
-   "fileName": "h-daedongbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/-p0NdUx8DlG45u0L5B-mhzVElAxzzf4OpeiXAhB-rHUMAGDoPR6tpeeFJ12FrLI8zQpDaqjVbvv9bOtX8PMtEsBVX6NfFVBFV2kK9XzuGrptOsyozgGjjQt7vG_9mk7_2onpRfJNoc19FN1gGzV1gQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%8C%80%EB%8F%99%EB%B3%91%EC%9B%90",
+   "alt": "대동병원 로고",
+   "fileName": "h-daedongbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.ddh.co.kr/images/common/top_logo.png",
-   "pageUrl": "https://www.ddh.co.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-handobyeongwon": {
+  "handoh-hospital": {
    "institution": "대아의료재단한도병원",
    "sourceDir": "web",
    "fileName": "h-handobyeongwon/cand0.png",
@@ -745,7 +752,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-daejainbyeongwon": {
+  "design-hospital": {
    "institution": "대자인병원",
    "sourceDir": "web",
    "fileName": "h-daejainbyeongwon/h1.png",
@@ -756,18 +763,19 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-daejeonbohunbyeongwon": {
+  "vhs-daejeon-hospital": {
    "institution": "대전보훈병원",
-   "sourceDir": "web",
-   "fileName": "h-daejeonbohunbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/ubfsXwIh-G953-U6paFWZZDkS06_Xfq7hlrTCFMjXWr9DIfqPLUjC-IX-Ty7H67sY0zQDzTJI0lR0H0CZKj6oKo5I4cRu2u2p0uIHjc8W6T6NaUdVE-VGC9kkPeGRhUO5t7qxPlvXYyzrVj6C_yPUw.svg",
+   "pageUrl": "https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EB%B3%B4%ED%9B%88%EB%B3%B5%EC%A7%80%EC%9D%98%EB%A3%8C%EA%B3%B5%EB%8B%A8%20%EB%B3%B4%ED%9B%88%EB%B3%91%EC%9B%90",
+   "alt": "한국보훈복지의료공단 심볼",
+   "fileName": "h-daejeonbohunbyeongwon/n10.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.bohun.or.kr/images/web/daejeon/common/logo.png",
-   "pageUrl": "https://www.bohun.or.kr/daejeon/main.do",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-daejeonhangukbyeongwon": {
+  "daejeon-hankook-hospital": {
    "institution": "대전한국병원",
    "sourceDir": "web",
    "fileName": "h-daejeonhangukbyeongwon/cand0.png",
@@ -778,18 +786,19 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-daejinuiryojaedanbundangjesaengbyeongwon": {
+  "bundang-jesaeng-general-hospital": {
    "institution": "대진의료재단 분당제생병원",
-   "sourceDir": "web",
-   "fileName": "h-daejinuiryojaedanbundangjesaengbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/xNB9xQowBy0jGEf_0dFQQl7GlvoUWuhN-VOzLXoP0Sph52IJ1YjFy3b5QCaWIT9wdbU2QNCoTAxOJtIjMNJm-01ryJa1_1my0SLMKxqxUTklWFg8f8sDfyC8wnNzY9tkk6O9ABhM_E6y-QXoLyNjMA.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%B6%84%EB%8B%B9%EC%A0%9C%EC%83%9D%EB%B3%91%EC%9B%90",
+   "alt": "분당제생병원 로고",
+   "fileName": "h-daejinuiryojaedanbundangjesaengbyeongwon/n8.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.dmc.or.kr/common/front/kor/images/common/logo_top.png",
-   "pageUrl": "https://www.dmc.or.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-donggukdaehakgyogyeongjubyeongwon": {
+  "dongguk-university-gyeongju-hospital": {
    "institution": "동국대학교의과대학경주병원",
    "sourceDir": 0,
    "fileName": "동국대학교경주병원.svg",
@@ -797,7 +806,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-donggukdaehakgyoilsanbulgyobyeongwon": {
+  "dongguk-university-ilsan-hospital": {
    "institution": "동국대학교일산불교병원",
    "sourceDir": 0,
    "fileName": "동국대학교일산병원.svg",
@@ -805,19 +814,19 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-dongnamgwonwonjaryeokuihakwon": {
+  "dongnam-institute-of-radiological-and-medical-sciences": {
    "institution": "동남권원자력의학원",
-   "sourceDir": "web",
-   "fileName": "h-dongnamgwonwonjaryeokuihakwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/bsiG5uv3H505fSbTeDUSVi0W8SAHBlchrOh8sDuWLfDYHxBKi3FQpPNcNJWqt2KLfp4Xgf9yWZgWK_gMVu4h3B8ZTrihcPIFf7UL13S6TQZDUsktwAe2xsFdbyvnF4DhUDz2VZbTrXqEdEbqXweXLw.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%8F%99%EB%82%A8%EA%B6%8C%EC%9B%90%EC%9E%90%EB%A0%A5%EC%9D%98%ED%95%99%EC%9B%90",
+   "alt": "동남권원자력의학원 로고",
+   "fileName": "h-dongnamgwonwonjaryeokuihakwon/n3.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.dirams.re.kr/kor/main.do",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-dongadaehakgyobyeongwon": {
+  "dong-a-university-hospital": {
    "institution": "동아대학교병원",
    "sourceDir": 0,
    "fileName": "동아대학교병원.svg",
@@ -825,7 +834,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-mokpohangukbyeongwon": {
+  "mokpo-hankook-hospital": {
    "institution": "목포한국병원",
    "sourceDir": "web",
    "fileName": "h-mokpohangukbyeongwon/h1.svg",
@@ -836,7 +845,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".svg"
   },
-  "h-buminbyeongwonseoul": {
+  "bumin-hospital-seoul": {
    "institution": "부민병원",
    "sourceDir": "web",
    "fileName": "h-buminbyeongwonseoul/topcrop.png",
@@ -848,7 +857,7 @@
    "retrievedOn": "2026-11-03",
    "copiedExt": ".jpg"
   },
-  "h-busangwangyeoksiuiryowon": {
+  "busan-medical-center": {
    "institution": "부산광역시의료원",
    "sourceDir": "web",
    "fileName": "h-busangwangyeoksiuiryowon/cand0.png",
@@ -859,7 +868,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-busandaehakgyobyeongwon": {
+  "pusan-national-university-hospital": {
    "institution": "부산대학교병원",
    "sourceDir": 0,
    "fileName": "부산대학교병원.svg",
@@ -867,18 +876,19 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-busandaehakgyochigwabyeongwon": {
+  "pusan-national-university-dental-hospital": {
    "institution": "부산대학교치과병원",
-   "sourceDir": "web",
-   "fileName": "h-busandaehakgyochigwabyeongwon/h1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/zFKC_yb61_nrwLo_3akGVzECPNxdi03qqsuvCp7PB9k7ypkTyma8N6XGRdbewZMFznqURMbSoavxc2FmGxcMmEFQIzA-aLCUmgkunhRr_iHmTExC4QYk6wFQ8Xpgf6DXL-JbzkPFKzJ7VpvzP4LGNQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%B6%80%EC%82%B0%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90",
+   "alt": "부산대학교치과병원 로고",
+   "fileName": "h-busandaehakgyochigwabyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.pnudh.co.kr/resources/pnudh/images/layout/logo.png",
-   "pageUrl": "https://www.pnudh.co.kr/pnudh/main/main.do?cmnx=1",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-busanseongmobyeongwon": {
+  "busan-st-marys-hospital": {
    "institution": "부산성모병원(재단법인 천주교부산교구유지재단)",
    "sourceDir": "web",
    "fileName": "h-busanseongmobyeongwon/h1.svg",
@@ -889,7 +899,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".svg"
   },
-  "h-busanseongmoangwabyeongwon": {
+  "sungmo-eye-hospital": {
    "institution": "부산성모안과병원",
    "sourceDir": "web",
    "fileName": "h-busanseongmoangwabyeongwon/cand0.png",
@@ -900,18 +910,19 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-bucheonsejongbyeongwon": {
+  "bucheon-sejong-hospital": {
    "institution": "부천세종병원",
-   "sourceDir": "web",
-   "fileName": "h-bucheonsejongbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/CHZF2bvQxKefFo_Nm8UAgO4qXhELR06CsNrSRy_jNlNttn_GA6nsARHMsTJLs_0Vu7l4pgWSmKYIGVrTKWJ8LMrwf0grWIO-myhbiD0or_EfW51mQtdcMA0ralROtSAG16MlnoFhziR8P_j97dyJ4A.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%B6%80%EC%B2%9C%EC%84%B8%EC%A2%85%EB%B3%91%EC%9B%90",
+   "alt": "부천세종병원 로고",
+   "fileName": "h-bucheonsejongbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://www.sejongh.co.kr/site.png",
-   "pageUrl": "http://www.sejongh.co.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-bupyeongserimbyeongwon": {
+  "bupyeong-serim-hospital": {
    "institution": "부평세림병원",
    "sourceDir": "web",
    "fileName": "h-bupyeongserimbyeongwon/cand0.png",
@@ -922,7 +933,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-bundangseouldaehakgyobyeongwon": {
+  "seoul-national-university-bundang-hospital": {
    "institution": "분당서울대학교병원",
    "sourceDir": 0,
    "fileName": "분당서울대학교병원.svg",
@@ -930,7 +941,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-bhshanseobyeongwon": {
+  "bhs-hanseo-hospital": {
    "institution": "비에이치에스한서병원",
    "sourceDir": "web",
    "fileName": "h-bhshanseobyeongwon/cand0.gif",
@@ -941,27 +952,31 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-bitgoeuljeonnamdaehakgyobyeongwon": {
+  "chonnam-national-university-bitgoeul-hospital": {
    "institution": "빛고을전남대학교병원",
-   "sourceDir": 0,
-   "fileName": "빛고을전남대학교병원.jpg",
-   "matchedBy": "빛고을전남병원",
-   "manual": false,
-   "copiedExt": ".jpg"
-  },
-  "h-saneopanjeonbogeonyeonguwon": {
-   "institution": "산업안전보건연구원",
-   "sourceDir": "web",
-   "fileName": "h-saneopanjeonbogeonyeonguwon/h6.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/Tg4RPx8QqGhNJMyjv4sRaDa_TdfWnz356aTw5N9cF4SQIps6CO1BKiMhvulP-IKi-iYtIXp3qgM_r9IcrZW1sEhvuZ9AQiHiAgIHIwYmG5EUz1U4em6oVlHA-AJWGu6TU7WXzaOYNJrCIp938uGKNA.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%B9%9B%EA%B3%A0%EC%9D%84%EC%A0%84%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90%EB%B3%91%EC%9B%90",
+   "alt": "빛고을전남대학교병원 로고",
+   "fileName": "h-bitgoeuljeonnamdaehakgyobyeongwon/n5.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://kosha.or.kr/images/common/logo2.png",
-   "pageUrl": "https://kosha.or.kr/landing",
-   "retrievedOn": "2026-11-09",
-   "note": "자체 로고 대신 운영 기관인 한국산업안전보건공단 로고를 쓴다.",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-samseongseoulbyeongwon": {
+  "occupational-safety-and-health-research-institute": {
+   "institution": "산업안전보건연구원",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/8ndrY2uHS3S10aNnesMiGCC4GaTWNsjTTVnfTVqrL33H9zCEcwqEPqNMikie2yPOHled-s95IabIrIUAKKcvXAe0I-aOqHun_IsygEQIk_jryIy7fldd7NfC81FcfJOGOIQz1w-xe--CoAQl_c-LTA.svg",
+   "pageUrl": "https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EA%B3%B5%EB%8B%A8",
+   "alt": "한국산업안전보건공단 로고",
+   "fileName": "h-saneopanjeonbogeonyeonguwon/n2.svg",
+   "matchedBy": "manual-review",
+   "manual": true,
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
+  },
+  "samsung-medical-center": {
    "institution": "삼성서울병원",
    "sourceDir": 0,
    "fileName": "삼성서울병원.svg",
@@ -969,7 +984,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-busansamyukbyeongwon": {
+  "sahmyook-busan-adventist-hospital": {
    "institution": "삼육부산병원",
    "sourceDir": "web",
    "fileName": "h-busansamyukbyeongwon/h1.svg",
@@ -980,19 +995,18 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".svg"
   },
-  "h-samyukseoulbyeongwon": {
+  "sahmyook-seoul-adventist-hospital": {
    "institution": "삼육서울병원",
    "sourceDir": "web",
-   "fileName": "h-samyukseoulbyeongwon/browser0.png",
+   "sourceUrl": "https://www.symcs.co.kr/img/main_logo.svg",
+   "pageUrl": "https://www.symcs.co.kr/",
+   "fileName": "h-samyukseoulbyeongwon/pick.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.symcs.co.kr/",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-sangjujeoksipjabyeongwon": {
+  "sangju-red-cross-hospital": {
    "institution": "상주적십자병원",
    "sourceDir": "web",
    "fileName": "h-sangjujeoksipjabyeongwon/h3.svg",
@@ -1004,7 +1018,7 @@
    "note": "적십자병원은 대한적십자사 표장을 쓴다(대한적십자사 누리집의 로고).",
    "copiedExt": ".svg"
   },
-  "h-seouldaehakgyobyeongwon": {
+  "seoul-national-university-hospital": {
    "institution": "서울대학교병원",
    "sourceDir": 0,
    "fileName": "서울대학교병원.svg",
@@ -1012,7 +1026,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-seouldaehakgyobogeondaehakwon": {
+  "seoul-national-university-graduate-school-of-public-health": {
    "institution": "서울대학교보건대학원",
    "sourceDir": 0,
    "fileName": "서울대학교.svg",
@@ -1021,18 +1035,19 @@
    "note": "대학원 자체 로고가 없어 소속 대학교 로고를 쓴다.",
    "copiedExt": ".svg"
   },
-  "h-seouldaehakgyochigwabyeongwon": {
+  "seoul-national-university-dental-hospital": {
    "institution": "서울대학교치과병원",
-   "sourceDir": "web",
-   "fileName": "h-seouldaehakgyochigwabyeongwon/h1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/Igz-xw4MH63_Qpk8LY2zfDoUMfzkBWe9NcegxedAR7ovHQI6eBL8nR7UK0A4GpzgfMfI0SP3Fzktk3vLlgXwnjB6O00CErcu9b-36bC_ZpPmkSVyRPygjUmRGheI5SBr4W3zhJ--LcYfJE0y57pCHw.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90",
+   "alt": "서울대학교치과병원 로고",
+   "fileName": "h-seouldaehakgyochigwabyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.snudh.org/static/img/gw/intro/logo.png",
-   "pageUrl": "https://www.snudh.org/",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-seoulseongsimbyeongwon": {
+  "seoul-sacred-heart-general-hospital": {
    "institution": "서울성심병원",
    "sourceDir": "web",
    "fileName": "h-seoulseongsimbyeongwon/cand0.svg",
@@ -1043,19 +1058,19 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-seouljeoksipjabyeongwon": {
+  "seoul-red-cross-hospital": {
    "institution": "서울적십자병원",
-   "sourceDir": "web",
-   "fileName": "h-seouljeoksipjabyeongwon/topcrop.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/zL-Ec7DXww4NbC_TA1N30PfimjPpjyaGWnziwbpxlEBdSoewaqs29ETkDFBdTF9DCpsQlWey7TVDdDI75QRsSwLZAZ87729HSXoq8yUrFEySHhGvI2OqOQL3q4SZI9Qqpt4hzkjuU8Aoa5GGzGCDNQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EC%A0%81%EC%8B%AD%EC%9E%90%EB%B3%91%EC%9B%90",
+   "alt": "서울적십자병원 로고",
+   "fileName": "h-seouljeoksipjabyeongwon/n3.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.rch.or.kr/web/rchseoul/main/",
-   "capture": "브라우저로 연 공식 누리집 첫 화면(팝업 제거)에서 로고 부분을 사람이 잘라 냄",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-seoulteukbyeolsidongbubyeongwon": {
+  "seoul-metropolitan-city-dongbu-hospital": {
    "institution": "서울특별시 동부병원",
    "sourceDir": "web",
    "fileName": "h-seoulteukbyeolsidongbubyeongwon/browser1.png",
@@ -1067,7 +1082,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-seoulteukbyeolsiboramaebyeongwon": {
+  "smg-snu-boramae-medical-center": {
    "institution": "서울특별시보라매병원",
    "sourceDir": 0,
    "fileName": "서울특별시보라매병원.svg",
@@ -1075,19 +1090,19 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-seoulteukbyeolsiseonambyeongwon": {
+  "seoul-metropolitan-city-seonam-hospital": {
    "institution": "서울특별시서남병원",
-   "sourceDir": "web",
-   "fileName": "h-seoulteukbyeolsiseonambyeongwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/L2MxxJHG5dMkgoPxPHvFTiB5IYiX2X5MRct7sfZMNR-aPtG6brl4s1-vlvlpNtNDdtlWXSnQunXDb93_vN8qDICu-AbPuaJwi0xiOTv99UF4C5u8Lngyt8AIvgIQVqoPZ0hKjUnUySTiXT7ZDpDIgw.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%9C%EB%82%A8%EB%B3%91%EC%9B%90",
+   "alt": "서울특별시 서남병원 로고",
+   "fileName": "h-seoulteukbyeolsiseonambyeongwon/n4.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.seoulsnh.or.kr/",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-seoulteukbyeolsiseobukbyeongwon": {
+  "seoul-metropolitan-city-seobuk-hospital": {
    "institution": "서울특별시서북병원",
    "sourceDir": "web",
    "fileName": "h-seoulteukbyeolsiseobukbyeongwon/browser0.png",
@@ -1099,26 +1114,19 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-seoulteukbyeolsiseouluiryowon": {
+  "seoul-medical-center": {
    "institution": "서울특별시서울의료원",
-   "sourceDir": "web",
-   "fileName": "h-seoulteukbyeolsiseouluiryowon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/vCPrSCSURxZ1ovh1dsdr_PgK3y66TdrtS9eJ9bBkFsCgUHmvVM6MNtyuemUwoWoaw0P5Q4hrQD4zMWgGvuLU2GIUtQmPSRSG-zfYAEyrMaCvtZq9Xg0UI3Jj85B4SkTDtVKhbzeG3moJYaW6hYzUbQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%9C%EC%9A%B8%EC%9D%98%EB%A3%8C%EC%9B%90",
+   "alt": "서울특별시 서울의료원 로고",
+   "fileName": "h-seoulteukbyeolsiseouluiryowon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.seoulmc.or.kr/site/kr/index.jsp",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg",
-   "crop": [
-    0,
-    2,
-    300,
-    118
-   ],
-   "note": "캡처에 함께 잡힌 페이지 구분선을 잘라 냈다."
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-seoulteukbyeolsieunpyeongbyeongwon": {
+  "seoul-metropolitan-city-eunpyeong-hospital": {
    "institution": "서울특별시은평병원",
    "sourceDir": "web",
    "fileName": "h-seoulteukbyeolsieunpyeongbyeongwon/h3.png",
@@ -1129,37 +1137,31 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-seonggarolrobyeongwon": {
+  "st-carollo-hospital": {
    "institution": "성가롤로병원",
-   "sourceDir": "web",
-   "fileName": "h-seonggarolrobyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/WoB8rVKuuViq-eCC85H2t4RjeTds2oZ83JcViNcGtAJtf6C7AMw9Z7SvhFVQ8vuSA2zHUUbSq5_n6n2NaLdzWaQFmmRfBjOSeyxe4W62o4z6tpF1Y4ImUBxGcVRS7VgBkZglWKg7Q4gCtZabLnWoGw.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%84%B1%EA%B0%80%EB%A1%A4%EB%A1%9C%EB%B3%91%EC%9B%90",
+   "alt": "성가롤로병원 로고",
+   "fileName": "h-seonggarolrobyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.stcarollo.or.kr/img/layout/logo.png",
-   "pageUrl": "https://www.stcarollo.or.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-seongnamsiuiryowon": {
+  "seongnam-citizens-medical-center": {
    "institution": "성남시의료원",
-   "sourceDir": "web",
-   "fileName": "h-seongnamsiuiryowon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/DAjvNfyQ1zFUV05z2k5oxmy-vTcGzIeAr0zZaUFCcqCDBEJPOrWz3RkmTkIqGKVQoyxIayZm6bknMcnee57NODEECnPBb6xY6M9FoCc5qZ5hD0HsWR7M0YMgcMHJ_sNO1VBT97fuKwxXR9B-3-_51Q.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%84%B1%EB%82%A8%EC%8B%9C%EC%9D%98%EB%A3%8C%EC%9B%90",
+   "alt": "성남시의료원 로고",
+   "fileName": "h-seongnamsiuiryowon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.scmc.kr/",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg",
-   "crop": [
-    0,
-    22,
-    392,
-    140
-   ],
-   "note": "캡처 아래쪽 페이지 구분선과 위쪽 배경 그라데이션을 잘라 냈다."
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gangdongseongsimbyeongwon": {
+  "kangdong-sacred-heart-hospital": {
    "institution": "성심의료재단강동성심병원",
    "sourceDir": "web",
    "fileName": "h-gangdongseongsimbyeongwon/cand1.svg",
@@ -1170,7 +1172,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-seongaebyeongwon": {
+  "sungae-hospital": {
    "institution": "성애의료재단 성애병원",
    "sourceDir": "web",
    "fileName": "h-seongaebyeongwon/cand0.png",
@@ -1181,16 +1183,15 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-sejongchungnamdaehakgyobyeongwon": {
+  "chungnam-national-university-sejong-hospital": {
    "institution": "세종충남대학교병원",
    "sourceDir": 0,
-   "fileName": "세종충남대학교병원.jpg",
-   "matchedBy": "manual",
+   "fileName": "세종충남대학교병원.svg",
+   "matchedBy": "manual-review",
    "manual": true,
-   "note": "svg 원본은 둘레 여백이 커서 화면에서 작게 보여 같은 로고의 jpg 를 여백을 잘라 쓴다.",
-   "copiedExt": ".jpg"
+   "copiedExt": ".svg"
   },
-  "h-suncheonhyangdaehakgyobusokgumibyeongwon": {
+  "soonchunhyang-university-hospital-gumi": {
    "institution": "순천향대학교 부속 구미병원",
    "sourceDir": 0,
    "fileName": "순천향대학교구미병원.svg",
@@ -1198,7 +1199,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-suncheonhyangdaehakgyobusokseoulbyeongwon": {
+  "soonchunhyang-university-hospital-seoul": {
    "institution": "순천향대학교 부속 서울병원",
    "sourceDir": 0,
    "fileName": "순천향대학교서울병원.svg",
@@ -1206,7 +1207,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-suncheonhyangdaehakgyobusokcheonanbyeongwon": {
+  "soonchunhyang-university-hospital-cheonan": {
    "institution": "순천향대학교부속 천안병원",
    "sourceDir": 0,
    "fileName": "순천향대학교천안병원.svg",
@@ -1214,7 +1215,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-suncheonhyangdaehakgyobusokbucheonbyeongwon": {
+  "soonchunhyang-university-hospital-bucheon": {
    "institution": "순천향대학교부속부천병원",
    "sourceDir": 0,
    "fileName": "순천향대학교부천병원.svg",
@@ -1222,7 +1223,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-silroamangwabyeongwon": {
+  "siloam-eye-hospital": {
    "institution": "실로암안과병원",
    "sourceDir": "web",
    "fileName": "h-silroamangwabyeongwon/cand0.png",
@@ -1233,18 +1234,19 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-asanchungmubyeongwon": {
+  "asan-chungmu-hospital": {
    "institution": "아산충무병원",
-   "sourceDir": "web",
-   "fileName": "h-asanchungmubyeongwon/h4.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/593Sof63ZE6C1DTBynl22sjKJlCnBbMrVHl-fWDhtKMsQSNzyO4fhaSt1MBLPG0j5tQsr_31H2nhfiE6rZGQUw.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%98%81%EC%84%9C%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8%20%EC%95%84%EC%82%B0%EC%B6%A9%EB%AC%B4%EB%B3%91%EC%9B%90",
+   "alt": "아산충무병원-로고mini",
+   "fileName": "h-asanchungmubyeongwon/n3.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.asancm.co.kr/static/common/images/logo.6b9318b55184.png",
-   "pageUrl": "https://www.asancm.co.kr/",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-ajudaehakgyobyeongwon": {
+  "ajou-university-hospital": {
    "institution": "아주대학교병원",
    "sourceDir": 0,
    "fileName": "아주대학교병원.svg",
@@ -1252,18 +1254,19 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-andongseongsobyeongwon": {
+  "andong-sungso-hospital": {
    "institution": "안동성소병원",
-   "sourceDir": "web",
-   "fileName": "h-andongseongsobyeongwon/cand0.gif",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/weffHZ0cfriyx5UiVRFnSVJDG5QztRb0fIIPns5NNQDylebityfMhIQ8e9R0Slivpubb_XffDmR4qUqIkz8EbvkmaWszUmBdTSqa-2mN4sK2GhOGrj0TEoJn-4REZhp_zgLdrnUS0Iow-5xQ2tUlrw.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%95%88%EB%8F%99%EC%84%B1%EC%86%8C%EB%B3%91%EC%9B%90",
+   "alt": "안동성소병원 로고",
+   "fileName": "h-andongseongsobyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.sungso.com/main_images/logo2.gif",
-   "pageUrl": "https://www.sungso.com/index_main.html",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-yangsanbyeongwon": {
+  "yangsan-neuro-psychiatric-hospital": {
    "institution": "양산병원",
    "sourceDir": "web",
    "fileName": "h-yangsanbyeongwon/cand1.svg",
@@ -1274,7 +1277,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-yangsanbusandaehakgyobyeongwon": {
+  "pusan-national-university-yangsan-hospital": {
    "institution": "양산부산대학교병원",
    "sourceDir": 0,
    "fileName": "양산부산대학교병원.svg",
@@ -1304,7 +1307,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".jpg"
   },
-  "h-yeonsedaehakgyowonjusebeuranseugidokbyeongwon": {
+  "wonju-severance-christian-hospital": {
    "institution": "연세대학교 원주세브란스기독병원",
    "sourceDir": 1,
    "fileName": "원주세브란스기독병원.svg",
@@ -1312,7 +1315,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-yeonsedaehakgyouigwadaehakyonginsebeuranseubyeongwon": {
+  "yongin-severance-hospital": {
    "institution": "연세대학교 의과대학 용인세브란스병원",
    "sourceDir": 0,
    "fileName": "용인세브란스병원.svg",
@@ -1320,7 +1323,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-yeonsedaehakgyobogeondaehakwon": {
+  "yonsei-university-graduate-school-of-public-health": {
    "institution": "연세대학교보건대학원",
    "sourceDir": 0,
    "fileName": "연세대학교.svg",
@@ -1329,7 +1332,7 @@
    "note": "대학원 자체 로고가 없어 소속 대학교 로고를 쓴다.",
    "copiedExt": ".svg"
   },
-  "h-yeonsedaehakgyouigwadaehakgangnamsebeuranseubyeongwon": {
+  "gangnam-severance-hospital": {
    "institution": "연세대학교의과대학 강남세브란스병원",
    "sourceDir": 0,
    "fileName": "강남세브란스병원.svg",
@@ -1337,7 +1340,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-yeonsedaehakgyouigwadaehaksebeuranseubyeongwon": {
+  "severance-hospital": {
    "institution": "연세대학교의과대학세브란스병원",
    "sourceDir": 0,
    "fileName": "세브란스병원.svg",
@@ -1345,7 +1348,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-yeonsedaehakgyochigwadaehakchigwabyeongwon": {
+  "yonsei-university-dental-hospital": {
    "institution": "연세대학교치과대학치과병원",
    "sourceDir": "web",
    "fileName": "h-yeonsedaehakgyochigwadaehakchigwabyeongwon/h1.png",
@@ -1356,7 +1359,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-yeongnamdaehakgyobyeongwon": {
+  "yeungnam-university-medical-center": {
    "institution": "영남대학교병원",
    "sourceDir": 0,
    "fileName": "영남대학교병원.svg",
@@ -1364,7 +1367,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-yeongnamdaehakgyouigwadaehakbusokyeongcheonbyeongwon": {
+  "yeungnam-university-yeongcheon-hospital": {
    "institution": "영남대학교의과대학부속영천병원",
    "sourceDir": 0,
    "fileName": "영남대학교영천병원.svg",
@@ -1372,16 +1375,17 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-yeongdobyeongwon": {
+  "young-do-hospital": {
    "institution": "영도병원",
-   "sourceDir": "web",
-   "fileName": "h-yeongdobyeongwon/cand0.jpg",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/4jyr2hUqhQxNBaqV8DXZ8a7ZJuRTKPqI2Ais4zMGk6tZEAb1ZMIvGPFbvOUQETmDSqlg61vFVcG0yhlLX5qkwrke2OJCXbpM3UV8yU8VpNYWfLFsNQboFSUqOSnhsYvk6uT8BD71aUCQ9853R3cViQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%98%81%EB%8F%84%EB%B3%91%EC%9B%90",
+   "alt": "영도병원 로고",
+   "fileName": "h-yeongdobyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.ydh.co.kr/images/common/logo.jpg",
-   "pageUrl": "https://www.ydh.co.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
   "h-osanhangukbyeongwon": {
    "institution": "오산한국병원",
@@ -1394,7 +1398,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-yonginjeongsinbyeongwon": {
+  "yongin-mental-hospital": {
    "institution": "용인정신병원",
    "sourceDir": "web",
    "fileName": "h-yonginjeongsinbyeongwon/h1.png",
@@ -1405,7 +1409,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-wongwangdaehakgyodaejeonchigwabyeongwon": {
+  "wonkwang-university-daejeon-dental-hospital": {
    "institution": "원광대학교 대전치과병원",
    "sourceDir": "web",
    "fileName": "h-wongwangdaehakgyodaejeonchigwabyeongwon/h1.gif",
@@ -1416,7 +1420,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".jpg"
   },
-  "h-wongwangdaehakgyouigwadaehaksanbonbyeongwon": {
+  "wonkwang-university-sanbon-hospital": {
    "institution": "원광대학교 산본병원",
    "sourceDir": "web",
    "fileName": "h-wongwangdaehakgyouigwadaehaksanbonbyeongwon/cand0.png",
@@ -1427,18 +1431,19 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-wongwangdaehakgyochigwabyeongwon": {
+  "wonkwang-university-dental-hospital": {
    "institution": "원광대학교 치과병원",
-   "sourceDir": "web",
-   "fileName": "h-wongwangdaehakgyochigwabyeongwon/h1.gif",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/HoBZYq90DgyvzN-ZE8Z2nju0qQVJ4jb_FNi3dS1PSmHKm0zeEamox6DchMVWewhb5AJzsRvPGpYapKP-TZiIpnuP4n8XLeUI5q38BRt4qp3mZ9wlc620dq81eztkJcgoCR1DVkCYHdhAtNYF7eZ7Pg.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90",
+   "alt": "원광대학교 치과병원 로고",
+   "fileName": "h-wongwangdaehakgyochigwabyeongwon/n3.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://www.wkdh.ac.kr/img/topmenu/logo.gif",
-   "pageUrl": "http://www.wkdh.ac.kr/",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-wongwangdaehakgyobyeongwon": {
+  "wonkwang-university-hospital": {
    "institution": "원광대학교병원",
    "sourceDir": 0,
    "fileName": "원광대학교병원.svg",
@@ -1446,16 +1451,17 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-wongwangdaehakgyochigwadaehaksanbonchigwabyeongwon": {
+  "wonkwang-university-sanbon-dental-hospital": {
    "institution": "원광대학교치과대학산본치과병원",
-   "sourceDir": "web",
-   "fileName": "h-wongwangdaehakgyochigwadaehaksanbonchigwabyeongwon/h1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/HoBZYq90DgyvzN-ZE8Z2nju0qQVJ4jb_FNi3dS1PSmHKm0zeEamox6DchMVWewhb5AJzsRvPGpYapKP-TZiIpnuP4n8XLeUI5q38BRt4qp3mZ9wlc620dq81eztkJcgoCR1DVkCYHdhAtNYF7eZ7Pg.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90",
+   "alt": "원광대학교 치과병원 로고",
+   "fileName": "h-wongwangdaehakgyochigwadaehaksanbonchigwabyeongwon/n3.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://www.sbdh.co.kr/img/logo_footer.png",
-   "pageUrl": "http://www.sbdh.co.kr/",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
   "h-gyeyouiryojaedangyeyobyeongwon": {
    "institution": "의료법인 계요의료재단 계요병원",
@@ -1469,7 +1475,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-gilbyeongwon": {
+  "gachon-university-gil-medical-center": {
    "institution": "의료법인 길의료재단 길병원",
    "sourceDir": 0,
    "fileName": "가천대길병원.svg",
@@ -1477,18 +1483,19 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-noksanuiryojaedandongsuwonbyeongwon": {
+  "dongsuwon-general-hospital": {
    "institution": "의료법인 녹산의료재단동수원병원",
-   "sourceDir": "web",
-   "fileName": "h-noksanuiryojaedandongsuwonbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/o3HvFP0oXx1KprcVEApK6jEYkKTCVICRsM-6PXgEYS5V-DGjxZkFrVwmqcv0FFf9z52x9xcnBOjpV5Pb7CHpt_GuJ97J3iAym1AlUSBV4Kl5aWAAvMFN-XEv7Gb6JImPRCu67HUZoTMTlZPCaS2fgg.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%8F%99%EC%88%98%EC%9B%90%EB%B3%91%EC%9B%90",
+   "alt": "동수원병원 로고",
+   "fileName": "h-noksanuiryojaedandongsuwonbyeongwon/n8.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.dswhosp.co.kr/common/img/layout/logo_color.png",
-   "pageUrl": "https://www.dswhosp.co.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-daeuuiryojaedandaeubyeongwon": {
+  "daewoo-general-hospital": {
    "institution": "의료법인 대우의료재단대우병원",
    "sourceDir": "web",
    "fileName": "h-daeuuiryojaedandaeubyeongwon/cand0.png",
@@ -1499,18 +1506,19 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-donggangbyeongwon": {
+  "dongkang-hospital": {
    "institution": "의료법인 동강의료재단 동강병원",
-   "sourceDir": "web",
-   "fileName": "h-donggangbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/ZgDblqw9OvY_3YnffakP2MZY_RJGpqu5WKBPTq0H8zVGrVXZCqC3iiJThdfNcnghVCiL5GZMujkSzq7mgyCbogShUeYS1G7D5QNgJzAMsjV9llln3HzvLTGxonCSAN-GlTXXaIAllU5hYyN-IE6pvw.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%8F%99%EA%B0%95%EB%B3%91%EC%9B%90",
+   "alt": "동강병원 로고",
+   "fileName": "h-donggangbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.dkmc.or.kr/images/common/logo_head.png",
-   "pageUrl": "https://www.dkmc.or.kr/index.php",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-hwahongbyeongwon": {
+  "hwahong-hospital": {
    "institution": "의료법인 명인의료재단 화홍병원",
    "sourceDir": "web",
    "fileName": "h-hwahongbyeongwon/h1.svg",
@@ -1521,18 +1529,19 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".svg"
   },
-  "h-jecheonmyeongjibyeongwon": {
+  "jecheon-myongji-hospital": {
    "institution": "의료법인 명지의료재단 명지병원",
-   "sourceDir": "web",
-   "fileName": "h-jecheonmyeongjibyeongwon/cand1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/JJXianDViZ2_JPZIi4B4WA9I2OPxLHfw0FlMGjx-HB7SkhqVWFSakSSr5pOvFwoxSpgVqICHa8Fckv9V050-zDNX8te6obR8Ks-ZVGSKTYPhaY1UKoAz_g06qIFVYuxEFQky2VFfntHtQQPusw37tg.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%AA%85%EC%A7%80%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8%20%EB%AA%85%EC%A7%80%EB%B3%91%EC%9B%90",
+   "alt": "명지병원 로고",
+   "fileName": "h-jecheonmyeongjibyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://www.jcmj.co.kr/web/theme/d_nanum/html/image/top_logo.png",
-   "pageUrl": "http://www.jcmj.co.kr/web/index.php",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-saebitangwabyeongwon": {
+  "saevit-eye-center": {
    "institution": "의료법인 세경의료재단 새빛안과병원",
    "sourceDir": "web",
    "fileName": "h-saebitangwabyeongwon/cand0.png",
@@ -1543,7 +1552,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-yeongseouiryojaedancheonanchungmubyeongwon": {
+  "cheonan-chungmu-hospital": {
    "institution": "의료법인 영서의료재단 천안충무병원",
    "sourceDir": "web",
    "fileName": "h-yeongseouiryojaedancheonanchungmubyeongwon/cand0.png",
@@ -1554,7 +1563,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-sejongbyeongwon": {
+  "nk-sejong-hospital": {
    "institution": "의료법인 영제 의료재단 엔케이세종병원",
    "sourceDir": "web",
    "fileName": "h-sejongbyeongwon/h1.png",
@@ -1565,19 +1574,19 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".jpg"
   },
-  "h-yeonghunuiryojaedandaejeonseonbyeongwon": {
+  "daejeon-sun-hospital": {
    "institution": "의료법인 영훈의료재단 대전선병원",
-   "sourceDir": "web",
-   "fileName": "h-yeonghunuiryojaedandaejeonseonbyeongwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/XZdUOWJ9__Z-yCq0EDOFoNi0kKQxk9xP0eY-zaJ4Qo_8gLiZoHNiFkNSlG4gk58pONFzlRfamixLzI-3xSXrnBUWeZsMGwTgZ3TCQwDFhHyeAPhAIW7PChe7N2onxCbWf4R6rze9duazPhCyAsiudQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%98%81%ED%9B%88%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8%20%EB%8C%80%EC%A0%84%EC%84%A0%EB%B3%91%EC%9B%90",
+   "alt": "영훈의료재단 대전선병원 로고",
+   "fileName": "h-yeonghunuiryojaedandaejeonseonbyeongwon/n5.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.sunhospital.com/main.html",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-ongeurupuiryojaedanonbyeongwon": {
+  "on-hospital": {
    "institution": "의료법인 온병원그룹의료재단 온병원",
    "sourceDir": "web",
    "fileName": "h-ongeurupuiryojaedanonbyeongwon/cand0.png",
@@ -1588,30 +1597,31 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-joteunganganbyeongwon": {
+  "good-gang-an-hospital": {
    "institution": "의료법인 은성의료재단 좋은강안병원",
-   "sourceDir": "web",
-   "fileName": "h-joteunganganbyeongwon/topcrop.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/TIc5tDqq4wLRhCFh4UxnFlSSvvJrjyxa-kXEnJI5Kaa-mac0rlT7WEpRt_imMXcfSzhrkxl2S27DNjuDqTquhH8AWocGSlpmsd5q6kSvmwuRiAUIGkummwqv6m8StApFnemUEH6bLdz9wDLzNQTtDw.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%A2%8B%EC%9D%80%EA%B0%95%EC%95%88%EB%B3%91%EC%9B%90",
+   "alt": "좋은강안병원 로고",
+   "fileName": "h-joteunganganbyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "http://gang-an.or.kr/",
-   "capture": "브라우저로 연 공식 누리집 첫 화면(팝업 제거)에서 로고 부분을 사람이 잘라 냄",
-   "retrievedOn": "2026-11-03",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-joteunsamseonbyeongwon": {
+  "good-samsun-hospital": {
    "institution": "의료법인 은성의료재단 좋은삼선병원",
-   "sourceDir": "web",
-   "fileName": "h-joteunsamseonbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/oa13j7BrAc_-FdDkB04fL0FGXefaFjsXTK1IGVtohXMlV4qoSDGhPn5tZio0ge1pGxISxdXU2JZNU3PVYfjdykt07Hp299lkqiWEoQo4GHw_EGbMMhJqZi2L6dIUjN9wmNVzmtlINcHRsPg2iczDOg.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%A2%8B%EC%9D%80%EC%82%BC%EC%84%A0%EB%B3%91%EC%9B%90",
+   "alt": "좋은삼선병원 로고",
+   "fileName": "h-joteunsamseonbyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.samsun.or.kr/samsun/images/layout/logo.png",
-   "pageUrl": "https://www.samsun.or.kr/samsun/main/main.do?mId=1",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-buminbyeongwon": {
+  "bumin-hospital-busan": {
    "institution": "의료법인 인당의료재단 부민병원",
    "sourceDir": "web",
    "fileName": "h-buminbyeongwon/cand0.png",
@@ -1622,7 +1632,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-haeundaebuminbyeongwon": {
+  "bumin-hospital-haeundae": {
    "institution": "의료법인 인당의료재단 해운대부민병원",
    "sourceDir": "web",
    "fileName": "h-haeundaebuminbyeongwon/browser0.png",
@@ -1634,7 +1644,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-incheonsarangbyeongwon": {
+  "incheon-sarang-hospital": {
    "institution": "의료법인 인천사랑병원",
    "sourceDir": "web",
    "fileName": "h-incheonsarangbyeongwon/cand0.gif",
@@ -1645,7 +1655,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-inhwajaedanhangukbyeongwon": {
+  "cheongju-hankook-general-hospital": {
    "institution": "의료법인 인화재단 한국병원",
    "sourceDir": "web",
    "fileName": "h-inhwajaedanhangukbyeongwon/cand0.gif",
@@ -1667,7 +1677,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-jeongsanjaedanhyoseongbyeongwon": {
+  "hyosung-hospital": {
    "institution": "의료법인 정산의료재단 효성병원",
    "sourceDir": "web",
    "fileName": "h-jeongsanjaedanhyoseongbyeongwon/cand0.png",
@@ -1689,7 +1699,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-wilseuginyeombyeongwon": {
+  "wiltse-memorial-hospital": {
    "institution": "의료법인 토마스의료재단 윌스기념병원",
    "sourceDir": "web",
    "fileName": "h-wilseuginyeombyeongwon/h1.gif",
@@ -1700,7 +1710,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".jpg"
   },
-  "h-hyeinuiryojaedanhangukbyeongwon": {
+  "hankook-general-hospital": {
    "institution": "의료법인 혜인의료재단 한국병원",
    "sourceDir": "web",
    "fileName": "h-hyeinuiryojaedanhangukbyeongwon/topcrop.png",
@@ -1712,30 +1722,31 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-rugauiryojaedannaeunbyeongwon": {
+  "naeun-hospital": {
    "institution": "의료법인루가의료재단 나은병원",
-   "sourceDir": "web",
-   "fileName": "h-rugauiryojaedannaeunbyeongwon/h10.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/9l4k2z63ZvEMYcLjrei01LNkw2UpCAIPRB1bPVdADiI-EKEFB4W_TUlAJzPVCTzdR-VkTVZH4sPrsZNQv7XkIbaZo-Pmj_Oi_U8hX2gea9TRCxVBbYiTWHv6F8wfF81pyWWeED1VhZZsR7k_gsBfQQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%82%98%EC%9D%80%EB%B3%91%EC%9B%90",
+   "alt": "나은병원 로고",
+   "fileName": "h-rugauiryojaedannaeunbyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.luga.co.kr/wp-content/uploads/2014/09/logo.png",
-   "pageUrl": "https://www.luga.co.kr/",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-myeongjibyeongwon": {
+  "myongji-hospital": {
    "institution": "의료법인명지의료재단명지병원",
-   "sourceDir": "web",
-   "fileName": "h-jecheonmyeongjibyeongwon/cand1.png",
-   "matchedBy": "manual",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/JJXianDViZ2_JPZIi4B4WA9I2OPxLHfw0FlMGjx-HB7SkhqVWFSakSSr5pOvFwoxSpgVqICHa8Fckv9V050-zDNX8te6obR8Ks-ZVGSKTYPhaY1UKoAz_g06qIFVYuxEFQky2VFfntHtQQPusw37tg.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%AA%85%EC%A7%80%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8%20%EB%AA%85%EC%A7%80%EB%B3%91%EC%9B%90",
+   "alt": "명지병원 로고",
+   "fileName": "h-myeongjibyeongwon/n1.svg",
+   "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://www.jcmj.co.kr/web/theme/d_nanum/html/image/top_logo.png",
-   "pageUrl": "http://www.jcmj.co.kr/web/index.php",
-   "retrievedOn": "2026-10-30",
-   "note": "공식 누리집(mjh.or.kr)이 robots.txt 로 수집을 막아, 같은 명지의료재단의 제천 명지병원 누리집에 있는 재단 공통 로고(명지병원)를 쓴다.",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-eichipeulreoseuyangjibyeongwon": {
+  "h-plus-yangji-hospital": {
    "institution": "의료법인서울효천의료재단 에이치플러스양지병원",
    "sourceDir": "web",
    "fileName": "h-eichipeulreoseuyangjibyeongwon/cand0.svg",
@@ -1746,7 +1757,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-ilsanchabyeongwon": {
+  "cha-ilsan-medical-center": {
    "institution": "의료법인성광의료재단일산차병원",
    "sourceDir": 0,
    "fileName": "일산차병원.svg",
@@ -1765,40 +1776,55 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-yeonghunuiryojaedanyuseongseonbyeongwon": {
+  "h-yeonggyeonguiryojaedanjeonjubyeongwon": {
+   "institution": "의료법인영경의료재단전주병원",
+   "sourceDir": "web",
+   "fileName": "h-yeonggyeonguiryojaedanjeonjubyeongwon/main_logo.png",
+   "matchedBy": "manual-review",
+   "manual": true,
+   "sourceUrl": "https://www.jjhospital.co.kr/img_up/shop_pds/jjhospital/farm/main_logo1779928700.png",
+   "pageUrl": "http://www.jjhospital.co.kr/main",
+   "retrievedOn": "2026-12-14",
+   "note": "SVG 원본 없음(누리집·나무위키 모두).",
+   "copiedExt": ".png"
+  },
+  "yuseong-sun-hospital": {
    "institution": "의료법인영훈의료재단 유성선병원",
-   "sourceDir": "web",
-   "fileName": "h-yeonghunuiryojaedanyuseongseonbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/S5GHhsoYb5540e1tgCnq4R84r4-2mmHW7TbjoBp-fZ9Zrr4LQLxumHzHyf17iSnIWyUMeunkYNKulz4cTiwk3PtHdHssOLsS6EvN2-lncvcKy1ck98b9XvAaK3zjYO1Q7xJVkNOQLY39Bijzhxc__g.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%98%81%ED%9B%88%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8%20%EC%9C%A0%EC%84%B1%EC%84%A0%EB%B3%91%EC%9B%90",
+   "alt": "영훈의료재단 유성선병원 로고",
+   "fileName": "h-yeonghunuiryojaedanyuseongseonbyeongwon/n4.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://yuseongsunhospital.com/img/common/logo_yu.png",
-   "pageUrl": "http://yuseongsunhospital.com/index.html",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gimpouribyeongwon": {
+  "gimpo-woori-hospital": {
    "institution": "의료법인우리의료재단김포우리병원",
-   "sourceDir": "web",
-   "fileName": "h-gimpouribyeongwon/h2.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/kupfdPQRGUmkIbUo7pP_QycHX8mwzcEdOQgFsSd7IIWLtzf1-wkbGUW47hJTwBlutVFQEiryeeJJ2IFAcouf6BrCYVtqwlDdxQwXGYsO8mqenpkPql17XJTWVhmeN6H-M2CWxUsmVx86TAs2BzEqjg.svg",
+   "pageUrl": "https://namu.wiki/w/%EA%B9%80%ED%8F%AC%EC%9A%B0%EB%A6%AC%EB%B3%91%EC%9B%90",
+   "alt": "김포우리병원 HI",
+   "fileName": "h-gimpouribyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.gwhospital.co.kr/images/common/f_logo.png",
-   "pageUrl": "https://www.gwhospital.co.kr/main/",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gimwonmukginyeombongsaengbyeongwon": {
+  "bongseng-memorial-hospital": {
    "institution": "의료법인정화의료재단 봉생기념병원",
-   "sourceDir": "web",
-   "fileName": "h-gimwonmukginyeombongsaengbyeongwon/h1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/T53A_SBn55CtCG8ZPp5h-4DiW32qwJnLFm3rUyMMMB-JHfyeJ76SatGDIyTXF7iB3zH5fQ5vsTmOxPLShQX1TtOIR1M8FUTXrYNsmtZQ5vKiD0ivNRJZrnQmAObzby3cnepOdTFfvcnZeu6IzNcxAw.svg",
+   "pageUrl": "https://namu.wiki/w/%EB%B4%89%EC%83%9D%EA%B8%B0%EB%85%90%EB%B3%91%EC%9B%90",
+   "alt": "봉생기념병원 로고",
+   "fileName": "h-gimwonmukginyeombongsaengbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://www.bsmh.or.kr/page/img/common/logo@2x.png",
-   "pageUrl": "http://www.bsmh.or.kr/page/main/",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-hanhangilangwabyeongwon": {
+  "hangil-eye-hospital": {
    "institution": "의료법인한길의료재단한길안과병원",
    "sourceDir": "web",
    "fileName": "h-hanhangilangwabyeongwon/cand0.png",
@@ -1809,19 +1835,32 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-cheongjuhanabyeongwon": {
-   "institution": "의료법인한마음의료재단하나병원",
-   "sourceDir": "web",
-   "fileName": "h-cheongjuhanabyeongwon/topcrop.png",
+  "yeosu-jeil-hospital": {
+   "institution": "의료법인한마음의료재단 여수제일병원",
+   "sourceDir": "namu",
+   "fileName": "yeosu-jeil-hospital/logo.png",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.cjhana.co.kr/main/index.php",
-   "capture": "브라우저로 연 공식 누리집 첫 화면에서 로고 부분을 사람이 잘라 냄",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "sourceUrl": "https://i.namu.wiki/i/4vvxTNNH8O9kChxVPMyRZI4ZiMZvq3NuExgVLSVnHeHGpIi_fFj9X2NKVt4YzzgRE71_PuajVHeotqb5ZciYYVkh5Z-mpWRvsMukZudM5w6mviYfyX0lANJVzu8rf9cpTtaHQI3MPXa5Clp9DwCo2A.webp",
+   "pageUrl": "https://namu.wiki/w/%EC%97%AC%EC%88%98%EC%A0%9C%EC%9D%BC%EB%B3%91%EC%9B%90",
+   "alt": "여수제일병원 로고",
+   "retrievedOn": "2026-12-14",
+   "note": "SVG 원본 없음(나무위키 그림은 webp, 누리집 미확인). webp 를 PNG 로 옮겨 씀.",
+   "copiedExt": ".png"
   },
-  "h-pohangsemyeonggidokbyeongwon": {
+  "hana-general-hospital": {
+   "institution": "의료법인한마음의료재단하나병원",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/IestT5LSQGAkIlPn5TbKbCpNuwX7thfi8uwrGhiO7WgO5ffWdpJolXhBuJ9w2rPuuQnGcrcPvexrejfsuGgtLZAZwdW6KWRmlhNKp3kj3tHBgAzks5Ga5wEcIlYcX8x0flkue-so_i3gJqKEJ8rIgg.svg",
+   "pageUrl": "https://namu.wiki/w/%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8%20%ED%95%98%EB%82%98%EB%B3%91%EC%9B%90",
+   "alt": "한마음의료재단 하나병원 로고",
+   "fileName": "h-cheongjuhanabyeongwon/n1.svg",
+   "matchedBy": "manual-review",
+   "manual": true,
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
+  },
+  "pohang-sm-christianity-hospital": {
    "institution": "의료법인한성재단포항세명기독병원",
    "sourceDir": "web",
    "fileName": "h-pohangsemyeonggidokbyeongwon/cand0.png",
@@ -1832,7 +1871,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-hanjeonuiryojaedanhanilbyeongwon": {
+  "hanil-general-hospital": {
    "institution": "의료법인한전의료재단 한일병원",
    "sourceDir": "web",
    "fileName": "h-hanjeonuiryojaedanhanilbyeongwon/browser0.png",
@@ -1851,7 +1890,7 @@
    "note": "캡처에 붙어 있던 대표전화 번호를 잘라 냈다.",
    "copiedExt": ".jpg"
   },
-  "h-ihwayeojadaehakgyouigwadaehakbusokmokdongbyeongwon": {
+  "ewha-womans-university-mokdong-hospital": {
    "institution": "이화여자대학교의과대학부속목동병원",
    "sourceDir": 0,
    "fileName": "이대목동병원.svg",
@@ -1859,7 +1898,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-ihwayeojadaehakgyouigwadaehakbusokseoulbyeongwon": {
+  "ewha-womans-university-seoul-hospital": {
    "institution": "이화여자대학교의과대학부속서울병원",
    "sourceDir": 0,
    "fileName": "이대서울병원.svg",
@@ -1867,7 +1906,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-injedaehakgyosanggyebaekbyeongwon": {
+  "inje-university-sanggye-paik-hospital": {
    "institution": "인제대학교 상계백병원",
    "sourceDir": 0,
    "fileName": "인제대학교상계백병원.svg",
@@ -1875,7 +1914,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-injedaehaeundaebaekbyeongwon": {
+  "inje-university-haeundae-paik-hospital": {
    "institution": "인제대학교 해운대백병원",
    "sourceDir": 0,
    "fileName": "인제대학교해운대백병원.svg",
@@ -1883,7 +1922,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-injedaehakgyobusanbaekbyeongwon": {
+  "inje-university-busan-paik-hospital": {
    "institution": "인제대학교부산백병원",
    "sourceDir": 0,
    "fileName": "인제대학교부산백병원.svg",
@@ -1891,7 +1930,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-injedaehakgyoilsanbaekbyeongwon": {
+  "inje-university-ilsan-paik-hospital": {
    "institution": "인제대학교일산백병원",
    "sourceDir": 0,
    "fileName": "인제대학교일산백병원.svg",
@@ -1899,30 +1938,31 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-incheongwangyeoksiuiryowon": {
+  "incheon-medical-center": {
    "institution": "인천광역시의료원",
-   "sourceDir": "web",
-   "fileName": "h-incheongwangyeoksiuiryowon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/xw_iu1Ex7RN3PUyBTioI7lmVHjNKFNFy2TM28ZkGekpPDbYkFqRJ0I9f7D_98086EFUaMpOa7ZGjZJ2u8JLRRPqAMkhb4uzk3yWBeZrhwLv5h4AAD9YSAuUI3sPtQWN2VsRfMQIh5LW-XP2WUgn9Pw.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%EC%9D%98%EB%A3%8C%EC%9B%90",
+   "alt": "인천광역시의료원 로고",
+   "fileName": "h-incheongwangyeoksiuiryowon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.icmc.or.kr/images/common/head_logo2.png",
-   "pageUrl": "https://www.icmc.or.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-incheonsejongbyeongwon": {
+  "incheon-sejong-hospital": {
    "institution": "인천세종병원",
-   "sourceDir": "web",
-   "fileName": "h-incheonsejongbyeongwon/browser0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/qEkYzlQ2uVAApjaKC7X-KPgy9ermdWVfw1zAODkFACwvOMl3tlgHfdK2MLJ_OkmMkeZS3up3RAs75FI_07fVZEbm-SFp4FAK0uacZqwLwO3Yk7oxfyfbKdWi4m5QHevLo0_ksF1-R6VoeOsX34yueA.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%9D%B8%EC%B2%9C%EC%84%B8%EC%A2%85%EB%B3%91%EC%9B%90",
+   "alt": "인천세종병원 HI",
+   "fileName": "h-incheonsejongbyeongwon/n0.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://incheon.sejongh.co.kr/",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-inhadaehakgyouigwadaehakbusokbyeongwon": {
+  "inha-university-hospital": {
    "institution": "인하대학교의과대학부속병원",
    "sourceDir": 0,
    "fileName": "인하대병원.svg",
@@ -1930,7 +1970,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-jeongeupasanbyeongwon": {
+  "jeongeup-asan-hospital": {
    "institution": "재단법인 아산사회복지재단 정읍아산병원",
    "sourceDir": "web",
    "fileName": "h-jeongeupasanbyeongwon/topcrop.png",
@@ -1942,7 +1982,7 @@
    "retrievedOn": "2026-11-03",
    "copiedExt": ".jpg"
   },
-  "h-seoulasanbyeongwon": {
+  "asan-medical-center": {
    "institution": "재단법인아산사회복지재단 서울아산병원",
    "sourceDir": 0,
    "fileName": "서울아산병원.svg",
@@ -1950,18 +1990,19 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-yesubyeongwon": {
+  "presbyterian-medical-center": {
    "institution": "재단법인예수병원유지재단예수병원",
-   "sourceDir": "web",
-   "fileName": "h-yesubyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/P6_xzA_WhZROnNkFzzxAIOxy8PSRl6qH01KYkgfhhmOYPKVKDOeIbPnkdtOV2eDpywxjbvFNCj59YQWhAzIxJumI2y0nyHDu700-tiyFbYlv_zDGrEMToMmCD9ydjdbOQm9ix_-VZOe2AVK6nrNvuQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%98%88%EC%88%98%EB%B3%91%EC%9B%90",
+   "alt": "예수병원 로고",
+   "fileName": "h-yesubyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://www.jesushospital.com/assets/images/kor/common/header-logo-2022(2).png",
-   "pageUrl": "http://www.jesushospital.com/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-merinolbyeongwon": {
+  "maryknoll-hospital": {
    "institution": "재단법인천주교부산교구유지재단 메리놀병원",
    "sourceDir": "web",
    "fileName": "h-merinolbyeongwon/cand0.svg",
@@ -1972,7 +2013,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-jeonnamdaehakgyobyeongwon": {
+  "chonnam-national-university-hospital": {
    "institution": "전남대학교병원",
    "sourceDir": 1,
    "fileName": "전남대학교병원.svg",
@@ -1980,18 +2021,19 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-jeonnamdaehakgyochigwabyeongwon": {
+  "chonnam-national-university-dental-hospital": {
    "institution": "전남대학교치과병원",
-   "sourceDir": "web",
-   "fileName": "h-jeonnamdaehakgyochigwabyeongwon/h2.jpg",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/dL3nH-fdo3cEpuIEtxX2kp0Gtd-aqm57Q97IuoWKI__JYrVLky1Qe9V26OAGsSva1l8N1siuSCstmN-aE0TIG8db91mrRw27FSUqz4dtn95krkFA1E_AQUIQZt-eN84HL-eBOvLn1pij3JzvFq6cvQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%A0%84%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90",
+   "alt": "전남대학교치과병원 로고",
+   "fileName": "h-jeonnamdaehakgyochigwabyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.cnudh.co.kr/sites/cnudh/images/common/logo.jpg",
-   "pageUrl": "https://www.cnudh.co.kr/intro.cs",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-jeonbukdaehakgyobyeongwon": {
+  "jeonbuk-national-university-hospital": {
    "institution": "전북대학교병원",
    "sourceDir": 0,
    "fileName": "전북대학교병원.svg",
@@ -1999,7 +2041,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-jeonbukdaehakgyochigwabyeongwon": {
+  "jeonbuk-national-university-dental-hospital": {
    "institution": "전북대학교치과병원",
    "sourceDir": "web",
    "fileName": "h-jeonbukdaehakgyochigwabyeongwon/h3.svg",
@@ -2011,7 +2053,7 @@
    "note": "치과병원이 전북대학교병원 누리집 안에 있어 전북대학교병원 로고를 쓴다.",
    "copiedExt": ".svg"
   },
-  "h-jeonrabukdogunsanuiryowon": {
+  "gunsan-medical-center": {
    "institution": "전북특별자치도 군산의료원",
    "sourceDir": "web",
    "fileName": "h-jeonrabukdogunsanuiryowon/h1.png",
@@ -2022,7 +2064,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".jpg"
   },
-  "h-jeonrabukdonamwonuiryowon": {
+  "namwon-medical-center": {
    "institution": "전북특별자치도 남원의료원",
    "sourceDir": "web",
    "fileName": "h-jeonrabukdonamwonuiryowon/cand1.svg",
@@ -2044,7 +2086,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-jeilangwabyeongwon": {
+  "cheil-eye-hospital": {
    "institution": "제일안과병원",
    "sourceDir": "web",
    "fileName": "h-jeilangwabyeongwon/cand0.svg",
@@ -2055,7 +2097,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-jejudaehakgyobyeongwon": {
+  "jeju-national-university-hospital": {
    "institution": "제주대학교병원",
    "sourceDir": 0,
    "fileName": "제주대학교병원.svg",
@@ -2063,7 +2105,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-jejuteukbyeoljachidoseogwipouiryowon": {
+  "seogwipo-medical-center": {
    "institution": "제주특별자치도 서귀포의료원",
    "sourceDir": "web",
    "fileName": "h-jejuteukbyeoljachidoseogwipouiryowon/h2.png",
@@ -2074,18 +2116,19 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".jpg"
   },
-  "h-jejuhanrabyeongwon": {
+  "cheju-halla-general-hospital": {
    "institution": "제주한라병원",
-   "sourceDir": "web",
-   "fileName": "h-jejuhanrabyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/thW76ioNc4rHA9BefZfG61jtePCRntxTZ0KiKrBj1q24elGjrQHXbcB-lhtr8DIj4JY7_RNm-3Izw2BEDtaEVHh5NIq8OomH-ckcOhUvLeVnZN9MjU70zjZ7DtUqmPIamIfByIyMsIYBt7TUU4Zp5A.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%A0%9C%EC%A3%BC%ED%95%9C%EB%9D%BC%EB%B3%91%EC%9B%90",
+   "alt": "제주한라병원 로고",
+   "fileName": "h-jejuhanrabyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.hallahosp.co.kr/images/top/logo.png",
-   "pageUrl": "https://www.hallahosp.co.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-joseondaehakgyobyeongwon": {
+  "chosun-university-hospital": {
    "institution": "조선대학교병원",
    "sourceDir": 0,
    "fileName": "조선대학교병원.svg",
@@ -2093,29 +2136,31 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-joseondaehakgyochigwabyeongwon": {
+  "chosun-university-dental-hospital": {
    "institution": "조선대학교치과병원",
-   "sourceDir": "web",
-   "fileName": "h-joseondaehakgyochigwabyeongwon/h1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/PGMSF1TuMVCzhG5ax1DYWmAMvVM1SB-_AAwTjWdO0lvc2VZtvn4lMSoG6c0P7fSYU_1GPZVDfTSt3_L4mYzMkPrVlEfMak6AZr-EN7Nw2NEURbO1zqPxlunWL2fwYUXhQKOMza5AaHEQCtPCl0VnOA.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%A1%B0%EC%84%A0%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90",
+   "alt": "조선대학교 치과병원 심볼",
+   "fileName": "h-joseondaehakgyochigwabyeongwon/n6.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://dent.chosun.ac.kr:1443/groups/www/images/comm/h_logo_01.png",
-   "pageUrl": "https://dent.chosun.ac.kr:1443/index.9is",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-joteunmunhwabyeongwon": {
+  "good-moonhwa-hospital": {
    "institution": "좋은문화병원",
-   "sourceDir": "web",
-   "fileName": "h-joteunmunhwabyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/X-TyIsDu-DMEg2SZns_NBcp7ntudPZM3Uynzq8i6iZSpFzpJ31K1Te03MMchGcOJ-2W4E9iJ1kGFLO22Wgn-n1SI9DuNt9hgqlw5ESSfDXa4VSJd3iXABpX82VhnYx5KapVYv_XVRNOQUNcjZUcmoA.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%A2%8B%EC%9D%80%EB%AC%B8%ED%99%94%EB%B3%91%EC%9B%90",
+   "alt": "좋은문화병원 로고",
+   "fileName": "h-joteunmunhwabyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.moonhwa.or.kr/icons/logo-default.png",
-   "pageUrl": "https://www.moonhwa.or.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-jungangdaehakgyogwangmyeongbyeongwon": {
+  "chung-ang-university-gwangmyeong-hospital": {
    "institution": "중앙대학교광명병원",
    "sourceDir": 0,
    "fileName": "중앙대학교광명병원.svg",
@@ -2123,7 +2168,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-jungangdaehakgyobyeongwon": {
+  "chung-ang-university-hospital": {
    "institution": "중앙대학교병원",
    "sourceDir": 0,
    "fileName": "중앙대학교병원.svg",
@@ -2131,7 +2176,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-chauigwahakdaehakgyogangnamchabyeongwon": {
+  "cha-university-cha-gangnam-hospital": {
    "institution": "차의과학대학교 강남차병원",
    "sourceDir": 0,
    "fileName": "강남차병원.svg",
@@ -2139,7 +2184,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-chauigwahakdaehakgyobusokgumichabyeongwon": {
+  "cha-gumi-medical-center": {
    "institution": "차의과학대학교부속구미차병원",
    "sourceDir": 0,
    "fileName": "구미차병원.svg",
@@ -2147,7 +2192,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "h-chauigwahakdaehakgyobundangchabyeongwon": {
+  "cha-bundang-medical-center": {
    "institution": "차의과학대학교분당차병원",
    "sourceDir": 0,
    "fileName": "분당차병원.svg",
@@ -2166,18 +2211,19 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".svg"
   },
-  "h-changwongyeongsanggukripdaehakgyobyeongwon": {
+  "gyeongsang-national-university-changwon-hospital": {
    "institution": "창원경상국립대학교병원",
-   "sourceDir": "web",
-   "fileName": "h-changwongyeongsanggukripdaehakgyobyeongwon/h2.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/ijpbP1B9jwgvPMtjb7FkKJmXmfsTWZ4FoA5X5seVW-bzQ7t8LoEqxqq9SuBpu6QWppvQVyw1mq1g33-HwUvBn3LgP2Otv3r_kO65ytSzDcHxlw8YDhe8gjcC87DHMhb2fvJ-OM-jUIhKT5FRobqYLQ.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%B0%BD%EC%9B%90%EA%B2%BD%EC%83%81%EA%B5%AD%EB%A6%BD%EB%8C%80%ED%95%99%EA%B5%90%EB%B3%91%EC%9B%90",
+   "alt": "창원경상국립대학교병원 로고",
+   "fileName": "h-changwongyeongsanggukripdaehakgyobyeongwon/n2.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.gnuch.co.kr/gnuh/images/layout/logo.png",
-   "pageUrl": "https://www.gnuch.co.kr/gnuh/main/main.do?rbsIdx=1",
-   "retrievedOn": "2026-11-09",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-changwonpatimabyeongwon": {
+  "changwon-fatima-hospital": {
    "institution": "창원파티마병원",
    "sourceDir": "web",
    "fileName": "h-changwonpatimabyeongwon/h2.png",
@@ -2188,18 +2234,19 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-changwonhanmaeumbyeongwon": {
+  "changwon-hanmaeum-hospital": {
    "institution": "창원한마음병원",
-   "sourceDir": "web",
-   "fileName": "h-changwonhanmaeumbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/aeN-5UpSPWb7lZC9h7epLFJq8mfrA1slblJlq1sohoPego5oS25Ibx2hu5xfcNaVROLX65HD53_snv5hhSgg10VzfYBO5vwyUVXOrJnKqB9uVAxdg5-Kpa3JvAEBwdWOuSEIdQYiubw5WVoWSg3t3w.svg",
+   "pageUrl": "https://namu.wiki/w/%ED%95%9C%EB%A7%88%EC%9D%8C%EA%B5%AD%EC%A0%9C%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8%20%EC%B0%BD%EC%9B%90%ED%95%9C%EB%A7%88%EC%9D%8C%EB%B3%91%EC%9B%90",
+   "alt": "창원한마음병원 로고",
+   "fileName": "h-changwonhanmaeumbyeongwon/n1.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.hanheart.co.kr/img/public_health/hanmaeum_logo.png",
-   "pageUrl": "https://www.hanheart.co.kr/index.html",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-cheongjuseongmobyeongwon": {
+  "cheongju-st-marys-hospital": {
    "institution": "청주성모병원",
    "sourceDir": "web",
    "fileName": "h-cheongjuseongmobyeongwon/cand0.png",
@@ -2227,7 +2274,7 @@
    ],
    "copiedExt": ".jpg"
   },
-  "h-chungnamdaehakgyobyeongwon": {
+  "chungnam-national-university-hospital": {
    "institution": "충남대학교병원",
    "sourceDir": 0,
    "fileName": "충남대학교병원.svg",
@@ -2235,7 +2282,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-chungbukdaehakgyobyeongwon": {
+  "chungbuk-national-university-hospital": {
    "institution": "충북대학교병원",
    "sourceDir": 0,
    "fileName": "충북대학교병원.svg",
@@ -2243,7 +2290,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-chungcheongnamdogongjuuiryowon": {
+  "chungcheongnam-do-gongju-medical-center": {
    "institution": "충청남도 공주의료원",
    "sourceDir": "web",
    "fileName": "h-chungcheongnamdogongjuuiryowon/cand0.jpg",
@@ -2254,7 +2301,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-chungcheongnamdoseosanuiryowon": {
+  "chungcheongnam-do-seosan-medical-center": {
    "institution": "충청남도 서산의료원",
    "sourceDir": "web",
    "fileName": "h-chungcheongnamdoseosanuiryowon/cand0.png",
@@ -2265,7 +2312,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-chungcheongnamdohongseonguiryowon": {
+  "chungcheongnam-do-hongseong-medical-center": {
    "institution": "충청남도 홍성의료원",
    "sourceDir": "web",
    "fileName": "h-chungcheongnamdohongseonguiryowon/cand0.png",
@@ -2276,7 +2323,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-chungcheongbukdocheongjuuiryowon": {
+  "cheongju-medical-center": {
    "institution": "충청북도 청주의료원",
    "sourceDir": "web",
    "fileName": "h-chungcheongbukdocheongjuuiryowon/topcrop.png",
@@ -2288,7 +2335,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-chungcheongbukdochungjuuiryowon": {
+  "chungju-medical-center": {
    "institution": "충청북도 충주의료원",
    "sourceDir": "web",
    "fileName": "h-chungcheongbukdochungjuuiryowon/cand0.svg",
@@ -2299,7 +2346,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".svg"
   },
-  "h-chilgokgyeongbukdaehakgyobyeongwon": {
+  "kyungpook-national-university-chilgok-hospital": {
    "institution": "칠곡경북대학교병원",
    "sourceDir": 0,
    "fileName": "칠곡경북대학교병원.svg",
@@ -2307,19 +2354,19 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-pohangseongmobyeongwon": {
+  "pohang-st-marys-hospital": {
    "institution": "포항성모병원",
-   "sourceDir": "web",
-   "fileName": "h-pohangseongmobyeongwon/topcrop.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/nQA_G_I5ocPTH4RxlIccfPlxq8G_2HSCR1eSQq9kr2KaYjf80go-iaizDNyhIJW6cvduU-F7DYDGTnToq7rr4ql7wwViN2x_QD6SabDJ81q8i5vxemf_aXN5XFykIdQLe0NrHaoTecBO759xDmo5_w.svg",
+   "pageUrl": "https://namu.wiki/w/%ED%8F%AC%ED%95%AD%EC%84%B1%EB%AA%A8%EB%B3%91%EC%9B%90",
+   "alt": "포항성모병원 로고",
+   "fileName": "h-pohangseongmobyeongwon/n6.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "https://www.pohangsmh.co.kr/",
-   "capture": "브라우저로 연 공식 누리집 첫 화면(팝업 제거)에서 로고 부분을 사람이 잘라 냄",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-gatolrikdaehakgyodaejeonseongmobyeongwon": {
+  "the-catholic-university-of-korea-daejeon-st-marys-hospital": {
    "institution": "학교법인 가톨릭학원 가톨릭대학교 대전성모병원",
    "sourceDir": 0,
    "fileName": "가톨릭대학교대전성모병원.svg",
@@ -2327,7 +2374,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-geonyangdaehakgyobyeongwon": {
+  "konyang-university-hospital": {
    "institution": "학교법인 건양교육재단 건양대학교병원",
    "sourceDir": 0,
    "fileName": "건양대학교병원.svg",
@@ -2335,7 +2382,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-geonyangdaehakgyobuyeobyeongwon": {
+  "konyang-university-buyeo-hospital": {
    "institution": "학교법인 건양교육재단 건양대학교부여병원",
    "sourceDir": 0,
    "fileName": "건양대학교병원.svg",
@@ -2344,7 +2391,7 @@
    "note": "옛 누리집(kyuh.co.kr) 도메인이 만료되어, 부여병원을 안내하는 건양대학교병원 누리집(kyuh.ac.kr)의 로고를 쓴다.",
    "copiedExt": ".svg"
   },
-  "h-goryeodaehakgyouigwadaehakbusokbyeongwonanambyeongwon": {
+  "korea-university-anam-hospital": {
    "institution": "학교법인 고려중앙학원 고려대학교의과대학부속병원(안암병원)",
    "sourceDir": 0,
    "fileName": "고려대학교안암병원.svg",
@@ -2352,7 +2399,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-ulsandaehakgyobyeongwon": {
+  "ulsan-university-hospital": {
    "institution": "학교법인 울산공업학원 울산대학교병원",
    "sourceDir": 0,
    "fileName": "울산대학교병원.svg",
@@ -2360,7 +2407,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-daejeoneuljidaehakgyobyeongwon": {
+  "daejeon-eulji-medical-center-eulji-university": {
    "institution": "학교법인 을지학원 대전을지대학교병원",
    "sourceDir": 0,
    "fileName": "대전을지대학교병원.svg",
@@ -2368,7 +2415,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-uijeongbueuljidaehakgyobyeongwon": {
+  "uijeongbu-eulji-medical-center-eulji-university": {
    "institution": "학교법인 을지학원 의정부을지대학교병원",
    "sourceDir": 0,
    "fileName": "의정부을지대학교병원.svg",
@@ -2376,7 +2423,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-donguibyeongwon": {
+  "dong-eui-medical-center": {
    "institution": "학교법인)동의병원",
    "sourceDir": "web",
    "fileName": "h-donguibyeongwon/h1.png",
@@ -2388,7 +2435,7 @@
    "note": "동의병원 누리집(demc.kr)이 쓰는 동의의료원 로고다.",
    "copiedExt": ".png"
   },
-  "h-gatolrikdaehakgyoseoulseongmobyeongwon": {
+  "the-catholic-university-of-korea-seoul-st-marys-hospital": {
    "institution": "학교법인가톨릭학원가톨릭대학교서울성모병원",
    "sourceDir": 0,
    "fileName": "가톨릭대학교서울성모병원.svg",
@@ -2396,7 +2443,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-gyosamseongchangwonbyeongwon": {
+  "sungkyunkwan-university-samsung-changwon-hospital": {
    "institution": "학교법인성균관대학삼성창원병원",
    "sourceDir": 0,
    "fileName": "삼성창원병원.svg",
@@ -2404,7 +2451,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-daegubohunbyeongwon": {
+  "vhs-daegu-hospital": {
    "institution": "한국보훈복지의료공단 대구보훈병원",
    "sourceDir": "web",
    "fileName": "h-daegubohunbyeongwon/cand0.png",
@@ -2415,7 +2462,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-busanbohunbyeongwon": {
+  "vhs-busan-hospital": {
    "institution": "한국보훈복지의료공단 부산보훈병원",
    "sourceDir": "web",
    "fileName": "h-busanbohunbyeongwon/h1.png",
@@ -2426,29 +2473,31 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".png"
   },
-  "h-jungangbohunbyeongwon": {
+  "vhs-medical-center": {
    "institution": "한국보훈복지의료공단 중앙보훈병원",
-   "sourceDir": "web",
-   "fileName": "h-jungangbohunbyeongwon/cand0.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/ubfsXwIh-G953-U6paFWZZDkS06_Xfq7hlrTCFMjXWr9DIfqPLUjC-IX-Ty7H67sY0zQDzTJI0lR0H0CZKj6oKo5I4cRu2u2p0uIHjc8W6T6NaUdVE-VGC9kkPeGRhUO5t7qxPlvXYyzrVj6C_yPUw.svg",
+   "pageUrl": "https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EB%B3%B4%ED%9B%88%EB%B3%B5%EC%A7%80%EC%9D%98%EB%A3%8C%EA%B3%B5%EB%8B%A8%20%EB%B3%B4%ED%9B%88%EB%B3%91%EC%9B%90",
+   "alt": "한국보훈복지의료공단 심볼",
+   "fileName": "h-jungangbohunbyeongwon/n10.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "https://www.bohun.or.kr/images/web/seoul/common/logo.png",
-   "pageUrl": "https://www.bohun.or.kr/seoul/main.do",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-wonjaryeokbyeongwon": {
+  "korea-cancer-center-hospital": {
    "institution": "한국원자력의학원원자력병원",
-   "sourceDir": "web",
-   "fileName": "h-wonjaryeokbyeongwon/cand1.png",
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/qE-guf7wqvA0zVLuBAnGbMfUE3fdU9GV3EjDeUgb1CZJLVyS4vKtLm22q7k5Mc9oDL4gMiTo_cY5F2lTFcb7HDTxMHEg77Iso6IkFt6LNG5reNWRZfYqRhnJHpPrsCz4LChaqv8J26fFbXJdvlSyQg.svg",
+   "pageUrl": "https://namu.wiki/w/%EC%9B%90%EC%9E%90%EB%A0%A5%EB%B3%91%EC%9B%90",
+   "alt": "원자력병원 로고",
+   "fileName": "h-wonjaryeokbyeongwon/n9.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": "http://www.kcch.re.kr/common/front/kor/images/comm/logo_hd.png",
-   "pageUrl": "http://www.kcch.re.kr/",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".png"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
-  "h-hanrimdaehakgyogangnamseongsimbyeongwon": {
+  "hallym-university-kangnam-sacred-heart-hospital": {
    "institution": "한림대학교 강남성심병원",
    "sourceDir": 0,
    "fileName": "한림대학교강남성심병원.svg",
@@ -2456,7 +2505,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-hanrimdaehakgyohangangseongsimbyeongwon": {
+  "hallym-university-hangang-sacred-heart-hospital": {
    "institution": "한림대학교 한강성심병원",
    "sourceDir": 0,
    "fileName": "한림대학교한강성심병원.svg",
@@ -2464,7 +2513,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-hanrimdaehakgyodongtanseongsimbyeongwon": {
+  "hallym-university-dongtan-sacred-heart-hospital": {
    "institution": "한림대학교동탄성심병원",
    "sourceDir": 0,
    "fileName": "한림대학교동탄성심병원.svg",
@@ -2472,7 +2521,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-hanrimdaehakgyoseongsimbyeongwon": {
+  "hallym-university-sacred-heart-hospital": {
    "institution": "한림대학교성심병원",
    "sourceDir": 0,
    "fileName": "한림대학교성심병원.svg",
@@ -2480,7 +2529,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-hanrimdaehakgyochuncheonseongsimbyeongwon": {
+  "hallym-university-chuncheon-sacred-heart-hospital": {
    "institution": "한림대학교춘천성심병원",
    "sourceDir": 0,
    "fileName": "한림대학교춘천성심병원.svg",
@@ -2488,17 +2537,16 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-inseonguiryojaedanincheonhanrimbyeongwon": {
+  "inseong-medical-foundation-hallym-hospital": {
    "institution": "한림병원",
    "sourceDir": "web",
-   "fileName": "h-inseonguiryojaedanincheonhanrimbyeongwon/browser0.png",
+   "sourceUrl": "http://www.hallym.net/pub/images/logo.svg",
+   "pageUrl": "http://www.hallym.net/",
+   "fileName": "h-inseonguiryojaedanincheonhanrimbyeongwon/pick.svg",
    "matchedBy": "manual-review",
    "manual": true,
-   "sourceUrl": null,
-   "pageUrl": "http://www.hallym.net/",
-   "capture": "브라우저로 연 공식 누리집에서 로고 요소만 캡처",
-   "retrievedOn": "2026-10-30",
-   "copiedExt": ".jpg"
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
   "h-hanmaeumjejubyeongwon": {
    "institution": "한마음병원",
@@ -2511,7 +2559,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".jpg"
   },
-  "h-hanyangdaehakgyoguribyeongwon": {
+  "hanyang-university-guri-hospital": {
    "institution": "한양대학교구리병원",
    "sourceDir": 0,
    "fileName": "한양대학교구리병원.svg",
@@ -2519,7 +2567,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-hanyangdaehakgyobyeongwon": {
+  "hanyang-university-seoul-hospital": {
    "institution": "한양대학교병원",
    "sourceDir": 0,
    "fileName": "한양대학교병원.svg",
@@ -2527,7 +2575,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "h-hanilbyeongwon": {
+  "hanil-hospital": {
    "institution": "한일병원",
    "sourceDir": "web",
    "fileName": "h-hanilbyeongwon/h1.svg",
@@ -2538,7 +2586,7 @@
    "retrievedOn": "2026-11-09",
    "copiedExt": ".svg"
   },
-  "h-hyeondaebyeongwon": {
+  "hyundae-general-hospital": {
    "institution": "현대병원",
    "sourceDir": "web",
    "fileName": "h-hyeondaebyeongwon/cand0.png",
@@ -2549,7 +2597,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".png"
   },
-  "h-hongikbyeongwon": {
+  "hongik-hospital": {
    "institution": "홍익병원",
    "sourceDir": "web",
    "fileName": "h-hongikbyeongwon/cand0.png",
@@ -2560,7 +2608,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-hongcheonasanbyeongwon": {
+  "hongcheon-asan-hospital": {
    "institution": "홍천아산병원",
    "sourceDir": "web",
    "fileName": "h-hongcheonasanbyeongwon/browser0.png",
@@ -2572,13 +2620,17 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-hwasunjeonnamdaehakgyobyeongwon": {
+  "chonnam-national-university-hwasun-hospital": {
    "institution": "화순전남대학교병원",
-   "sourceDir": 0,
-   "fileName": "화순전남대학교병원.jpg",
-   "matchedBy": "화순전남병원",
-   "manual": false,
-   "copiedExt": ".jpg"
+   "sourceDir": "namu",
+   "sourceUrl": "https://i.namu.wiki/i/dD-5NnAQ2uXrVkucP4sUbKVriByrd_W2HlBcqheaK6rH8Yn2whrWo4ohREbgrHuztER2dOKBe287aOOFVx7-3Mdfc6Q1qeA0zc41rB-QJPVl9gtMUoHXDU3-dMbsNe5oS142lBwIfRb2kBIkJh78yw.svg",
+   "pageUrl": "https://namu.wiki/w/%ED%99%94%EC%88%9C%EC%A0%84%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90%EB%B3%91%EC%9B%90",
+   "alt": "화순전남대학교병원 로고",
+   "fileName": "h-hwasunjeonnamdaehakgyobyeongwon/n18.svg",
+   "matchedBy": "manual-review",
+   "manual": true,
+   "retrievedOn": "2026-12-14",
+   "copiedExt": ".svg"
   },
   "h-saemanyangbyeongwon": {
    "institution": "효산의료재단 안양샘병원",
@@ -2592,7 +2644,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "h-jisaembyeongwon": {
+  "g-sam-hospital": {
    "institution": "효산의료재단 지샘병원",
    "sourceDir": "web",
    "fileName": "h-jisaembyeongwon/browser0.png",
@@ -2604,7 +2656,7 @@
    "retrievedOn": "2026-10-30",
    "copiedExt": ".jpg"
   },
-  "ms-gacheon": {
+  "gachon-university-college-of-medicine": {
    "institution": "가천대학교 의과대학",
    "sourceDir": 0,
    "fileName": "가천대학교.svg",
@@ -2612,7 +2664,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gatolrikgwandong": {
+  "catholic-kwandong-university-college-of-medicine": {
    "institution": "가톨릭관동대학교 의과대학",
    "sourceDir": 0,
    "fileName": "가톨릭관동대학교.svg",
@@ -2620,7 +2672,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gatolrik": {
+  "the-catholic-university-of-korea-college-of-medicine": {
    "institution": "가톨릭대학교 의과대학",
    "sourceDir": 0,
    "fileName": "가톨릭대학교.svg",
@@ -2628,7 +2680,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gangwon": {
+  "kangwon-national-university-school-of-medicine": {
    "institution": "강원대학교 의과대학",
    "sourceDir": 0,
    "fileName": "강원대학교.svg",
@@ -2636,7 +2688,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-geongukgeulrokeol": {
+  "konkuk-university-school-of-medicine": {
    "institution": "건국대학교(글로컬) 의과대학",
    "sourceDir": 0,
    "fileName": "건국대학교.svg",
@@ -2644,7 +2696,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ms-geonyang": {
+  "konyang-university-college-of-medicine": {
    "institution": "건양대학교 의과대학",
    "sourceDir": 0,
    "fileName": "건양대학교.svg",
@@ -2652,7 +2704,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gyeongbuk": {
+  "kyungpook-national-university-school-of-medicine": {
    "institution": "경북대학교 의과대학",
    "sourceDir": 0,
    "fileName": "경북대학교.svg",
@@ -2660,7 +2712,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gyeongsanggukrip": {
+  "gyeongsang-national-university-college-of-medicine": {
    "institution": "경상국립대학교 의과대학",
    "sourceDir": 0,
    "fileName": "경상국립대학교.svg",
@@ -2668,7 +2720,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gyeonghui": {
+  "kyung-hee-university-college-of-medicine": {
    "institution": "경희대학교 의과대학",
    "sourceDir": 0,
    "fileName": "경희대학교.svg",
@@ -2676,7 +2728,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gyemyeong": {
+  "keimyung-university-school-of-medicine": {
    "institution": "계명대학교 의과대학",
    "sourceDir": 0,
    "fileName": "계명대학교.svg",
@@ -2684,7 +2736,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-goryeo": {
+  "korea-university-college-of-medicine": {
    "institution": "고려대학교 의과대학",
    "sourceDir": 0,
    "fileName": "고려대학교.svg",
@@ -2692,7 +2744,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gosin": {
+  "kosin-university-college-of-medicine": {
    "institution": "고신대학교 의과대학",
    "sourceDir": 0,
    "fileName": "고신대학교.svg",
@@ -2700,7 +2752,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-danguk": {
+  "dankook-university-college-of-medicine": {
    "institution": "단국대학교 의과대학",
    "sourceDir": 0,
    "fileName": "단국대학교.svg",
@@ -2708,7 +2760,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-daegugatolrik": {
+  "daegu-catholic-university-school-of-medicine": {
    "institution": "대구가톨릭대학교 의과대학",
    "sourceDir": 0,
    "fileName": "대구가톨릭대학교.svg",
@@ -2716,7 +2768,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-donggukwise": {
+  "dongguk-university-college-of-medicine": {
    "institution": "동국대학교(WISE) 의과대학",
    "sourceDir": 0,
    "fileName": "동국대학교 와이즈캠퍼스.svg",
@@ -2724,7 +2776,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ms-donga": {
+  "dong-a-university-college-of-medicine": {
    "institution": "동아대학교 의과대학",
    "sourceDir": 0,
    "fileName": "동아대학교.svg",
@@ -2732,7 +2784,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-busan": {
+  "pusan-national-university-school-of-medicine": {
    "institution": "부산대학교 의과대학",
    "sourceDir": 0,
    "fileName": "부산대학교.svg",
@@ -2740,7 +2792,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-seoul": {
+  "seoul-national-university-college-of-medicine": {
    "institution": "서울대학교 의과대학",
    "sourceDir": 0,
    "fileName": "서울대학교.svg",
@@ -2748,7 +2800,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-gyo": {
+  "sungkyunkwan-university-school-of-medicine": {
    "institution": "성균관대학교 의과대학",
    "sourceDir": 0,
    "fileName": "성균관대학교.svg",
@@ -2756,7 +2808,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-suncheonhyang": {
+  "soonchunhyang-university-college-of-medicine": {
    "institution": "순천향대학교 의과대학",
    "sourceDir": 0,
    "fileName": "순천향대학교.svg",
@@ -2764,7 +2816,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-aju": {
+  "ajou-university-school-of-medicine": {
    "institution": "아주대학교 의과대학",
    "sourceDir": 0,
    "fileName": "아주대학교.svg",
@@ -2772,7 +2824,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-yeonse": {
+  "yonsei-university-college-of-medicine": {
    "institution": "연세대학교 의과대학",
    "sourceDir": 0,
    "fileName": "연세대학교.svg",
@@ -2780,7 +2832,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-yeonsemirae": {
+  "yonsei-university-wonju-college-of-medicine": {
    "institution": "연세대학교(미래) 의과대학",
    "sourceDir": 0,
    "fileName": "연세대학교.svg",
@@ -2788,7 +2840,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ms-yeongnam": {
+  "yeungnam-university-college-of-medicine": {
    "institution": "영남대학교 의과대학",
    "sourceDir": 0,
    "fileName": "영남대학교.svg",
@@ -2796,7 +2848,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-ulsan": {
+  "university-of-ulsan-college-of-medicine": {
    "institution": "울산대학교 의과대학",
    "sourceDir": 0,
    "fileName": "울산대학교.svg",
@@ -2804,7 +2856,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-wongwang": {
+  "wonkwang-university-school-of-medicine": {
    "institution": "원광대학교 의과대학",
    "sourceDir": 0,
    "fileName": "원광대학교.svg",
@@ -2812,7 +2864,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-eulji": {
+  "eulji-university-school-of-medicine": {
    "institution": "을지대학교 의과대학",
    "sourceDir": 0,
    "fileName": "을지대학교.svg",
@@ -2820,7 +2872,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-ihwayeoja": {
+  "ewha-womans-university-college-of-medicine": {
    "institution": "이화여자대학교 의과대학",
    "sourceDir": 0,
    "fileName": "이화여자대학교.svg",
@@ -2828,7 +2880,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-inje": {
+  "inje-university-college-of-medicine": {
    "institution": "인제대학교 의과대학",
    "sourceDir": 0,
    "fileName": "인제대학교.svg",
@@ -2836,7 +2888,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-inha": {
+  "inha-university-college-of-medicine": {
    "institution": "인하대학교 의과대학",
    "sourceDir": 0,
    "fileName": "인하대학교.svg",
@@ -2844,7 +2896,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-jeonnam": {
+  "chonnam-national-university-medical-school": {
    "institution": "전남대학교 의과대학",
    "sourceDir": 0,
    "fileName": "전남대학교.svg",
@@ -2852,7 +2904,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-jeonbuk": {
+  "jeonbuk-national-university-medical-school": {
    "institution": "전북대학교 의과대학",
    "sourceDir": 0,
    "fileName": "전북대학교.svg",
@@ -2860,7 +2912,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-jeju": {
+  "jeju-national-university-college-of-medicine": {
    "institution": "제주대학교 의과대학",
    "sourceDir": 0,
    "fileName": "제주대학교.svg",
@@ -2868,7 +2920,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-joseon": {
+  "chosun-university-college-of-medicine": {
    "institution": "조선대학교 의과대학",
    "sourceDir": 0,
    "fileName": "조선대학교.svg",
@@ -2876,7 +2928,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-jungang": {
+  "chung-ang-university-college-of-medicine": {
    "institution": "중앙대학교 의과대학",
    "sourceDir": 0,
    "fileName": "중앙대학교.svg",
@@ -2884,7 +2936,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-chauigwahakuijeonwon": {
+  "cha-university-school-of-medicine": {
    "institution": "차의과학대학교 의학전문대학원",
    "sourceDir": 0,
    "fileName": "차의과학대학교.svg",
@@ -2892,7 +2944,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-chungnam": {
+  "chungnam-national-university-college-of-medicine": {
    "institution": "충남대학교 의과대학",
    "sourceDir": 0,
    "fileName": "충남대학교.svg",
@@ -2900,7 +2952,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-chungbuk": {
+  "chungbuk-national-university-college-of-medicine": {
    "institution": "충북대학교 의과대학",
    "sourceDir": 0,
    "fileName": "충북대학교.svg",
@@ -2908,7 +2960,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-hanrim": {
+  "hallym-university-college-of-medicine": {
    "institution": "한림대학교 의과대학",
    "sourceDir": 0,
    "fileName": "한림대학교.svg",
@@ -2916,7 +2968,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ms-hanyang": {
+  "hanyang-university-college-of-medicine": {
    "institution": "한양대학교 의과대학",
    "sourceDir": 0,
    "fileName": "한양대학교.svg",
@@ -2924,7 +2976,7 @@
    "manual": false,
    "copiedExt": ".svg"
   },
-  "ds-seoul": {
+  "seoul-national-university-school-of-dentistry": {
    "institution": "서울대학교 치의학대학원",
    "sourceDir": 0,
    "fileName": "서울대학교.svg",
@@ -2932,7 +2984,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-yeonse": {
+  "yonsei-university-college-of-dentistry": {
    "institution": "연세대학교 치과대학",
    "sourceDir": 0,
    "fileName": "연세대학교.svg",
@@ -2940,7 +2992,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-gyeonghui": {
+  "kyung-hee-university-college-of-dentistry": {
    "institution": "경희대학교 치과대학",
    "sourceDir": 0,
    "fileName": "경희대학교.svg",
@@ -2948,7 +3000,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-danguk": {
+  "dankook-university-college-of-dentistry": {
    "institution": "단국대학교 치과대학",
    "sourceDir": 0,
    "fileName": "단국대학교.svg",
@@ -2956,7 +3008,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-joseon": {
+  "chosun-university-school-of-dentistry": {
    "institution": "조선대학교 치과대학",
    "sourceDir": 0,
    "fileName": "조선대학교.svg",
@@ -2964,7 +3016,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-wongwang": {
+  "wonkwang-university-school-of-dentistry": {
    "institution": "원광대학교 치과대학",
    "sourceDir": 0,
    "fileName": "원광대학교.svg",
@@ -2972,7 +3024,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-jeonnam": {
+  "chonnam-national-university-school-of-dentistry": {
    "institution": "전남대학교 치의학전문대학원",
    "sourceDir": 0,
    "fileName": "전남대학교.svg",
@@ -2980,7 +3032,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-jeonbuk": {
+  "jeonbuk-national-university-school-of-dentistry": {
    "institution": "전북대학교 치과대학",
    "sourceDir": 0,
    "fileName": "전북대학교.svg",
@@ -2988,7 +3040,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-busan": {
+  "pusan-national-university-school-of-dentistry": {
    "institution": "부산대학교 치과대학",
    "sourceDir": 0,
    "fileName": "부산대학교.svg",
@@ -2996,7 +3048,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-gyeongbuk": {
+  "kyungpook-national-university-school-of-dentistry": {
    "institution": "경북대학교 치과대학",
    "sourceDir": 0,
    "fileName": "경북대학교.svg",
@@ -3004,7 +3056,7 @@
    "manual": true,
    "copiedExt": ".svg"
   },
-  "ds-gangwon": {
+  "kangwon-national-university-college-of-dentistry": {
    "institution": "강원대학교 치과대학",
    "sourceDir": 0,
    "fileName": "강원대학교.svg",

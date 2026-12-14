@@ -65,6 +65,8 @@ def main() -> int:
             origin = "위키미디어 공용 (SVG 원본 없음)"
         elif e.get("sourceDir") == "web":
             origin = e.get("sourceUrl") or e.get("pageUrl") or "누리집"
+            if origin.startswith("data:"):  # 누리집에 그림 자체가 박혀 있던 경우
+                origin = f"{e.get('pageUrl') or '누리집'} (페이지에 박힌 그림)"
         elif e.get("fileName"):
             origin = f"로고 폴더 {e.get('sourceDir')}: {e['fileName']}"
         else:

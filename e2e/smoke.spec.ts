@@ -55,7 +55,7 @@ test('상세 패널의 관련 기관을 누르면 그 기관으로 이동한다'
   // 구로병원의 관련 기관은 고려대학교 의과대학이다.
   await panel.getByRole('button', { name: /고려대학교 의과대학/ }).click()
   await expect(panel.getByRole('heading').first()).toContainText('고려대학교 의과대학')
-  await expect(page).toHaveURL(/sel=ms-/)
+  await expect(page).toHaveURL(/sel=korea-university-college-of-medicine/)
 })
 
 test('권역 필터와 통계가 함께 바뀐다', async ({ page }) => {
@@ -114,7 +114,7 @@ test('뒤로 가기로 선택 상태가 되돌아간다', async ({ page }) => {
 })
 
 test('URL 로 직접 들어와도 선택 상태가 복원된다', async ({ page }) => {
-  await page.goto('/?region=jeju&sel=h-jejudaehakgyobyeongwon')
+  await page.goto('/?region=jeju&sel=jeju-national-university-hospital')
   await waitForMap(page)
   const panel = page.getByRole('complementary', { name: '기관 상세 정보' })
   await expect(panel).toBeVisible()
@@ -165,7 +165,7 @@ test('데이터 정보 창에 수록 범위와 권역 결정 근거가 있다', 
   await expect(dialog).toContainText('세종')
   // 지표를 섞지 말라는 안내와 연도별 총계가 함께 있어야 한다
   await expect(dialog).toContainText("'정원'과 '모집인원'은 다른 지표")
-  for (const year of ['2023 상반기', '2024 상반기', '2025 상반기', '2026 하반기']) {
+  for (const year of ['2023 상반기', '2024 상반기', '2025 상반기', '2026 하반기', '2027 상반기']) {
     await expect(dialog).toContainText(year)
   }
   await page.keyboard.press('Escape')
@@ -186,7 +186,7 @@ test('진료조직 탭에 진료과목과 과목별 전문의 수가 나온다',
   await expect(panel.getByText(/모집 정원과 다른 값/)).toBeVisible()
 })
 
-test('수련 탭에 2023년 정원과 2026년 모집인원이 함께 나온다', async ({ page }) => {
+test('수련 탭에 2023~2027년 정원과 2026년 하반기 모집인원이 함께 나온다', async ({ page }) => {
   await waitForMap(page)
   await page.getByLabel('기관 검색').fill('전북대학교병원')
   await page.getByRole('option').first().click()
@@ -196,10 +196,18 @@ test('수련 탭에 2023년 정원과 2026년 모집인원이 함께 나온다',
   const trend = panel.getByRole('table').first()
   await expect(trend).toContainText('2023 상반기')
   await expect(trend).toContainText('2026 하반기')
+  await expect(trend).toContainText('2027 상반기')
   await expect(panel.getByRole('heading', { name: /2023년 상반기/ })).toBeVisible()
   await expect(panel.getByRole('heading', { name: /2026년 하반기/ })).toBeVisible()
-  // 가장 최근 시점이 펼쳐져 있고, 그곳은 '모집인원'이다
-  await expect(panel.getByText('인턴 모집인원').first()).toBeVisible()
+  await expect(panel.getByRole('heading', { name: /2027년 상반기/ })).toBeVisible()
+  // 가장 최근 시점(2027 상반기)이 펼쳐져 있고, 그곳은 '정원'이다
+  const section2027 = panel.locator('details').filter({ has: page.getByRole('heading', { name: /2027년 상반기/ }) })
+  await expect(section2027).toHaveAttribute('open', '')
+  await expect(section2027.getByText('인턴 정원')).toBeVisible()
+  // 2026 하반기는 '모집인원'으로 적힌다
+  const section2026h2 = panel.locator('details').filter({ has: page.getByRole('heading', { name: /2026년 하반기/ }) })
+  await section2026h2.getByRole('heading', { name: /2026년 하반기/ }).click()
+  await expect(section2026h2.getByText('인턴 모집인원')).toBeVisible()
   // 접힌 2023년 섹션을 펼치면 '정원'으로 적힌다. 다른 해에도 같은 문구가 있으므로 그 섹션 안에서만 본다.
   const section2023 = panel.locator('details').filter({ has: page.getByRole('heading', { name: /2023년 상반기/ }) })
   await expect(section2023).not.toHaveAttribute('open', '')
@@ -249,7 +257,7 @@ test('지도에 북쪽을 되돌리는 나침반 버튼이 있다', async ({ pag
 })
 
 test('분야 필터에서 치과만 고르면 치과대학·치과병원이 나오고 치과 인력이 보인다', async ({ page }) => {
-  await page.goto('/?field=dental&sel=h-seouldaehakgyochigwabyeongwon')
+  await page.goto('/?field=dental&sel=seoul-national-university-dental-hospital')
   await waitForMap(page)
   const panel = page.getByRole('complementary', { name: '기관 상세 정보' })
   await expect(panel.getByRole('heading')).toContainText('서울대학교치과병원')
@@ -259,13 +267,13 @@ test('분야 필터에서 치과만 고르면 치과대학·치과병원이 나�
   // 관련 기관에서 치의학대학원으로 넘어간다
   await panel.getByRole('tab', { name: '관련기관' }).click()
   await panel.getByRole('button', { name: /서울대학교 치의학대학원/ }).first().click()
-  await expect(page).toHaveURL(/sel=ds-seoul/)
+  await expect(page).toHaveURL(/sel=seoul-national-university-school-of-dentistry/)
   await panel.getByRole('tab', { name: '개요' }).click()
   await expect(panel.getByText('치의학 정원 내 모집인원', { exact: false })).toBeVisible()
 })
 
 test('의과·치과대학이 함께 있는 대학은 하나로 보이고 단과대학 탭으로 오간다', async ({ page }) => {
-  await page.goto('/?sel=ms-gyeonghui')
+  await page.goto('/?sel=kyung-hee-university-college-of-medicine')
   await waitForMap(page)
   const panel = page.getByRole('complementary', { name: '기관 상세 정보' })
   await expect(panel.getByRole('heading', { level: 2 })).toHaveText('경희대학교')
@@ -273,7 +281,7 @@ test('의과·치과대학이 함께 있는 대학은 하나로 보이고 단과
   await expect(page.locator('[aria-hidden="true"] > span', { hasText: /^경희대학교$/ })).toHaveCount(1)
   await expect(page.locator('[aria-hidden="true"] > span', { hasText: '경희대학교 치과대학' })).toHaveCount(0)
   await panel.getByRole('tablist', { name: '단과대학' }).getByRole('tab', { name: '치과대학' }).click()
-  await expect(page).toHaveURL(/sel=ds-gyeonghui/)
+  await expect(page).toHaveURL(/sel=kyung-hee-university-college-of-dentistry/)
   await panel.getByRole('tab', { name: '관련기관' }).click()
   for (const name of ['경희대학교 의과대학', '경희대학교병원', '경희대학교치과병원']) {
     await expect(panel.getByRole('button', { name: new RegExp(name) }).first()).toBeVisible()
@@ -360,4 +368,23 @@ test('대학 학과 탭: 분야 찾기 · 조직도 · 히트맵', async ({ page
   await heat.getByRole('button', { name: /^고려대 · 의약/ }).click()
   await expect(view.getByRole('tab', { name: '분야에서 대학 찾기' })).toHaveAttribute('aria-selected', 'true')
   await expect(view.getByRole('heading', { name: '의약' })).toBeVisible()
+})
+
+test('예전 로마자 ID 링크로 들어오면 새 영문 ID로 바뀌어 열린다', async ({ page }) => {
+  await page.goto('/?sel=h-yeonsedaehakgyouigwadaehakgangnamsebeuranseubyeongwon')
+  await waitForMap(page)
+  const panel = page.getByRole('complementary', { name: '기관 상세 정보' })
+  await expect(panel.getByRole('heading').first()).toContainText('강남세브란스')
+  await expect(panel.getByTestId('english-name')).toHaveText('Gangnam Severance Hospital')
+  await expect(page).toHaveURL(/sel=gangnam-severance-hospital/)
+})
+
+test('위탁 운영 관계는 대학과 따로 운영 관계로 보인다', async ({ page }) => {
+  await page.goto('/?sel=national-traffic-injury-rehabilitation-hospital')
+  await waitForMap(page)
+  const panel = page.getByRole('complementary', { name: '기관 상세 정보' })
+  await expect(panel.getByRole('heading').first()).toContainText('국립교통재활병원')
+  await panel.getByRole('tab', { name: '관련기관' }).click()
+  await expect(panel.getByText('운영 관계')).toBeVisible()
+  await expect(panel.getByRole('button', { name: /서울대학교병원/ }).first()).toBeVisible()
 })

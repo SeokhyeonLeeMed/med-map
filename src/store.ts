@@ -182,6 +182,12 @@ export const useStore = create<AppState>((set, get) => ({
         networks,
       }
       const fromUrl = parseUrl(window.location.search)
+      // 예전 로마자 ID 로 된 링크(?sel=h-…)는 새 영문 ID 로 바꿔 열고 주소도 고쳐 둔다.
+      const legacy = fromUrl.selectedId ? resolveLegacyId(fromUrl.selectedId, data) : null
+      if (legacy) {
+        fromUrl.selectedId = legacy
+        window.history.replaceState(window.history.state, '', `${window.location.pathname}${serializeUrl(fromUrl.filters, legacy, fromUrl.view)}`)
+      }
       set({
         status: 'ready',
         data,
@@ -328,6 +334,13 @@ export const useStore = create<AppState>((set, get) => ({
     for (const c of filters.countries) if (c !== 'KR') void get().loadCountry(c)
   },
 }))
+
+/** 지금 ID 에 없고 예전 ID 목록(legacyIds)에 있으면 그 기관의 새 ID */
+export function resolveLegacyId(id: string, data: Pick<Dataset, 'hospitals' | 'schools'>): string | null {
+  if (data.hospitals.some((h) => h.id === id) || data.schools.some((s) => s.id === id)) return null
+  const hit = [...data.hospitals, ...data.schools].find((x) => x.legacyIds?.includes(id))
+  return hit ? hit.id : null
+}
 
 export function selectedInstitution(state: AppState): Institution | null {
   if (!state.data || !state.selectedId) return null

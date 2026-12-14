@@ -171,6 +171,12 @@ export interface Hospital {
   officialName: string
   commonName: string
   preferredName?: string
+  /** 공식 영문 명칭(한국). 공개 ID 가 이 이름으로 만들어진다 */
+  englishName?: string
+  /** 영문 약칭(SNUH·AMC 등). 검색에만 쓴다 */
+  englishAbbr?: string
+  /** 예전 로마자 ID. 옛 링크를 새 ID 로 잇는다 */
+  legacyIds?: string[]
   aliases: string[]
   variantNames?: string[]
   coord: Coord
@@ -230,6 +236,9 @@ export interface MedicalSchool {
   officialName: string
   universityName: string
   schoolKind: string
+  englishName?: string
+  englishAbbr?: string
+  legacyIds?: string[]
   aliases: string[]
   sgg: string | null
   sggName: string | null

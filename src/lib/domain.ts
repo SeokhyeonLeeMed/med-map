@@ -245,6 +245,8 @@ export function normalizeQuery(s: string): string {
 
 export function searchKeys(inst: Institution): string[] {
   const base = [inst.officialName, ...inst.aliases]
+  if ('englishName' in inst && inst.englishName) base.push(inst.englishName)
+  if ('englishAbbr' in inst && inst.englishAbbr) base.push(inst.englishAbbr)
   if (isHospital(inst)) {
     base.push(inst.commonName)
     if (inst.sggName) base.push(inst.sggName)

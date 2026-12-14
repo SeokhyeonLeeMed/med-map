@@ -84,6 +84,11 @@ export function DetailPanel({ institution }: { institution: Institution }) {
             <h2 className="text-base font-bold leading-snug tracking-tight text-ink">
               {group ? group.universityName : institution.officialName}
             </h2>
+            {!group && institution.englishName && (
+              <p className="text-2xs leading-snug text-ink-mute" lang="en" data-testid="english-name">
+                {institution.englishName}
+              </p>
+            )}
             <p className="mt-0.5 text-2xs text-ink-mute">
               {institution.sggName ?? '소재지 미확인'}
               {hospital && institution.commonName !== institution.officialName && ` · ${institution.commonName}`}
@@ -987,7 +992,9 @@ function Related({ institution, data }: { institution: Institution; data: Datase
         </section>
         {hospitals.length > 0 && (
           <section>
-            <h4 className="mb-1.5 text-xs font-semibold">대학병원 · 치과병원</h4>
+            <h4 className="mb-1.5 text-xs font-semibold">
+              {hospitals.some((r) => !isUniversityHospitalType(r.tag)) ? '대학병원 · 치과병원 · 협력 병원' : '대학병원 · 치과병원'}
+            </h4>
             <LinkList rows={hospitals} nameOf={nameOf} select={select} />
           </section>
         )}
@@ -1020,14 +1027,23 @@ function Related({ institution, data }: { institution: Institution; data: Datase
       }
     }
   }
+  // 병원끼리의 관계(위탁 운영 등)는 대학 관계와 따로 보여 준다.
+  const hospitalRels = rels.filter((r) => r.fromType === 'hospital' && r.toType === 'hospital')
+  const schoolRels = rels.filter((r) => !hospitalRels.includes(r))
   if (rels.length === 0 && nets.length === 0 && sameUniv.length === 0)
     return <p className="text-xs text-ink-faint">자료로 확인된 관련 기관이 없습니다.</p>
   return (
     <div className="space-y-4">
-      {rels.length > 0 && (
+      {schoolRels.length > 0 && (
         <section>
-          <h4 className="mb-1.5 text-xs font-semibold">{isHospital(institution) ? '대학' : '부속·교육 병원'}</h4>
-          <RelationList rels={rels} institution={institution} nameOf={nameOf} select={select} />
+          <h4 className="mb-1.5 text-xs font-semibold">{isHospital(institution) ? '대학' : '부속·교육·협력 병원'}</h4>
+          <RelationList rels={schoolRels} institution={institution} nameOf={nameOf} select={select} />
+        </section>
+      )}
+      {hospitalRels.length > 0 && (
+        <section>
+          <h4 className="mb-1.5 text-xs font-semibold">운영 관계</h4>
+          <RelationList rels={hospitalRels} institution={institution} nameOf={nameOf} select={select} />
         </section>
       )}
       {sameUniv.length > 0 && (
@@ -1063,6 +1079,11 @@ function Related({ institution, data }: { institution: Institution; data: Datase
   )
 }
 
+// 대학병원으로 세는 관계 유형(실습·교류 협약은 빼고). tag 는 '의과대학 · 부속병원'처럼 앞에 단과대학이 붙을 수 있다.
+function isUniversityHospitalType(tag: string): boolean {
+  return /부속|교육협력|위탁운영/.test(tag)
+}
+
 function RelationList({
   rels,
   institution,
@@ -1086,7 +1107,9 @@ function RelationList({
             >
               <span className="min-w-0 flex-1 text-xs leading-snug">{nameOf(otherId)}</span>
               <span className="shrink-0 rounded-sm border border-line-strong px-1 py-px text-[10px] text-ink-mute">
-                {r.relationType}
+                {r.fromType === 'hospital' && r.toId === institution.id && r.relationType === '위탁운영병원'
+                  ? '위탁 운영 기관'
+                  : r.relationType}
               </span>
             </button>
           </li>
