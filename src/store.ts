@@ -71,8 +71,13 @@ export interface AppState {
   applyUrl: (search: string) => void
 }
 
+/** 배포마다 바뀌는 ?v= 를 붙인 주소. 새 앱이 브라우저에 남은 옛 자료·로고를 쓰지 않게 한다(vite.config.ts). */
+export function assetUrl(path: string): string {
+  return `${BASE}${path}?v=${__BUILD_ID__}`
+}
+
 async function fetchJson<T>(name: string): Promise<T> {
-  const res = await fetch(`${BASE}data/${name}`)
+  const res = await fetch(assetUrl(`data/${name}`))
   if (!res.ok) throw new Error(`${name} 을(를) 불러오지 못했습니다 (HTTP ${res.status})`)
   return (await res.json()) as T
 }

@@ -5,7 +5,7 @@ import type { Country, ForeignCountry, Institution } from '../types'
 import { activeEmergency, activeTertiary, highlightedSgg, isHospital, universityGroups } from '../lib/domain'
 import { allIconSpecs, drawIcon, iconId } from '../lib/mapIcons'
 import { buildStyle, scopeFor, SUB_HIT_LAYERS, worldFilter } from '../lib/mapStyle'
-import { useStore } from '../store'
+import { assetUrl, useStore } from '../store'
 
 const BASE = import.meta.env.BASE_URL
 type FC = GeoJSON.FeatureCollection
@@ -16,7 +16,7 @@ const geoCache = new Map<string, Promise<FC>>()
 function loadGeo(name: string, prepare?: (gj: FC) => void): Promise<FC> {
   let job = geoCache.get(name)
   if (!job) {
-    job = fetch(`${BASE}geo/${name}`).then(async (r) => {
+    job = fetch(assetUrl(`geo/${name}`)).then(async (r) => {
       if (!r.ok) throw new Error(`geo/${name} HTTP ${r.status}`)
       const gj = (await r.json()) as FC
       prepare?.(gj)
@@ -93,7 +93,7 @@ const regionCache = new Map<Country, Promise<RegionRow[]>>()
 function loadRegionLabels(c: Country): Promise<RegionRow[]> {
   let job = regionCache.get(c)
   if (!job) {
-    job = fetch(`${BASE}geo/labels_${c.toLowerCase()}.json`).then((r) => {
+    job = fetch(assetUrl(`geo/labels_${c.toLowerCase()}.json`)).then((r) => {
       if (!r.ok) throw new Error(`labels_${c} HTTP ${r.status}`)
       return r.json() as Promise<RegionRow[]>
     })

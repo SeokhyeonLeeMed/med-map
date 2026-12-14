@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { UNIV_URL_KEYS } from '../store'
+import { UNIV_URL_KEYS, assetUrl } from '../store'
 import {
   LEVELS,
   LEVEL_LABEL,
@@ -12,7 +12,6 @@ import {
   type UnivData,
 } from '../lib/univ'
 
-const BASE = import.meta.env.BASE_URL
 
 type Tab = 'field' | 'org' | 'heat'
 const TABS: Array<{ id: Tab; label: string }> = [
@@ -58,7 +57,7 @@ export function UnivView() {
 
   useEffect(() => {
     let alive = true
-    fetch(`${BASE}data/univ-departments.json`)
+    fetch(assetUrl('data/univ-departments.json'))
       .then((r) => {
         if (!r.ok) throw new Error(`학과 자료를 불러오지 못했습니다 (HTTP ${r.status})`)
         return r.json() as Promise<UnivData>
@@ -198,7 +197,7 @@ const num = (n: number) => n.toLocaleString('ko-KR')
 
 /** 대학 로고(SVG). 이름이 바로 옆에 있으므로 대체 문구는 비운다. */
 function Logo({ src, size }: { src: string; size: number }) {
-  return <img src={`${BASE}${src}`} alt="" width={size} height={size} loading="lazy" className="shrink-0 object-contain" style={{ width: size, height: size }} />
+  return <img src={assetUrl(src)} alt="" width={size} height={size} loading="lazy" className="shrink-0 object-contain" style={{ width: size, height: size }} />
 }
 
 /** '석사+박사+석박사통합' → '석·박·통합' */

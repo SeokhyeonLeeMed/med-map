@@ -12,7 +12,7 @@ import {
   universityGroups,
 } from '../lib/domain'
 import { JP_STAFF_ROWS } from '../lib/japan'
-import { useStore } from '../store'
+import { assetUrl, useStore } from '../store'
 
 type Tab = '개요' | '수련' | '진료조직' | '관련기관' | '출처'
 
@@ -68,7 +68,7 @@ export function DetailPanel({ institution }: { institution: Institution }) {
             {showLogo && (
               <img
                 key={institution.id}
-                src={institution.logo!}
+                src={assetUrl(institution.logo!)}
                 alt={`${institution.officialName} 로고`}
                 onError={() => setLogoFailed(institution.id)}
                 title={isHospital(institution) ? institution.logoNote : undefined}
