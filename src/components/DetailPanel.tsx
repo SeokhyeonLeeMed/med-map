@@ -971,15 +971,23 @@ function Related({ institution, data }: { institution: Institution; data: Datase
   const groups = universityGroups(data.schools)
   const relsOf = (id: string) => data.relations.filter((r) => r.fromId === id || r.toId === id)
   const hospitalRows = (schoolId: string, label?: string): LinkRow[] =>
-    relsOf(schoolId).map((r) => ({
-      id: r.fromId === schoolId ? r.toId : r.fromId,
-      tag: label ? `${label} · ${r.relationType}` : r.relationType,
-    }))
+    relsOf(schoolId)
+      .filter((r) => r.relationType !== SAME_UNIVERSITY)
+      .map((r) => ({
+        id: r.fromId === schoolId ? r.toId : r.fromId,
+        tag: label ? `${label} · ${r.relationType}` : r.relationType,
+      }))
+  // 같은 대학교의 대학원(보건대학원 등). 병원이 아니므로 단과대학과 함께 보여 준다.
+  const gradRows = (schoolId: string): LinkRow[] =>
+    relsOf(schoolId)
+      .filter((r) => r.relationType === SAME_UNIVERSITY)
+      .map((r) => ({ id: r.fromId === schoolId ? r.toId : r.fromId, tag: '대학원' }))
 
   // 의과·치과대학이 함께 있는 대학: 단과대학 모두와, 단과대학마다의 대학병원·치과병원을 한꺼번에 보여 준다.
   const group = !isHospital(institution) ? groups.get(institution.id) : undefined
   if (group) {
-    const colleges: LinkRow[] = group.members.map((m) => ({ id: m.id, tag: collegeLabel(m) }))
+    const grads = group.members.flatMap((m) => gradRows(m.id)).filter((r, i, a) => a.findIndex((x) => x.id === r.id) === i)
+    const colleges: LinkRow[] = [...group.members.map((m) => ({ id: m.id, tag: collegeLabel(m) })), ...grads]
     const seen = new Set<string>()
     const hospitals = group.members
       .flatMap((m) => hospitalRows(m.id, collegeLabel(m)))
@@ -987,7 +995,9 @@ function Related({ institution, data }: { institution: Institution; data: Datase
     return (
       <div className="space-y-4">
         <section>
-          <h4 className="mb-1.5 text-xs font-semibold">{group.universityName} 단과대학</h4>
+          <h4 className="mb-1.5 text-xs font-semibold">
+            {group.universityName} 단과대학{grads.length > 0 ? ' · 대학원' : ''}
+          </h4>
           <LinkList rows={colleges} nameOf={nameOf} select={select} currentId={institution.id} />
         </section>
         {hospitals.length > 0 && (
@@ -1018,7 +1028,7 @@ function Related({ institution, data }: { institution: Institution; data: Datase
           listed.add(m.id)
           sameUniv.push({ id: m.id, tag: collegeLabel(m) })
         }
-        for (const h of hospitalRows(m.id, collegeLabel(m))) {
+        for (const h of [...gradRows(m.id), ...hospitalRows(m.id, collegeLabel(m))]) {
           if (!listed.has(h.id)) {
             listed.add(h.id)
             sameUniv.push(h)
@@ -1027,9 +1037,13 @@ function Related({ institution, data }: { institution: Institution; data: Datase
       }
     }
   }
-  // 병원끼리의 관계(위탁 운영 등)는 대학 관계와 따로 보여 준다.
+  // 병원끼리의 관계(위탁 운영, 산하 기관)는 대학 관계와 따로 보여 준다.
   const hospitalRels = rels.filter((r) => r.fromType === 'hospital' && r.toType === 'hospital')
-  const schoolRels = rels.filter((r) => !hospitalRels.includes(r))
+  const operateRels = hospitalRels.filter((r) => r.relationType !== SUBSIDIARY)
+  const subsidiaryRels = hospitalRels.filter((r) => r.relationType === SUBSIDIARY)
+  // 대학 쪽에서 본 같은 대학교 대학원은 병원 목록과 나눈다.
+  const gradRels = isHospital(institution) ? [] : rels.filter((r) => r.relationType === SAME_UNIVERSITY)
+  const schoolRels = rels.filter((r) => !hospitalRels.includes(r) && !gradRels.includes(r))
   if (rels.length === 0 && nets.length === 0 && sameUniv.length === 0)
     return <p className="text-xs text-ink-faint">자료로 확인된 관련 기관이 없습니다.</p>
   return (
@@ -1040,10 +1054,22 @@ function Related({ institution, data }: { institution: Institution; data: Datase
           <RelationList rels={schoolRels} institution={institution} nameOf={nameOf} select={select} />
         </section>
       )}
-      {hospitalRels.length > 0 && (
+      {gradRels.length > 0 && (
+        <section>
+          <h4 className="mb-1.5 text-xs font-semibold">같은 대학교 대학원</h4>
+          <RelationList rels={gradRels} institution={institution} nameOf={nameOf} select={select} />
+        </section>
+      )}
+      {operateRels.length > 0 && (
         <section>
           <h4 className="mb-1.5 text-xs font-semibold">운영 관계</h4>
-          <RelationList rels={hospitalRels} institution={institution} nameOf={nameOf} select={select} />
+          <RelationList rels={operateRels} institution={institution} nameOf={nameOf} select={select} />
+        </section>
+      )}
+      {subsidiaryRels.length > 0 && (
+        <section>
+          <h4 className="mb-1.5 text-xs font-semibold">소속</h4>
+          <RelationList rels={subsidiaryRels} institution={institution} nameOf={nameOf} select={select} />
         </section>
       )}
       {sameUniv.length > 0 && (
@@ -1079,6 +1105,11 @@ function Related({ institution, data }: { institution: Institution; data: Datase
   )
 }
 
+// 병원이 아닌 같은 대학교의 대학원(서울대학교보건대학원 등)과 그 대학의 의과대학을 잇는 관계. 대학병원으로 세지 않는다.
+const SAME_UNIVERSITY = '같은 대학교'
+// 한 기관을 이루는 산하 기관(국립암센터 → 국립암센터연구소). 병원끼리의 관계로 둔다.
+const SUBSIDIARY = '산하 기관'
+
 // 대학병원으로 세는 관계 유형(실습·교류 협약은 빼고). tag 는 '의과대학 · 부속병원'처럼 앞에 단과대학이 붙을 수 있다.
 function isUniversityHospitalType(tag: string): boolean {
   return /부속|교육협력|위탁운영/.test(tag)
@@ -1109,7 +1140,9 @@ function RelationList({
               <span className="shrink-0 rounded-sm border border-line-strong px-1 py-px text-[10px] text-ink-mute">
                 {r.fromType === 'hospital' && r.toId === institution.id && r.relationType === '위탁운영병원'
                   ? '위탁 운영 기관'
-                  : r.relationType}
+                  : r.fromType === 'hospital' && r.toId === institution.id && r.relationType === SUBSIDIARY
+                    ? '상위 기관'
+                    : r.relationType}
               </span>
             </button>
           </li>

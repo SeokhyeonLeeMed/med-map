@@ -662,6 +662,19 @@ describe('보완한 대학·병원 관계', () => {
     }
   })
 
+  it('보건대학원은 같은 대학교 의과대학과, 국립암센터연구소는 국립암센터와 잇되 대학병원으로 세지 않는다', () => {
+    for (const [inst, univ] of [['서울대학교보건대학원', '서울대'], ['연세대학교보건대학원', '연세대']] as const) {
+      const h = byName(inst)
+      const rel = data.relations.find((r) => r.toId === h.id && r.relationType === '같은 대학교')!
+      expect(rel.fromId).toBe(schoolOf(univ).id)
+      expect(h.universityRelations).toHaveLength(0)
+    }
+    const ri = byName('국립암센터연구소')
+    const ncc = data.hospitals.find((x) => x.officialName === '국립암센터')!
+    expect(data.relations.some((r) => r.fromId === ncc.id && r.toId === ri.id && r.relationType === '산하 기관' && r.fromType === 'hospital')).toBe(true)
+    expect(ri.universityRelations).toHaveLength(0)
+  })
+
   it('보완 관계는 모두 출처가 있다', () => {
     const sourceIds = new Set(data.sources.map((s) => s.id))
     for (const r of data.relations) expect(sourceIds.has(r.sourceId)).toBe(true)
