@@ -145,6 +145,14 @@ def read_shapefile(zip_path):
     return list(zip(rows, geoms))
 
 
+def fill_holes(g):
+    """카운티를 합치면 경계의 아주 작은 틈이 주 안쪽 구멍으로 남아, 그 테두리가 주 경계처럼 굵게 그려진다.
+    미국 주에는 안쪽 구멍이 없으므로 모두 메운다."""
+    polys = getattr(g, "geoms", [g])
+    out = [shapely.Polygon(p.exterior) for p in polys]
+    return shapely.MultiPolygon(out) if len(out) > 1 else out[0]
+
+
 def build_us():
     cb = os.path.join(RAW, "cb")
     codes = set(US_STATES.values())
@@ -171,7 +179,7 @@ def build_us():
             by_state.setdefault(st, []).append(g)
     write("us_state.json", [
         {"type": "Feature", "properties": {"stateCode": st, "state": state_name[st], "sidocd": f"us{st}"},
-         "geometry": mapping(polygons_only(round_geom(shapely.union_all(gs), 4)))}
+         "geometry": mapping(fill_holes(polygons_only(round_geom(shapely.union_all(gs), 4))))}
         for st, gs in sorted(by_state.items())
     ])
 
