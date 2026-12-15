@@ -86,25 +86,27 @@ export function FilterPanel() {
 
   return (
     <div className="flex h-full flex-col">
-      <div className="flex items-center justify-between border-b border-line px-4 py-2.5">
-        <h2 className="text-sm font-semibold text-ink">
+      <div className="flex h-11 shrink-0 items-center justify-between border-b border-line px-4">
+        <h2 className="flex items-center gap-1.5 text-sm font-semibold text-ink">
           필터
           {activeCount > 0 && (
-            <span className="ml-1.5 rounded-full bg-brand px-1.5 py-0.5 text-[10px] font-semibold text-white">{activeCount}</span>
+            <span className="grid h-4 min-w-4 place-items-center rounded-sm bg-brand px-1 text-[10px] font-semibold tabular-nums text-white">
+              {activeCount}
+            </span>
           )}
         </h2>
         <button
           onClick={clearFilters}
           disabled={activeCount === 0}
-          className="rounded px-1.5 py-0.5 text-2xs text-ink-mute underline-offset-2 hover:text-ink hover:underline disabled:opacity-40 disabled:hover:no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
+          className="rounded-sm px-1.5 py-0.5 text-xs text-ink-mute underline-offset-2 hover:text-ink hover:underline disabled:opacity-40 disabled:hover:no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
         >
           조건 초기화
         </button>
       </div>
 
-      <div className="flex-1 overflow-y-auto px-4 py-3 text-sm">
+      <div className="flex-1 overflow-y-auto pb-6 text-sm">
         <Section title="나라" hint="중국을 켜면 아시아, 미국을 켜면 세계 지도로 넓어집니다. 여러 나라를 함께 볼 수 있습니다.">
-          <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="나라">
+          <div className="grid grid-cols-2 gap-x-1 gap-y-0.5" role="group" aria-label="나라">
             {COUNTRIES.map((c) => {
               const on = filters.countries.includes(c)
               const only = on && filters.countries.length === 1
@@ -132,7 +134,7 @@ export function FilterPanel() {
         </Section>
 
         <Section title="분야" hint="의과·치과가 한 병원인 일본 대학병원은 두 분야 모두에 듭니다.">
-          <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="분야">
+          <div className="grid grid-cols-2 gap-x-1 gap-y-0.5" role="group" aria-label="분야">
             {DISCIPLINES.map((d) => {
               const on = filters.disciplines.includes(d)
               const only = on && filters.disciplines.length === 1
@@ -154,7 +156,7 @@ export function FilterPanel() {
         </Section>
 
         <Section title="기관 종류">
-          <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="기관 종류">
+          <div className="grid grid-cols-2 gap-x-1 gap-y-0.5" role="group" aria-label="기관 종류">
             {(['hospital', 'medicalSchool'] as const).map((k) => {
               const on = filters.kinds.includes(k)
               const only = on && filters.kinds.length === 1
@@ -180,21 +182,23 @@ export function FilterPanel() {
           >
             {shownCountries.map((c) => (
               <div key={c} className={both ? 'mb-2' : ''}>
-                {both && <p className="mb-1 text-2xs font-medium text-ink-mute">{COUNTRY_LABEL[c]}</p>}
-                <div className="flex flex-wrap gap-1.5">
+                {both && <p className="mb-0.5 px-1.5 text-2xs font-medium text-ink-mute">{COUNTRY_LABEL[c]}</p>}
+                <div className="space-y-px">
                   {TRAITS_BY_COUNTRY[c].map((t) => (
-                    <Chip
+                    <Toggle
                       key={t}
                       on={filters.traits.includes(t)}
                       onClick={() => toggleTrait(t)}
                       label={TRAIT_LABEL[t]}
+                      title={TRAIT_DEFINITION[t]}
                       count={counts.byTrait.get(t) ?? 0}
+                      dim={(counts.byTrait.get(t) ?? 0) === 0}
                     />
                   ))}
                 </div>
               </div>
             ))}
-            <details className="mt-1 text-2xs text-ink-faint">
+            <details className="mt-1.5 px-1.5 text-2xs text-ink-faint">
               <summary className="cursor-pointer select-none text-ink-mute hover:text-ink">분류 기준 보기</summary>
               <dl className="mt-1.5 space-y-1.5">
                 {shownCountries.flatMap((c) =>
@@ -258,19 +262,19 @@ function Regions({
     })
 
   return (
-    <Section title="지역" hint="큰 지역을 누르면 그 안의 지역이 모두 켜집니다. ▸ 를 눌러 펼칩니다.">
+    <Section title="지역" hint="큰 지역 이름을 누르면 그 안의 지역이 모두 켜집니다. 왼쪽 화살표로 펼치고 접습니다.">
       <input
         type="search"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder="지역 이름으로 찾기 (예: 경기, 東京, 北京, Texas)"
         aria-label="지역 이름으로 찾기"
-        className="mb-2 w-full rounded-lg border border-transparent bg-paper-sunk px-2.5 py-1.5 text-xs transition-colors placeholder:text-ink-faint focus:border-brand focus:bg-white focus:outline-none"
+        className="mb-2 h-8 w-full rounded border border-line bg-paper px-2.5 text-xs transition-colors placeholder:text-ink-faint hover:border-line-strong focus:border-brand focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand/15"
       />
       {groups.map(({ c, rows }) => (
         <div key={c} className="mb-2">
           {countries.length > 1 && (
-            <p className="mb-1 text-2xs font-medium text-ink-mute">
+            <p className="mb-0.5 px-1.5 text-2xs font-medium text-ink-mute">
               {COUNTRY_LABEL[c]} <span className="text-ink-faint">· {REGION_UNIT[c]}</span>
             </p>
           )}
@@ -323,14 +327,16 @@ function MacroRow({
   const picked = macro.subRegions.filter((s) => selected.has(s)).length
   return (
     <li>
-      <div className="flex items-center rounded hover:bg-paper-sunk">
+      <div className="flex items-center rounded-sm hover:bg-paper-sunk">
         <button
           onClick={onExpand}
           aria-expanded={expanded}
           aria-label={`하위 지역 ${expanded ? '접기' : '펼치기'}: ${macro.name}`}
           className="grid h-6 w-5 shrink-0 place-items-center text-ink-faint hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
         >
-          <span className={'text-[10px] transition-transform ' + (expanded ? 'rotate-90' : '')}>▶</span>
+          <svg viewBox="0 0 12 12" className={'h-3 w-3 transition-transform ' + (expanded ? 'rotate-90' : '')} fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+            <path d="M4.5 2.5 8 6l-3.5 3.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
         </button>
         <button
           onClick={onToggleMacro}
@@ -351,7 +357,7 @@ function MacroRow({
         <ul className="ml-[26px] border-l border-line pl-2">
           {subs.map((sr) => (
             <li key={sr.id}>
-              <label className="flex cursor-pointer items-center gap-2 rounded px-1.5 py-[3px] hover:bg-paper-sunk">
+              <label className="flex cursor-pointer items-center gap-2 rounded-sm px-1.5 py-[3px] hover:bg-paper-sunk">
                 <input
                   type="checkbox"
                   className="h-[14px] w-[14px] shrink-0 accent-brand"
@@ -361,7 +367,7 @@ function MacroRow({
                 <span className="truncate">{sr.name}</span>
                 {sr.macroRegions.length > 1 && (
                   <span
-                    className="rounded-sm border border-line-strong px-1 text-[10px] text-ink-faint"
+                    className="rounded-sm border border-line-strong px-1 text-[10px] leading-4 text-ink-faint"
                     title={`${sr.macroRegions.length}개 대권역에 함께 속합니다`}
                   >
                     공유
@@ -403,15 +409,15 @@ function TriBox({ state }: { state: 'all' | 'partial' | 'none' }) {
 
 function Section({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
-    <section className="mb-5">
-      <h3 className="mb-2 text-xs font-semibold text-ink-mute">{title}</h3>
+    <section className="border-b border-line px-3 py-3.5 last:border-b-0">
+      <h3 className="mb-1.5 px-1.5 text-xs font-semibold text-ink">{title}</h3>
       {children}
-      {hint && <p className="mt-1.5 text-2xs leading-snug text-ink-faint">{hint}</p>}
+      {hint && <p className="mt-1.5 px-1.5 text-2xs leading-snug text-ink-faint">{hint}</p>}
     </section>
   )
 }
 
-/** 켜고 끄는 큰 버튼(나라·기관 종류). 켜진 상태가 체크 표시로도 보인다. */
+/** 켜고 끄는 줄(나라·분야·기관 종류·병원 분류). 체크 상자 모양으로 켜진 상태를 보인다. 숫자는 고르면 남는 기관 수. */
 function Toggle({
   on,
   disabled,
@@ -420,6 +426,7 @@ function Toggle({
   label,
   count,
   loading,
+  dim,
 }: {
   on: boolean
   disabled?: boolean
@@ -428,6 +435,7 @@ function Toggle({
   label: string
   count: number | null
   loading?: boolean
+  dim?: boolean
 }) {
   return (
     <button
@@ -438,14 +446,14 @@ function Toggle({
       aria-disabled={disabled}
       title={title}
       className={
-        'flex items-center gap-1.5 rounded-lg border px-2.5 py-2 text-left text-xs transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand ' +
-        (on ? 'border-brand/50 bg-brand-soft text-ink' : 'border-line bg-white text-ink-mute hover:border-line-strong') +
+        'flex w-full items-center gap-2 rounded-sm px-1.5 py-[5px] text-left text-[13px] transition-colors hover:bg-paper-sunk focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand ' +
+        (on ? 'text-ink' : dim ? 'text-ink-faint' : 'text-ink-soft') +
         (disabled ? ' cursor-default' : '')
       }
     >
       <span
         className={
-          'grid h-[14px] w-[14px] shrink-0 place-items-center rounded-[3px] border ' +
+          'grid h-[15px] w-[15px] shrink-0 place-items-center rounded-[3px] border transition-colors ' +
           (on ? 'border-brand bg-brand text-white' : 'border-line-strong bg-white')
         }
         aria-hidden="true"
@@ -456,31 +464,10 @@ function Toggle({
           </svg>
         )}
       </span>
-      <span className="font-medium">{label}</span>
-      <span className="ml-auto text-2xs tabular-nums text-ink-faint">
+      <span className={'min-w-0 truncate ' + (on ? 'font-medium' : '')}>{label}</span>
+      <span className="ml-auto pl-1 text-2xs tabular-nums text-ink-faint">
         {loading ? '…' : count == null ? '' : count}
       </span>
-    </button>
-  )
-}
-
-/** 병원 분류 칩. 숫자는 그 분류를 켰을 때 남는 병원 수다. */
-function Chip({ on, onClick, label, count }: { on: boolean; onClick: () => void; label: string; count: number }) {
-  return (
-    <button
-      onClick={onClick}
-      aria-pressed={on}
-      className={
-        'inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand ' +
-        (on
-          ? 'border-brand bg-brand text-white'
-          : count === 0
-            ? 'border-line bg-white text-ink-faint'
-            : 'border-line bg-white text-ink-soft hover:border-brand/60 hover:bg-brand-tint')
-      }
-    >
-      {label}
-      <span className={'text-[10px] tabular-nums ' + (on ? 'text-white/80' : 'text-ink-faint')}>{count}</span>
     </button>
   )
 }

@@ -113,7 +113,7 @@ export function buildStyle(base: string): StyleSpecification {
         layout: {
           'icon-image': ['get', 'icon'],
           // 세계 지도에서는 점이 겹치지 않게 작게, 가장 확대해도 지나치게 커지지 않게 한다.
-          'icon-size': ['interpolate', ['linear'], ['zoom'], 1, 0.26, 3, 0.36, 5, 0.52, 8, 0.66, 11, 0.82, 14, 0.96, 17, 1.04],
+          'icon-size': ['interpolate', ['linear'], ['zoom'], 1, 0.32, 3, 0.46, 5, 0.66, 8, 0.76, 11, 0.86, 14, 0.98, 17, 1.04],
           'icon-allow-overlap': true,
           'icon-ignore-placement': true,
           'symbol-sort-key': ['get', 'sortKey'],

@@ -94,7 +94,7 @@ export function UnivView() {
   }
 
   return (
-    <div ref={scrollRef} className="h-full overflow-y-auto bg-paper" data-testid="univ-view">
+    <div ref={scrollRef} className="h-full overflow-y-auto bg-paper-raised" data-testid="univ-view">
       <div className="sticky top-0 z-10 border-b border-line bg-paper-raised">
         <div className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-x-6 px-4">
           <div className="-mb-px flex gap-5 overflow-x-auto" role="tablist" aria-label="대학 학과 보기">

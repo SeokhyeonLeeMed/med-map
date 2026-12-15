@@ -13,6 +13,7 @@ import {
 } from '../lib/domain'
 import { JP_STAFF_ROWS } from '../lib/japan'
 import { assetUrl, useStore } from '../store'
+import { latestQuotaYear } from '../lib/training'
 
 type Tab = '개요' | '수련' | '진료조직' | '관련기관' | '출처'
 
@@ -73,7 +74,7 @@ export function DetailPanel({ institution }: { institution: Institution }) {
                 onError={() => setLogoFailed(institution.id)}
                 title={isHospital(institution) ? institution.logoNote : undefined}
                 className={
-                  'mb-2 h-16 w-auto max-w-full object-contain object-left' +
+                  'mb-2 h-12 w-auto max-w-full object-contain object-left lg:h-16' +
                   (institution.logoOnDark ? ' rounded bg-[#26313d] px-2 py-1.5' : '')
                 }
               />
@@ -320,7 +321,7 @@ function Badge({
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="grid grid-cols-[84px_1fr] gap-x-3 gap-y-0.5 border-b border-line/70 py-2 last:border-0">
-      <dt className="text-2xs leading-5 text-ink-mute">{label}</dt>
+      <dt className="text-xs leading-5 text-ink-mute">{label}</dt>
       <dd className="min-w-0 leading-5">{children}</dd>
     </div>
   )
@@ -629,6 +630,8 @@ function Training({ institutionId, data }: { institutionId: string; data: Datase
   const retry = useStore((s) => s.loadRecruitment)
   const summaries = useMemo(() => recruitmentFor(institutionId, data), [institutionId, data])
   const select = useStore((s) => s.select)
+  const setView = useStore((s) => s.setView)
+  const coverage = useStore((s) => s.coverage)
 
   if (state === 'loading' || state === 'idle') {
     return (
@@ -659,6 +662,15 @@ function Training({ institutionId, data }: { institutionId: string; data: Datase
   }
   return (
     <div className="space-y-4">
+      <p className="flex items-center justify-between gap-2 border-b border-line pb-2 text-2xs text-ink-mute">
+        전국 정원과 견주어 보려면
+        <button
+          onClick={() => setView('training')}
+          className="shrink-0 rounded-sm border border-line-strong px-2 py-0.5 text-2xs font-medium text-ink-soft hover:border-brand hover:text-brand"
+        >
+          {latestQuotaYear(coverage)} 수련 탭 열기
+        </button>
+      </p>
       {summaries.length > 1 && <YearSummary summaries={summaries} />}
       {summaries.map((s, idx) => (
         // 시점이 여럿이라 가장 최근 것만 펼쳐 두고 나머지는 접는다.

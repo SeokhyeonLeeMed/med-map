@@ -34,16 +34,16 @@ export function SystemsView() {
   }, [tab])
 
   return (
-    <div ref={scrollRef} className="h-full overflow-y-auto bg-paper" data-testid="systems-view">
-      <div className="sticky top-0 z-10 border-b border-line bg-paper/90 backdrop-blur">
-        <div className="mx-auto flex max-w-5xl gap-1 overflow-x-auto px-4 py-2" role="tablist" aria-label="의료 체계 나라 선택">
+    <div ref={scrollRef} className="h-full overflow-y-auto bg-paper-raised" data-testid="systems-view">
+      <div className="sticky top-0 z-10 border-b border-line bg-paper-raised">
+        <div className="mx-auto flex max-w-5xl gap-5 overflow-x-auto px-4" role="tablist" aria-label="의료 체계 나라 선택">
           <TabButton on={tab === 'compare'} onClick={() => setTab('compare')} label="한눈에 비교" />
           {HEALTH_SYSTEMS.map((s) => (
             <TabButton key={s.code} on={tab === s.code} onClick={() => setTab(s.code)} label={s.name} color={ACCENT[s.code]} />
           ))}
         </div>
       </div>
-      <div className="mx-auto max-w-5xl space-y-5 px-4 py-6 pb-16">
+      <div className="mx-auto max-w-5xl px-4 pb-16 pt-6">
         {system ? <CountryPage system={system} /> : <ComparePage onPick={setTab} />}
       </div>
     </div>
@@ -57,11 +57,11 @@ function TabButton({ on, onClick, label, color }: { on: boolean; onClick: () => 
       aria-selected={on}
       onClick={onClick}
       className={
-        'inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand ' +
-        (on ? 'bg-ink text-white' : 'text-ink-mute hover:bg-paper-sunk hover:text-ink')
+        '-mb-px inline-flex shrink-0 items-center gap-1.5 border-b-2 py-2.5 text-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand ' +
+        (on ? 'border-ink font-semibold text-ink' : 'border-transparent font-medium text-ink-mute hover:text-ink')
       }
     >
-      {color && <span className="h-2 w-2 rounded-full" style={{ background: color }} aria-hidden="true" />}
+      {color && <span className="h-2 w-2 rounded-[2px]" style={{ background: color }} aria-hidden="true" />}
       {label}
     </button>
   )
@@ -69,10 +69,10 @@ function TabButton({ on, onClick, label, color }: { on: boolean; onClick: () => 
 
 function Card({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
-    <section className="rounded-xl border border-line bg-paper-raised p-4 shadow-sm sm:p-5">
-      <h3 className="text-[15px] font-semibold text-ink">{title}</h3>
+    <section className="border-t border-line pb-7 pt-5">
+      <h3 className="text-base font-semibold tracking-tight text-ink">{title}</h3>
       {hint && <p className="mt-0.5 text-xs leading-relaxed text-ink-mute">{hint}</p>}
-      <div className="mt-3.5">{children}</div>
+      <div className="mt-4">{children}</div>
     </section>
   )
 }
@@ -82,27 +82,33 @@ function Card({ title, hint, children }: { title: string; hint?: string; childre
 function ComparePage({ onPick }: { onPick: (c: Country) => void }) {
   return (
     <>
-      <header>
-        <h2 className="text-2xl font-bold tracking-tight text-ink">네 나라의 의료 체계와 의사가 되는 길</h2>
+      <header className="pb-6">
+        <h2 className="text-[22px] font-bold tracking-tight text-ink sm:text-2xl">네 나라의 의료 체계와 의사가 되는 길</h2>
         <p className="mt-1.5 max-w-3xl text-sm leading-relaxed text-ink-soft">
           누가 의료비를 내고, 환자는 어디로 가며, 의사는 몇 년을 어떻게 수련하는지 한국·일본·중국·미국을 나란히 봅니다. 나라를 고르면 도식과 자세한 설명이 나옵니다.
         </p>
       </header>
 
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        {HEALTH_SYSTEMS.map((s) => (
+      {/* 나라 고르기: 카드 대신 선으로 나눈 한 줄 */}
+      <div className="mb-8 grid border-y border-line sm:grid-cols-2 lg:grid-cols-4">
+        {HEALTH_SYSTEMS.map((s, i) => (
           <button
             key={s.code}
             onClick={() => onPick(s.code)}
-            className="group rounded-xl border border-line bg-paper-raised p-4 text-left shadow-sm transition hover:-translate-y-0.5 hover:border-line-strong hover:shadow-float focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
+            className={
+              'group px-4 py-3.5 text-left transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand ' +
+              (i > 0 ? 'max-sm:border-t sm:border-l ' : '') +
+              (i === 2 ? 'sm:max-lg:border-l-0 sm:max-lg:border-t ' : '') +
+              (i === 3 ? 'sm:max-lg:border-t ' : '') +
+              'border-line'
+            }
           >
-            <span className="flex items-center gap-2">
-              <span className="h-2.5 w-2.5 rounded-full" style={{ background: ACCENT[s.code] }} aria-hidden="true" />
-              <span className="text-base font-semibold">{s.name}</span>
+            <span className="flex items-baseline gap-2">
+              <span className="h-2 w-2 shrink-0 self-center rounded-[2px]" style={{ background: ACCENT[s.code] }} aria-hidden="true" />
+              <span className="text-[15px] font-semibold text-ink group-hover:underline group-hover:underline-offset-2">{s.name}</span>
               <span className="text-xs text-ink-faint">{s.native}</span>
             </span>
-            <span className="mt-2 block text-xs leading-relaxed text-ink-soft">{s.headline}</span>
-            <span className="mt-2 block text-xs font-medium text-brand group-hover:underline">자세히 보기 →</span>
+            <span className="mt-1 block text-xs leading-relaxed text-ink-soft">{s.headline}</span>
           </button>
         ))}
       </div>
@@ -120,7 +126,7 @@ function ComparePage({ onPick }: { onPick: (c: Country) => void }) {
                 {HEALTH_SYSTEMS.map((s) => (
                   <th key={s.code} scope="col" className="py-2 pr-3 font-semibold">
                     <span className="inline-flex items-center gap-1.5">
-                      <span className="h-2 w-2 rounded-full" style={{ background: ACCENT[s.code] }} aria-hidden="true" />
+                      <span className="h-2 w-2 rounded-[2px]" style={{ background: ACCENT[s.code] }} aria-hidden="true" />
                       {s.name}
                     </span>
                   </th>
@@ -153,9 +159,8 @@ function CountryPage({ system: s }: { system: HealthSystem }) {
   const accent = ACCENT[s.code]
   return (
     <>
-      <header className="overflow-hidden rounded-xl border border-line bg-paper-raised shadow-sm">
-        <div className="h-1" style={{ background: accent }} />
-        <div className="p-5">
+      <header className="pb-7">
+        <div>
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <p className="text-xs font-medium" style={{ color: accent }}>{s.native}</p>
@@ -166,17 +171,17 @@ function CountryPage({ system: s }: { system: HealthSystem }) {
                 setCountries([s.code])
                 setView('map')
               }}
-              className="shrink-0 rounded-lg border border-line-strong px-3 py-1.5 text-xs font-medium text-ink-soft transition-colors hover:border-brand hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
+              className="h-8 shrink-0 rounded border border-line-strong px-3 text-xs font-medium text-ink-soft transition-colors hover:border-brand hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
             >
               지도에서 {s.name} 보기
             </button>
           </div>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-soft">{s.summary}</p>
-          <dl className="mt-4 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
-            {s.facts.map((f) => (
-              <div key={f.label} className="rounded-lg bg-paper px-3 py-2.5">
-                <dt className="text-2xs text-ink-mute">{f.label}</dt>
-                <dd className="mt-0.5 text-lg font-bold tracking-tight text-ink">{f.value}</dd>
+          <dl className="mt-5 grid grid-cols-2 gap-y-4 border-t border-line pt-4 lg:grid-cols-4">
+            {s.facts.map((f, i) => (
+              <div key={f.label} className={'pr-3 ' + (i % 2 ? 'border-l border-line pl-4 ' : '') + (i % 4 === 2 ? 'lg:border-l lg:pl-4' : '')}>
+                <dt className="text-xs text-ink-mute">{f.label}</dt>
+                <dd className="mt-0.5 text-xl font-bold tracking-tight text-ink">{f.value}</dd>
                 {f.note && <dd className="text-[10px] leading-snug text-ink-faint">{f.note}</dd>}
               </div>
             ))}
@@ -188,7 +193,7 @@ function CountryPage({ system: s }: { system: HealthSystem }) {
         <FundingFlow system={s} accent={accent} />
       </Card>
 
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+      <div className="grid gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
         <Card title="의료 전달 체계">
           <TierDiagram system={s} accent={accent} />
         </Card>
@@ -224,7 +229,7 @@ function CountryPage({ system: s }: { system: HealthSystem }) {
         </ol>
       </Card>
 
-      <div className="grid gap-5 md:grid-cols-2">
+      <div className="grid gap-x-10 md:grid-cols-2">
         <Card title="다른 경로">
           <dl className="space-y-3">
             {s.extras.map((e) => (
@@ -247,7 +252,7 @@ function CountryPage({ system: s }: { system: HealthSystem }) {
         </Card>
       </div>
 
-      <details className="rounded-xl border border-line bg-paper-raised p-4 text-sm shadow-sm">
+      <details className="border-t border-line pt-5 text-sm">
         <summary className="cursor-pointer select-none font-medium text-ink-soft">출처 {s.sources.length}건</summary>
         <ul className="mt-2 space-y-1">
           {s.sources.map((x) => (

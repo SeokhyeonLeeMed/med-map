@@ -17,7 +17,7 @@ const BASE = import.meta.env.BASE_URL
 
 const COUNTRY_FILE: Record<ForeignCountry, string> = { JP: 'jp.json', CN: 'cn.json', US: 'us.json' }
 
-export type AppView = 'map' | 'systems' | 'univ'
+export type AppView = 'map' | 'training' | 'systems' | 'univ'
 export type LoadState = 'idle' | 'loading' | 'ready' | 'error'
 
 const EMPTY_FILTERS: Filters = {
@@ -50,7 +50,7 @@ export interface AppState {
   filterPanelOpen: boolean
   /** 다른 나라 데이터는 그 나라를 처음 켤 때 받는다 */
   countryState: Record<ForeignCountry, LoadState>
-  /** 지도 / 의료 체계 화면 */
+  /** 지도 / 수련 / 의료 체계 / 대학 학과 화면 */
   view: AppView
 
   load: () => Promise<void>
@@ -84,14 +84,19 @@ async function fetchJson<T>(name: string): Promise<T> {
 
 /** 대학 학과 화면이 URL 에 두는 값 */
 export const UNIV_URL_KEYS = ['ut', 'uu', 'uc', 'uq'] as const
+/** 수련 화면이 URL 에 두는 값: 해 · 지역 · 전공과 */
+export const TRAINING_URL_KEYS = ['ty', 'tr', 'ts'] as const
+
+const VIEW_KEYS: Partial<Record<AppView, readonly string[]>> = { univ: UNIV_URL_KEYS, training: TRAINING_URL_KEYS }
 
 export function serializeUrl(filters: Filters, selectedId: string | null, view: AppView = 'map'): string {
   const p = new URLSearchParams()
   if (view !== 'map') p.set('view', view)
-  // 대학 학과 화면은 자기 상태(ut·uu 등)를 URL 에 따로 둔다. 다른 화면의 URL 을 쓸 때 지우지 않도록 넘긴다.
-  if (view === 'univ') {
+  // 대학 학과·수련 화면은 자기 상태(ut·uu, ty·tr 등)를 URL 에 따로 둔다. 다른 화면의 URL 을 쓸 때 지우지 않도록 넘긴다.
+  const own = VIEW_KEYS[view]
+  if (own) {
     const cur = new URLSearchParams(typeof window === 'undefined' ? '' : window.location.search)
-    for (const k of UNIV_URL_KEYS) {
+    for (const k of own) {
       const v = cur.get(k)
       if (v) p.set(k, v)
     }
@@ -123,7 +128,7 @@ export function parseUrl(search: string): { filters: Filters; selectedId: string
     if (owner !== 'KR' && !countries.includes(owner)) countries.push(owner)
   }
   return {
-    view: p.get('view') === 'systems' ? 'systems' : p.get('view') === 'univ' ? 'univ' : 'map',
+    view: (['systems', 'univ', 'training'] as const).find((v) => v === p.get('view')) ?? 'map',
     filters: {
       countries: countries.length ? [...new Set(countries)] : ['KR'],
       disciplines: field === 'medical' || field === 'dental' ? [field] : ['medical', 'dental'],

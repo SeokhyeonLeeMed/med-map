@@ -43,11 +43,11 @@
 /* MapLibre 기본 UI를 사이트 톤에 맞춘다 */
 .maplibregl-ctrl-group {
   @apply border border-line shadow-float;
-  border-radius: 10px !important;
+  border-radius: 6px !important;
   overflow: hidden;
 }
 .maplibregl-ctrl-group:not(:empty) {
-  box-shadow: 0 1px 2px rgba(20, 40, 34, 0.08), 0 4px 14px rgba(20, 40, 34, 0.09);
+  box-shadow: 0 1px 2px rgba(20, 40, 34, 0.10), 0 2px 8px rgba(20, 40, 34, 0.08);
 }
 .maplibregl-ctrl-attrib {
   font-size: 10px;

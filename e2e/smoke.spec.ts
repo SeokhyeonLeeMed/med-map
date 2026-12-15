@@ -388,3 +388,26 @@ test('위탁 운영 관계는 대학과 따로 운영 관계로 보인다', asyn
   await expect(panel.getByText('운영 관계')).toBeVisible()
   await expect(panel.getByRole('button', { name: /서울대학교병원/ }).first()).toBeVisible()
 })
+
+test('수련 탭에서 전국 정원을 보고 전공과·지역으로 좁혀 병원을 연다', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: /^\d{4} 수련$/ }).click()
+  await expect(page).toHaveURL(/view=training/)
+  const view = page.getByTestId('training-view')
+  const kpis = view.getByTestId('training-kpis')
+  await expect(kpis).toContainText('3,374', { timeout: 20_000 })
+  await expect(kpis).toContainText('3,289')
+  // 전공과를 누르면 위 수치와 아래 도표가 그 전공과로 바뀐다
+  await view.getByRole('button', { name: /^소아청소년과/ }).click()
+  await expect(page).toHaveURL(/ts=/)
+  await expect(kpis).toContainText('소아청소년과 레지던트')
+  // 지도에서 시도를 누르면 그 지역만 본다
+  await view.locator('path[aria-label^="부산 "]').click()
+  await expect(page).toHaveURL(/tr=busan/)
+  await expect(kpis).toContainText('전국 대비 부산 비중')
+  // 표에서 병원 이름을 누르면 지도 화면에서 그 병원을 연다
+  await view.getByRole('table').getByRole('button', { name: '부산대학교병원' }).click()
+  await expect(page).not.toHaveURL(/view=training/)
+  await expect(page.getByRole('complementary', { name: '기관 상세 정보' })).toBeVisible()
+  await expect(page.getByRole('complementary', { name: '기관 상세 정보' }).getByRole('heading').first()).toContainText('부산대학교병원')
+})

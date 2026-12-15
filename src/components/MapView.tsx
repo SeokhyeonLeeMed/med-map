@@ -540,7 +540,7 @@ export function MapView({ shown }: { shown: Institution[] }) {
     <div className="relative h-full w-full">
       <div ref={containerRef} className="h-full w-full" data-testid="map" />
       {mapError && (
-        <div className="pointer-events-auto absolute inset-x-4 top-16 z-20 rounded-lg border border-alert/30 bg-white/95 p-3 text-sm text-alert shadow-float">
+        <div className="pointer-events-auto absolute inset-x-4 top-16 z-20 rounded border border-alert/30 bg-white p-3 text-sm text-alert shadow-float">
           지도를 불러오지 못했습니다. {mapError}
           <button className="ml-2 underline" onClick={() => window.location.reload()}>
             새로고침
@@ -550,7 +550,7 @@ export function MapView({ shown }: { shown: Institution[] }) {
       {emergencyRegions.length > 0 && (
         <p
           data-testid="emergency-region-caption"
-          className="pointer-events-none absolute right-3 top-3 z-10 rounded-lg border border-alert/25 bg-paper-raised/95 px-2.5 py-1.5 text-2xs text-alert shadow-float backdrop-blur"
+          className="pointer-events-none absolute right-3 top-3 z-10 rounded border border-alert/30 bg-paper-raised px-2.5 py-1.5 text-2xs text-alert shadow-float"
         >
           권역응급의료센터 관할 권역 <strong className="font-semibold">{emergencyRegions.join(' · ')}</strong>
         </p>
@@ -577,10 +577,10 @@ export function MapView({ shown }: { shown: Institution[] }) {
           <span
             key={l.id}
             className={
-              'absolute -translate-x-1/2 whitespace-nowrap rounded-md px-1.5 text-2xs leading-[1.45] ' +
+              'absolute -translate-x-1/2 whitespace-nowrap rounded-sm px-1 text-[11px] leading-[1.5] ' +
               (l.selected
-                ? 'bg-brand font-semibold text-white shadow-float'
-                : 'bg-white/85 font-medium text-ink-soft shadow-[0_0_0_1px_rgba(20,40,34,0.05)]')
+                ? 'bg-ink font-semibold text-white'
+                : 'bg-white/90 font-medium text-ink-soft shadow-[0_0_0_1px_rgba(20,40,34,0.08)]')
             }
             style={{ left: l.x, top: l.y + 10 }}
           >

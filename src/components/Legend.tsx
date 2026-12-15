@@ -28,7 +28,7 @@ export function Legend() {
   return (
     <div className="pointer-events-auto absolute bottom-3 left-3 z-10 flex max-w-[calc(100%-5rem)] flex-col items-start gap-1.5">
       {open && (
-        <div id="map-legend" className="w-[17rem] max-w-full rounded-lg border border-line bg-paper-raised/97 p-3 text-2xs shadow-float backdrop-blur">
+        <div id="map-legend" className="w-[17rem] max-w-full rounded border border-line-strong/70 bg-paper-raised p-3 text-xs shadow-float">
           <ul className="space-y-1">
             {ROWS.map((r, i) => (
               <li key={r.label} className="flex items-center gap-2">
@@ -37,7 +37,7 @@ export function Legend() {
               </li>
             ))}
           </ul>
-          <p className="mt-2 border-t border-line pt-2 leading-snug text-ink-faint">
+          <p className="mt-2 border-t border-line pt-2 text-2xs leading-snug text-ink-faint">
             모양과 표식으로도 구별되므로 색을 구분하지 못해도 읽을 수 있습니다. 라벨은 확대 수준에 따라 겹치지 않는 만큼만 보입니다.
           </p>
         </div>
@@ -46,7 +46,7 @@ export function Legend() {
         onClick={() => setOpen(!open)}
         aria-expanded={open}
         aria-controls="map-legend"
-        className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-paper-raised/95 px-2.5 py-1.5 text-xs font-medium text-ink-soft shadow-float backdrop-blur transition-colors hover:border-line-strong hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
+        className="inline-flex h-8 items-center gap-1.5 rounded border border-line-strong/70 bg-paper-raised px-2.5 text-xs font-medium text-ink-soft shadow-float transition-colors hover:border-ink-faint hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
       >
         <svg viewBox="0 0 16 16" className="h-3.5 w-3.5 text-brand" fill="currentColor" aria-hidden="true">
           <circle cx="4" cy="4.5" r="2.2" />
